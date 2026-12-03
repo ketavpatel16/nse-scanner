@@ -92,6 +92,8 @@ def breakout_snapshot(daily, monthly, today, min_years=3, fresh_sessions=5):
     else:
         age_m = (cur - pd.Period(prior["High"].idxmax(), "M")).n
         ath = True
+    if age_m < min_years * 12:
+        return None
     vol = d["Volume"].fillna(0).values
     base = vol[max(0, bj - 20):bj]
     vr = float(vol[bj] / base.mean()) if len(base) and base.mean() > 0 else None

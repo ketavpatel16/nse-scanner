@@ -80,11 +80,25 @@ def fundamentals(sym):
     """Numbers for the 8 fundamental checks, from Yahoo annual statements. Missing numbers stay None."""
     import yfinance as yf
     out = dict(roce=None, roe=None, de=None, icr=None, sales_cagr=None, profit_cagr=None, promoter=None, cash_quality=None,
-               mcap_cr=None, sector=None, industry=None, name=None)
+               mcap_cr=None, sector=None, industry=None, name=None, shares=None)
     try:
         t = yf.Ticker(sym + ".NS")
-        info = t.info or {}
-        out["mcap_cr"] = round(info["marketCap"] / 1e7) if info.get("marketCap") else None
+        try:
+            fi = t.fast_info
+            if fi.get("market_cap"):
+                out["mcap_cr"] = round(fi["market_cap"] / 1e7)
+        except Exception:
+            pass
+        info = {}
+        for attempt in range(2):
+            try:
+                info = t.info or {}
+                if info:
+                    break
+            except Exception:
+                time.sleep(1.5)
+        if out["mcap_cr"] is None and info.get("marketCap"):
+            out["mcap_cr"] = round(info["marketCap"] / 1e7)
         out["sector"], out["industry"], out["name"] = info.get("sector"), info.get("industry"), info.get("shortName")
         if info.get("heldPercentInsiders") is not None:
             out["promoter"] = round(info["heldPercentInsiders"] * 100, 1)
@@ -98,6 +112,8 @@ def fundamentals(sym):
         eq = _row(bs, ["Stockholders Equity", "Common Stock Equity", "Total Equity Gross Minority Interest"]).sort_index()
         debt = _row(bs, ["Total Debt"]).sort_index()
         ocf = _row(cf, ["Operating Cash Flow", "Cash Flow From Continuing Operating Activities"]).sort_index()
+        sh = _row(bs, ["Ordinary Shares Number", "Share Issued"]).sort_index()
+        out["shares"] = float(sh.iloc[-1]) if len(sh) else None
         if len(ebit) and len(ta) and len(cl):
             ce = ta.iloc[-1] - cl.iloc[-1]
             out["roce"] = round(float(ebit.iloc[-1] / ce * 100), 1) if ce > 0 else None

@@ -50,7 +50,7 @@ def build(cfg, universe, daily_frames, monthly_frames, today, fetch_fund=dd.fund
 
     # fundamentals for every technical candidate
     syms = sorted({sym for c in cand.values() for sym in c})
-    with ThreadPoolExecutor(8) as ex:
+    with ThreadPoolExecutor(4) as ex:
         fund = dict(zip(syms, ex.map(fetch_fund, syms)))
 
     results = []
@@ -64,6 +64,8 @@ def build(cfg, universe, daily_frames, monthly_frames, today, fetch_fund=dd.fund
             if not ok:
                 continue
             f = fund.get(sym, {})
+            if f.get("mcap_cr") is None and f.get("shares"):
+                f["mcap_cr"] = round(f["shares"] * c["snap"]["price"] / 1e7)
             lo, hi = s["mcap_cr"]
             if f.get("mcap_cr") is not None and not lo <= f["mcap_cr"] <= hi:
                 continue
