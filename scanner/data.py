@@ -90,13 +90,14 @@ def fundamentals(sym):
         except Exception:
             pass
         info = {}
-        for attempt in range(2):
+        for attempt in range(4):
             try:
                 info = t.info or {}
-                if info:
+                if info.get("sector") or info.get("marketCap"):
                     break
             except Exception:
-                time.sleep(1.5)
+                pass
+            time.sleep(2.5 * (attempt + 1))
         if out["mcap_cr"] is None and info.get("marketCap"):
             out["mcap_cr"] = round(info["marketCap"] / 1e7)
         out["sector"], out["industry"], out["name"] = info.get("sector"), info.get("industry"), info.get("shortName")

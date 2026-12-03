@@ -49,8 +49,16 @@ def build(cfg, universe, daily_frames, monthly_frames, today, fetch_fund=dd.fund
     deliv, per, deliv_date = fetch_deliv(syms, today) if syms else ({}, {}, None)
     drat = {s: ind.delivery_ratio(q) for s, q in deliv.items()}
     dper = {s: (round(sum(x for x in p[-5:] if x is not None) / max(1, len([x for x in p[-5:] if x is not None])), 1) if p else None) for s, p in per.items()}
-    with ThreadPoolExecutor(4) as ex:
+    with ThreadPoolExecutor(2) as ex:
         fund = dict(zip(syms, ex.map(fetch_fund, syms)))
+    missing = [x for x in syms if not fund[x].get("sector")]
+    print("sector missing for", len(missing), "stocks; retrying slowly", flush=True)
+    for x in missing[:120]:
+        import time
+        time.sleep(2.0)
+        again = fetch_fund(x)
+        if again.get("sector") or again.get("promoter") is not None:
+            fund[x] = again
     sectors = fetch_sector(cfg["sector_index"]) if syms else {}
     news = {sym: fetch_news(sym, universe.get(sym), cfg["news"]) for sym in syms}
 
