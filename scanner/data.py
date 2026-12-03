@@ -255,19 +255,19 @@ def sector_trends(cfg):
     return out
 
 
-_RISK = ("fraud", "probe", "sebi", "penalty", "default", "resign", "raid", "lawsuit", "downgrade", "insolvency", "cbi", "ed ", "scam", "plunge", "fine ")
-_ORDER = ("order", "contract", "bags", "wins", "secures", "awarded", "lol", "letter of intent")
-_DEV = ("capex", "expansion", "acquisition", "acquires", "plant", "capacity", "launch", "partnership", "merger", "fund raise", "qip", "stake", "results", "profit", "revenue")
-_GOV = ("government", "govt", "policy", "ministry", "pli", "subsidy", "tariff", "duty", "gst", "rbi", "sebi", "budget", "tax", "ban", "export")
+import re
+_RISK = re.compile(r"\b(fraud|probe|penalty|penalised|penalized|defaults?|defaulted|resigns?|resignation|raids?|lawsuit|downgrades?|downgraded|insolvency|bankruptcy|scam|plunges?|crash(es)?|show[- ]cause|tax evasion|cbi|arrest(ed)?|going concern|promoter pledge|pledged|fir)\b", re.I)
+_ORDER = re.compile(r"\b(orders?|contracts?|bags|wins|secures|awarded|letter of intent|loi)\b", re.I)
+_DEV = re.compile(r"\b(capex|expansion|expands|acquisition|acquires|acquire|plant|capacity|launch(es|ed)?|partnership|merger|fund ?raise|qip|results|q[1-4]|quarterly|profit|revenue|dividend|bonus|split|buyback)\b", re.I)
+_GOV = re.compile(r"\b(government|govt|policy|ministry|pli|subsidy|tariffs?|duty|gst|rbi|sebi|budget|tax|ban|export|import|scheme|regulat\w*)\b", re.I)
 
 
 def tag_headline(title):
-    t = title.lower()
     tags = []
-    if any(k in t for k in _ORDER): tags.append("Order")
-    if any(k in t for k in _DEV): tags.append("Development")
-    if any(k in t for k in _GOV): tags.append("Govt/policy")
-    if any(k in t for k in _RISK): tags.append("Risk")
+    if _ORDER.search(title): tags.append("Order")
+    if _DEV.search(title): tags.append("Development")
+    if _GOV.search(title): tags.append("Govt/policy")
+    if _RISK.search(title): tags.append("Risk")
     return tags
 
 
