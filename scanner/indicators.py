@@ -111,17 +111,77 @@ def delivery_ratio(series):
     return None if pm == 0 else round(sum(last5) / 5 / pm, 2)
 
 
-def fundamental_checks(f, rules):
-    """f: dict of fundamental numbers (None when unavailable). Returns (passed, available, detail list)."""
+def cross_snapshot(monthly, today, level=60, min_below=18):
+    """Closed monthly RSI crossed up through `level` after at least `min_below` candles below it."""
+    m = monthly.dropna(subset=["Close"])
+    cur = pd.Period(pd.Timestamp(today), "M")
+    if not month_is_closed(pd.Timestamp(today)) and len(m) and pd.Period(m.index[-1], "M") == cur:
+        m = m.iloc[:-1]
+    if len(m) < 24:
+        return None
+    r = rsi(m["Close"].values)
+    n = len(r) - 1
+    if np.isnan(r[n]) or r[n] < level or np.isnan(r[n - 1]) or r[n - 1] >= level:
+        return None
+    below = 0
+    for k in range(1, n - 13):
+        if np.isnan(r[n - k]) or r[n - k] >= level:
+            break
+        below += 1
+    if below < min_below:
+        return None
+    return {"candle": str(m.index[n].date())[:7], "rsi": round(float(r[n]), 1), "prev_rsi": round(float(r[n - 1]), 1), "candles_below": below}
+
+
+def _pivot_lows(low, k):
+    out = []
+    for i in range(k, len(low) - k):
+        w = low[i - k:i + k + 1]
+        if low[i] == w.min() and (w == low[i]).sum() == 1:
+            out.append(i)
+    return out
+
+
+def support_zones(daily, today, cfg):
+    """Nearest support under the price on the daily and weekly chart: swing lows and moving averages."""
+    d = daily.dropna(subset=["Close"])
+    px = float(d["Close"].iloc[-1])
+    near = cfg["near_pct"]
+
+    def nearest(close, low, mas, k, lookback):
+        cands = []
+        lw = np.asarray(low[-lookback:], dtype=float)
+        for i in _pivot_lows(lw, k):
+            cands.append((f"swing low {lw[i]:.1f}", float(lw[i])))
+        for n_, lab in mas:
+            if len(close) >= n_:
+                cands.append((f"{lab} {close[-n_:].mean():.1f}", float(close[-n_:].mean())))
+        best = None
+        for lab, lv in cands:
+            dist = (px / lv - 1) * 100
+            if -1.0 <= dist <= near and (best is None or abs(dist) < abs(best[2])):
+                best = (lab, lv, dist)
+        return best
+
+    dc, dl = d["Close"].values, (d["Low"] if "Low" in d else d["Close"]).values
+    bd = nearest(dc, dl, [(20, "20-day avg"), (50, "50-day avg"), (100, "100-day avg"), (200, "200-day avg")], cfg["daily_pivot_k"], 150)
+    w = d.resample("W-FRI").agg({"Close": "last", "Low": "min"}).dropna() if "Low" in d else d["Close"].resample("W-FRI").last().dropna().to_frame()
+    wc = w["Close"].values
+    wl = (w["Low"] if "Low" in w else w["Close"]).values
+    bw = nearest(wc, wl, [(10, "10-week avg"), (20, "20-week avg"), (40, "40-week avg")], cfg["weekly_pivot_k"], 104)
+    fmt = lambda b: None if b is None else f"{b[0]} ({b[2]:+.1f}% from price)"
+    return {"daily_support": fmt(bd), "weekly_support": fmt(bw), "at_daily_support": bd is not None, "at_weekly_support": bw is not None}
+
+
+def fundamental_verdict(f, rules):
+    """Major long-term checks only. Returns passed, available, detail, red_flags, verdict."""
     spec = [
         ("ROCE %", f.get("roce"), lambda v: v >= rules["roce_min"], f">= {rules['roce_min']}"),
-        ("ROE %", f.get("roe"), lambda v: v >= rules["roe_min"], f">= {rules['roe_min']}"),
-        ("Debt/Equity", f.get("de"), lambda v: v <= rules["de_max"], f"<= {rules['de_max']}"),
-        ("Interest cover x", f.get("icr"), lambda v: v >= rules["icr_min"], f">= {rules['icr_min']}"),
-        ("Sales CAGR %", f.get("sales_cagr"), lambda v: v >= rules["sales_cagr_min"], f">= {rules['sales_cagr_min']}"),
-        ("Profit CAGR %", f.get("profit_cagr"), lambda v: v >= rules["profit_cagr_min"], f">= {rules['profit_cagr_min']}"),
-        ("Promoter %", f.get("promoter"), lambda v: v >= rules["promoter_min"], f">= {rules['promoter_min']}"),
-        ("Cash quality (OCF/profit)", f.get("cash_quality"), lambda v: v >= rules["cash_quality_min"], f">= {rules['cash_quality_min']}"),
+        ("Sales growth (CAGR) %", f.get("sales_cagr"), lambda v: v >= rules["sales_cagr_min"], f">= {rules['sales_cagr_min']}"),
+        ("Profit growth (CAGR) %", f.get("profit_cagr"), lambda v: v >= rules["profit_cagr_min"], f">= {rules['profit_cagr_min']}"),
+        ("Debt / Equity", f.get("de"), lambda v: v <= rules["de_max"], f"<= {rules['de_max']}"),
+        ("Cash flow vs profit", f.get("cash_quality"), lambda v: v >= rules["cash_quality_min"], f">= {rules['cash_quality_min']}"),
+        ("Promoter holding %", f.get("promoter"), lambda v: v >= rules["promoter_min"], f">= {rules['promoter_min']}"),
     ]
     detail, passed, avail = [], 0, 0
     for name, val, test, rule in spec:
@@ -132,32 +192,63 @@ def fundamental_checks(f, rules):
         ok = bool(test(val))
         passed += ok
         detail.append({"check": name, "value": round(float(val), 2), "rule": rule, "result": "pass" if ok else "fail"})
-    return passed, avail, detail
-
-
-def grade(passed, avail, min_checks):
+    rf = rules["red_flags"]
+    flags = []
+    if f.get("de") is not None and f["de"] > rf["de_above"]:
+        flags.append(f"High debt (D/E {f['de']})")
+    if f.get("cash_quality") is not None and f["cash_quality"] < rf["cash_quality_below"]:
+        flags.append("Cash flow far below profit")
+    if f.get("profit_cagr") is not None and f["profit_cagr"] < rf["profit_cagr_below"]:
+        flags.append("Profit shrinking")
+    if f.get("promoter") is not None and f["promoter"] < rf["promoter_below"]:
+        flags.append("Low promoter holding")
     if avail < 4:
-        return "Insufficient data"
-    return "Strong" if passed >= min_checks + 1 else "Good" if passed >= min_checks else "Weak"
+        verdict = "Not enough data"
+    elif flags:
+        verdict = "Weak (red flag)"
+    elif passed >= rules["strong_at"]:
+        verdict = "Strong"
+    elif passed >= rules["good_at"]:
+        verdict = "Good"
+    else:
+        verdict = "Weak"
+    return passed, avail, detail, flags, verdict
 
 
-def evaluate_strategy(strat, tech, brk, vol_ratio, deliv_ratio):
-    """Returns (passes, reasons). tech/brk may be None."""
+def delivery_verdict(ratio, cfg):
+    if ratio is None:
+        return "No delivery data"
+    return "Rising delivery" if ratio >= cfg["rising_at"] else "Falling delivery" if ratio < cfg["falling_below"] else "Flat delivery"
+
+
+def sector_verdict(t):
+    """t: sector trend dict. Supportive when the sector index is above its 200-day average and beating the market over 3 months."""
+    if not t or t.get("above_200dma") is None:
+        return "Unknown"
+    pts = sum([bool(t.get("above_200dma")), bool(t.get("above_50dma")), (t.get("rs_3m") or 0) > 0, (t.get("rsi_w") or 0) > 50])
+    return "Supportive" if pts >= 3 else "Neutral" if pts == 2 else "Weak"
+
+
+def final_verdict(fund_verdict, sector, news_risk):
+    if fund_verdict in ("Strong", "Good") and sector != "Weak" and not news_risk:
+        return "Strong candidate" if fund_verdict == "Strong" and sector == "Supportive" else "Candidate"
+    if fund_verdict.startswith("Weak"):
+        return "Avoid for long term (momentum only)"
+    return "Watch: check news and data" if news_risk or fund_verdict == "Not enough data" else "Watch"
+
+
+def evaluate_strategy(strat, tech, brk, cross):
+    """Technical rules only (delivery, sector and fundamentals are information). Returns (passes, reason)."""
     t = strat["technical"]
     if "rsi" in t:
         if tech is None:
-            return False, ["not enough history"]
+            return False, "not enough history"
         for frame, (lo, hi) in t["rsi"].items():
             v = tech.get("rsi_" + frame)
             if v is None or not lo <= v <= hi:
-                return False, [f"{frame} RSI {v} outside {lo}-{hi}"]
-    if "breakout" in t:
-        if brk is None:
-            return False, ["no multi-year breakout"]
-    if "volume_or_delivery" in t:
-        c = t["volume_or_delivery"]
-        okv = vol_ratio is not None and vol_ratio >= c["min_volume_ratio"]
-        okd = deliv_ratio is not None and deliv_ratio >= c["min_delivery_ratio"]
-        if not (okv or okd):
-            return False, ["volume and delivery both weak"]
-    return True, ["all technical rules met"]
+                return False, f"{frame} RSI {v} outside {lo}-{hi}"
+    if "breakout" in t and brk is None:
+        return False, "no multi-year breakout"
+    if "cross" in t and cross is None:
+        return False, "no RSI cross"
+    return True, "technical rules met"

@@ -1,29 +1,50 @@
 {
-  "_note": "DRAFT strategies built from rules Ketav already shared in chat. Replace with the final two drafts; every number here can be edited.",
-  "run": {"timezone": "Asia/Kolkata", "min_history_days": 250},
+  "_note": "Final strategies agreed 3 Dec 2026. Every number can be edited here; the Friday run reads this file.",
+  "fundamental": {
+    "_note": "Major long-term multibagger checks only. Promoter pledge cannot be read from free data: check on Screener.in.",
+    "roce_min": 20, "sales_cagr_min": 20, "profit_cagr_min": 20, "de_max": 0.5, "cash_quality_min": 0.7, "promoter_min": 40,
+    "strong_at": 5, "good_at": 4,
+    "red_flags": {"de_above": 1.0, "cash_quality_below": 0.5, "profit_cagr_below": 0, "promoter_below": 25}
+  },
+  "support": {"near_pct": 3.5, "daily_pivot_k": 3, "weekly_pivot_k": 2},
+  "delivery": {"rising_at": 1.2, "falling_below": 0.8},
   "strategies": [
     {
       "id": "S1",
-      "name": "RSI multi-timeframe pullback",
-      "idea": "Strong long-term trend (quarterly and monthly RSI high) with a daily pullback into the 30-50 zone.",
-      "mcap_cr": [1000, 20000],
-      "technical": {
-        "rsi": {"Q": [60, 100], "M": [68, 100], "W": [50, 100], "D": [30, 50]}
-      },
-      "fundamental": {"min_checks": 5, "roce_min": 20, "roe_min": 18, "de_max": 0.5, "icr_min": 6, "sales_cagr_min": 15, "profit_cagr_min": 15, "promoter_min": 40, "cash_quality_min": 0.7}
+      "name": "52-week multi-year breakout",
+      "idea": "Closing breakout to a 52-week high, above the highest high of the last 2+ years. Delivery is information only.",
+      "mcap_cr": null,
+      "technical": {"breakout": {"min_years": 2, "fresh_sessions": 5}}
     },
     {
       "id": "S2",
-      "name": "Multi-year 52-week breakout",
-      "idea": "Closing breakout above the highest high of the last 3+ years, on a 52-week closing high, with rising volume or delivery.",
+      "name": "RSI trend pullback",
+      "idea": "Quarterly RSI > 60, monthly > 68, weekly > 50, daily between 30 and 52. Shows weekly and daily support zones.",
+      "mcap_cr": null,
+      "technical": {"rsi": {"Q": [60, 100], "M": [68, 100], "W": [50, 100], "D": [30, 52]}}
+    },
+    {
+      "id": "S3",
+      "name": "Monthly RSI cross 60",
+      "idea": "Closed monthly RSI crosses above 60 after a long time below it. Delivery is information only.",
       "mcap_cr": [500, 20000],
-      "technical": {
-        "breakout": {"min_years": 3, "fresh_sessions": 5},
-        "volume_or_delivery": {"min_volume_ratio": 1.2, "min_delivery_ratio": 1.0}
-      },
-      "fundamental": {"min_checks": 5, "roce_min": 20, "roe_min": 18, "de_max": 0.5, "icr_min": 6, "sales_cagr_min": 15, "profit_cagr_min": 15, "promoter_min": 40, "cash_quality_min": 0.7}
+      "technical": {"cross": {"frame": "M", "level": 60, "min_candles_below": 18}}
     }
   ],
+  "sector_index": {
+    "benchmark": "^CRSLDX",
+    "map": {
+      "Technology": "^CNXIT", "Healthcare": "^CNXPHARMA", "Financial Services": "NIFTY_FIN_SERVICE.NS",
+      "Consumer Defensive": "^CNXFMCG", "Consumer Cyclical": "^CNXAUTO", "Basic Materials": "^CNXMETAL",
+      "Industrials": "^CNXINFRA", "Real Estate": "^CNXREALTY", "Energy": "^CNXENERGY", "Utilities": "^CNXENERGY",
+      "Communication Services": "^CNXMEDIA"
+    }
+  },
+  "news": {
+    "per_stock": 5, "days": 30,
+    "world_topics": ["India economy RBI inflation", "India government policy budget GST PLI", "global economy Fed interest rates", "crude oil prices OPEC", "US tariffs trade India", "China economy stimulus"],
+    "world_days": 7, "world_per_topic": 5
+  },
   "economy": {
     "market": {"Nifty 50": "^NSEI", "India VIX": "^INDIAVIX", "USD/INR": "INR=X", "Brent crude": "BZ=F", "Gold": "GC=F", "US 10Y yield": "^TNX", "Dollar index": "DX-Y.NYB", "S&P 500": "^GSPC"},
     "world_bank": {"GDP growth %": "NY.GDP.MKTP.KD.ZG", "Inflation %": "FP.CPI.TOTL.ZG"},

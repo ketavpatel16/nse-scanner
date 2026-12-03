@@ -139,6 +139,7 @@ def fundamentals(sym):
 def delivery_series(symbols, today, days=45):
     """NSE sec_bhavdata_full files: delivery quantity per day for the given symbols. Returns ({sym: [qty,...]}, last_date)."""
     out = {s: [] for s in symbols}
+    per = {s: [] for s in symbols}
     last = None
     d = pd.Timestamp(today) - pd.Timedelta(days=days)
     sess = requests.Session()
@@ -156,15 +157,16 @@ def delivery_series(symbols, today, days=45):
                     df = df[df["SERIES"].str.strip() == "EQ"]
                     df["SYMBOL"] = df["SYMBOL"].str.strip()
                     sub = df[df["SYMBOL"].isin(symbols)]
-                    for s, q in zip(sub["SYMBOL"], pd.to_numeric(sub["DELIV_QTY"], errors="coerce")):
+                    for s, q, pc in zip(sub["SYMBOL"], pd.to_numeric(sub["DELIV_QTY"], errors="coerce"), pd.to_numeric(sub["DELIV_PER"], errors="coerce")):
                         if not np.isnan(q):
                             out[s].append(float(q))
+                            per[s].append(float(pc) if not np.isnan(pc) else None)
                     last = d
                     break
                 except Exception:
                     continue
         d += pd.Timedelta(days=1)
-    return out, last
+    return out, per, last
 
 
 def economy(cfg):
@@ -222,3 +224,93 @@ def mood(rows):
     total = len(rules)
     label = "Risk-on" if total and score / total >= 0.7 else "Risk-off" if total and score / total <= 0.35 else "Neutral"
     return {"score": score, "total": total, "label": label, "rules": [{"rule": a, "met": b} for a, b in rules]}
+
+
+def sector_trends(cfg):
+    """Trend of each sector index versus the Nifty 500: 200/50-day averages, 3-month relative strength, weekly RSI."""
+    import yfinance as yf
+    from indicators import last_rsi
+    bench = None
+    try:
+        b = yf.Ticker(cfg["benchmark"]).history(period="14mo", auto_adjust=False)["Close"].dropna()
+        bench = b
+    except Exception:
+        pass
+    out = {}
+    for idx in sorted(set(cfg["map"].values())):
+        try:
+            h = yf.Ticker(idx).history(period="14mo", auto_adjust=False)["Close"].dropna()
+            if len(h) < 120:
+                out[idx] = None
+                continue
+            last = float(h.iloc[-1])
+            r3 = (last / float(h.iloc[-64]) - 1) * 100 if len(h) > 64 else None
+            rb = (float(bench.iloc[-1]) / float(bench.iloc[-64]) - 1) * 100 if bench is not None and len(bench) > 64 else None
+            wk = h.resample("W-FRI").last().dropna()
+            out[idx] = {"index": idx, "last": round(last, 1), "above_200dma": bool(len(h) >= 200 and last > h.iloc[-200:].mean()),
+                        "above_50dma": bool(last > h.iloc[-50:].mean()), "ret_3m": None if r3 is None else round(r3, 1),
+                        "rs_3m": None if r3 is None or rb is None else round(r3 - rb, 1), "rsi_w": last_rsi(wk.values), "date": str(h.index[-1].date())}
+        except Exception as e:
+            out[idx] = None
+    return out
+
+
+_RISK = ("fraud", "probe", "sebi", "penalty", "default", "resign", "raid", "lawsuit", "downgrade", "insolvency", "cbi", "ed ", "scam", "plunge", "fine ")
+_ORDER = ("order", "contract", "bags", "wins", "secures", "awarded", "lol", "letter of intent")
+_DEV = ("capex", "expansion", "acquisition", "acquires", "plant", "capacity", "launch", "partnership", "merger", "fund raise", "qip", "stake", "results", "profit", "revenue")
+_GOV = ("government", "govt", "policy", "ministry", "pli", "subsidy", "tariff", "duty", "gst", "rbi", "sebi", "budget", "tax", "ban", "export")
+
+
+def tag_headline(title):
+    t = title.lower()
+    tags = []
+    if any(k in t for k in _ORDER): tags.append("Order")
+    if any(k in t for k in _DEV): tags.append("Development")
+    if any(k in t for k in _GOV): tags.append("Govt/policy")
+    if any(k in t for k in _RISK): tags.append("Risk")
+    return tags
+
+
+def google_news(query, days, limit):
+    """Headlines from Google News RSS (headline only, not verified)."""
+    import xml.etree.ElementTree as ET, urllib.parse, email.utils
+    url = "https://news.google.com/rss/search?q=" + urllib.parse.quote(f"{query} when:{days}d") + "&hl=en-IN&gl=IN&ceid=IN:en"
+    try:
+        r = requests.get(url, headers=UA, timeout=20)
+        r.raise_for_status()
+        items = ET.fromstring(r.content).findall("./channel/item")
+    except Exception:
+        return []
+    out, seen = [], set()
+    for it in items:
+        title = (it.findtext("title") or "").strip()
+        key = title.lower()[:60]
+        if not title or key in seen:
+            continue
+        seen.add(key)
+        src = (it.findtext("source") or "").strip()
+        if src and title.endswith(" - " + src):
+            title = title[: -len(src) - 3]
+        try:
+            date = email.utils.parsedate_to_datetime(it.findtext("pubDate")).strftime("%Y-%m-%d")
+        except Exception:
+            date = None
+        out.append({"title": title, "source": src, "date": date, "link": it.findtext("link"), "tags": tag_headline(title)})
+        if len(out) >= limit:
+            break
+    return out
+
+
+def stock_news(sym, name, cfg):
+    q = f'"{name}" share' if name else f"{sym} NSE share"
+    items = google_news(q, cfg["days"], cfg["per_stock"])
+    time.sleep(0.4)
+    return items
+
+
+def world_news(cfg):
+    out = []
+    for topic in cfg["world_topics"]:
+        out.append({"topic": topic, "items": google_news(topic, cfg["world_days"], cfg["world_per_topic"])})
+        time.sleep(0.4)
+    return out

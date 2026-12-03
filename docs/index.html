@@ -18,7 +18,7 @@ header{display:flex;flex-wrap:wrap;gap:10px 16px;align-items:center;justify-cont
 .tw{overflow:auto;border:1px solid var(--line);border-radius:6px;margin-top:8px}table{border-collapse:collapse;width:100%;font-variant-numeric:tabular-nums}
 th,td{padding:6px 9px;text-align:right;white-space:nowrap;border-bottom:1px solid var(--line)}th{background:var(--surface);color:var(--muted);font-weight:500;font-size:12px;position:sticky;top:0}
 th:first-child,td:first-child,td.l,th.l{text-align:left}td.n{font-family:var(--mono);font-size:13px}.pos{color:var(--good)}.neg{color:var(--bad)}
-.g-Strong{background:var(--good);color:#fff}.g-Good{background:var(--chip)}.g-Weak{background:var(--bad);color:#fff}
+.g-Strong{background:var(--good);color:#fff}.g-Good{background:var(--chip)}.g-Weak{background:var(--bad);color:#fff}.g-Watch{background:var(--warn);color:#fff}.clk{cursor:pointer}.clk:hover td{background:var(--chip)}.detail{text-align:left;white-space:normal;padding:6px 4px;position:sticky;left:8px;width:min(1000px,calc(100vw - 90px))}.detail div{margin:2px 0}
 .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:10px}ul{margin:6px 0 0;padding-left:18px}
 </style>
 </head>
@@ -37,6 +37,22 @@ async function load(day){
   if(!r.ok){$('#sub').textContent='No report yet. The first one appears after the first Friday run.';return}
   const R=await r.json();render(R);$('#xlsx').href=`reports/${R.date}/report.xlsx`;
 }
+const VC={'Strong candidate':'g-Strong','Candidate':'g-Good','Watch':'g-Watch','Watch: check news and data':'g-Watch','Avoid for long term (momentum only)':'g-Weak','Strong':'g-Strong','Good':'g-Good','Weak':'g-Weak','Weak (red flag)':'g-Weak','Supportive':'g-Strong','Neutral':'g-Watch','Rising delivery':'g-Strong','Flat delivery':'g-Watch','Falling delivery':'g-Weak'};
+const pill=t=>t==null?'':el('span',{class:'chip '+(VC[t]||'')},t);
+function setup(sid,r){const b=r.breakout||{},c=r.cross||{};
+  if(sid==='S1')return `Broke ${f(b.level,2)} on ${b.breakout_date||''}; old high ${f(b.age_years)} yrs ago`;
+  if(sid==='S3')return `RSI ${f(c.prev_rsi)} to ${f(c.rsi)} (${c.candles_below} months below 60)`;
+  return `${f(r.dist_52w_pct)}% below 52w high`}
+function detailRow(sid,r,n){const x=r.fund,sp=r.support||{};
+  const box=el('div',{class:'detail'},
+    el('div',{class:'grid'},
+      el('div',{},el('b',{},'Support zones'),el('div',{},'Weekly: '+(sp.weekly_support||'not near support')),el('div',{},'Daily: '+(sp.daily_support||'not near support'))),
+      el('div',{},el('b',{},'Fundamentals ('+r.checks_passed+' of '+r.checks_available+' checks)'),...r.detail.map(d=>el('div',{class:d.result==='pass'?'pos':d.result==='fail'?'neg':'muted'},`${d.check}: ${d.value==null?'n/a':d.value} (rule ${d.rule}) ${d.result}`)),r.red_flags.length?el('div',{class:'neg'},'Red flags: '+r.red_flags.join('; ')):''),
+      el('div',{},el('b',{},'Sector'),el('div',{},`${r.sector||'n/a'} via ${r.sector_index||'no index'}`),el('div',{},r.sector_trend?`3m return ${f(r.sector_trend.ret_3m)}%, vs market ${f(r.sector_trend.rs_3m)} pts, weekly RSI ${f(r.sector_trend.rsi_w,0)}`:'No sector index data'),el('div',{},`Other stocks from this sector in this scan: ${r.sector_peers}`)),
+      el('div',{},el('b',{},'Volume and delivery'),el('div',{},`Volume vs 20-day avg: ${f(r.volume_ratio,2)}x`),el('div',{},`Delivery qty last 5 days vs before: ${f(r.delivery_ratio,2)}x`),el('div',{},`Delivery % (5-day avg): ${f(r.delivery_pct_5d)}`))),
+    el('div',{style:'margin-top:8px'},el('b',{},'Latest news (headline only, unverified)'),el('ul',{},(r.news.length?r.news:[{title:'No recent headlines found',tags:[]}]).map(h=>el('li',{},h.link?el('a',{href:h.link,target:'_blank',rel:'noopener'},h.title):h.title,el('span',{class:'muted'},h.source?` (${h.source}, ${h.date})`:''),(h.tags||[]).map(t=>el('span',{class:'chip '+(t==='Risk'?'g-Weak':'')},t)))))),
+    el('div',{class:'muted'},r.verify));
+  return el('tr',{class:'dr',hidden:''},el('td',{colspan:n},box))}
 function render(R){
   $('#sub').textContent=`Report for ${R.date} · ${R.scanned.toLocaleString('en-IN')} stocks scanned · delivery data to ${R.delivery_data_to||'n/a'}`;
   const app=$('#app');app.textContent='';
@@ -47,20 +63,29 @@ function render(R){
   eco.append(el('div',{class:'tw'},t));
   const wb=R.economy.world_bank||[];if(wb.length){const by={};wb.forEach(x=>{(by[x.indicator]=by[x.indicator]||[]).push(`${x.country} ${f(x.value,1)} (${x.year})`)});
     eco.append(el('ul',{},Object.entries(by).map(([k,v])=>el('li',{},el('b',{},k+': '),v.join(' · ')))))}
-  const why=el('details',{},el('summary',{class:'muted'},'Mood rules'),el('ul',{},m.rules.map(x=>el('li',{class:x.met?'pos':'neg'},(x.met?'Met: ':'Not met: ')+x.rule))));eco.append(why);app.append(eco);
+  eco.append(el('details',{},el('summary',{class:'muted'},'Mood rules'),el('ul',{},m.rules.map(x=>el('li',{class:x.met?'pos':'neg'},(x.met?'Met: ':'Not met: ')+x.rule)))));app.append(eco);
   R.strategies.forEach(s=>{
     const c=el('section',{class:'card'},el('h2',{},`${s.id}: ${s.name}`),el('div',{class:'muted'},s.idea),
-      el('div',{style:'margin:8px 0'},el('span',{class:'chip'},`Technical pass: ${s.technical_pass}`),el('span',{class:'chip on'},`Fundamental picks: ${s.picks}`),
+      el('div',{style:'margin:8px 0'},el('span',{class:'chip'},`Technical pass: ${s.technical_pass}`),el('span',{class:'chip on'},`Candidates: ${s.picks}`),
       (s.new_this_week||[]).length?el('span',{class:'chip'},'New: '+s.new_this_week.join(', ')):'',(s.dropped_this_week||[]).length?el('span',{class:'chip'},'Dropped: '+s.dropped_this_week.join(', ')):''));
     if(!s.rows.length){c.append(el('p',{class:'muted'},'No stock passed the technical rules this week.'));app.append(c);return}
-    const H=['Symbol','Company','Sector','Mcap Cr','Price','RSI D/W/M/Q','Vol x','Deliv x','ROCE','ROE','D/E','Sales CAGR','Profit CAGR','Checks','Grade'];
-    const tt=el('table');tt.append(el('thead',{},el('tr',{},H.map((h,i)=>el('th',{class:i<3?'l':''},h)))));const b=el('tbody');
-    s.rows.forEach(r=>{const x=r.fund;b.append(el('tr',{},
+    const H=['Symbol','Company','Sector','Mcap Cr','Price','RSI D/W/M/Q','Setup','Support (W / D)','Delivery','Sector','Fundamentals','News','Final verdict'];
+    const tt=el('table');tt.append(el('thead',{},el('tr',{},H.map((h,i)=>el('th',{class:i<3||i==6?'l':''},h)))));const b=el('tbody');
+    s.rows.forEach(r=>{const sp=r.support||{};const dr=detailRow(s.id,r,H.length);
+      const tr=el('tr',{class:'clk',tabindex:'0'},
       el('td',{},el('a',{href:'https://www.screener.in/company/'+encodeURIComponent(r.symbol)+'/',target:'_blank',rel:'noopener'},r.symbol)),el('td',{class:'l'},r.name||''),el('td',{class:'l'},r.sector||''),
       el('td',{class:'n'},f(r.mcap_cr,0)),el('td',{class:'n'},f(r.price,2)),el('td',{class:'n'},[r.rsi_D,r.rsi_W,r.rsi_M,r.rsi_Q].map(v=>v==null?'–':Math.round(v)).join(' / ')),
-      el('td',{class:'n'},f(r.volume_ratio,2)),el('td',{class:'n'},f(r.delivery_ratio,2)),el('td',{class:'n'},f(x.roce)),el('td',{class:'n'},f(x.roe)),el('td',{class:'n'},f(x.de,2)),el('td',{class:'n'},f(x.sales_cagr)),el('td',{class:'n'},f(x.profit_cagr)),
-      el('td',{class:'n'},`${r.checks_passed}/${r.checks_available}`),el('td',{},el('span',{class:'chip g-'+r.grade.split(' ')[0]},r.grade))))});
-    tt.append(b);c.append(el('div',{class:'tw'},tt));app.append(c)});
+      el('td',{class:'l'},setup(s.id,r)),el('td',{},(sp.at_weekly_support?'Yes':'No')+' / '+(sp.at_daily_support?'Yes':'No')),
+      el('td',{},pill(r.delivery_verdict)),el('td',{},pill(r.sector_verdict)),el('td',{},pill(r.fund_verdict),el('span',{class:'muted'},` ${r.checks_passed}/${r.checks_available}`)),
+      el('td',{},(r.news_tags||[]).map(t=>el('span',{class:'chip '+(t==='Risk'?'g-Weak':'')},t))),el('td',{},pill(r.final)));
+      const tog=()=>{dr.hidden=!dr.hidden};tr.addEventListener('click',e=>{if(e.target.tagName!=='A')tog()});tr.addEventListener('keydown',e=>{if(e.key==='Enter')tog()});
+      b.append(tr,dr)});
+    tt.append(b);c.append(el('div',{class:'tw'},tt),el('div',{class:'muted',style:'margin-top:6px'},'Click a row for fundamentals, support zones, sector detail and news.'));app.append(c)});
+  const st=R.sector_table||[];if(st.length){const t2=el('table');t2.append(el('thead',{},el('tr',{},['Sector index','Above 200-day','Above 50-day','3m return %','vs Nifty 500','Weekly RSI'].map(h=>el('th',{},h)))));
+    const b2=el('tbody');st.forEach(x=>b2.append(el('tr',{},el('td',{},x.index),el('td',{},x.above_200dma?'yes':'no'),el('td',{},x.above_50dma?'yes':'no'),el('td',{class:'n'},f(x.ret_3m)),el('td',{class:'n'},f(x.rs_3m)),el('td',{class:'n'},f(x.rsi_w,0)))));t2.append(b2);
+    app.append(el('section',{class:'card'},el('h2',{},'Sector trend'),el('div',{class:'tw'},t2)))}
+  const wn=R.economy.world_news||[];if(wn.length){const c=el('section',{class:'card'},el('h2',{},'Government and world news (headlines, unverified)'));
+    wn.forEach(tp=>c.append(el('div',{style:'margin-top:8px'},el('b',{},tp.topic),el('ul',{},tp.items.map(h=>el('li',{},el('a',{href:h.link,target:'_blank',rel:'noopener'},h.title),el('span',{class:'muted'},` (${h.source}, ${h.date})`)))))));app.append(c)}
 }
 (async()=>{try{const r=await fetch('reports/index.json');const idx=r.ok?await r.json():[];const sel=$('#dates');
   idx.forEach(d=>sel.append(el('option',{value:d},d)));sel.addEventListener('change',()=>load(sel.value));await load(idx[0])}catch(e){$('#sub').textContent='Could not load reports: '+e.message}})();
