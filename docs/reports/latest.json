@@ -19,8 +19,8 @@
     {
      "symbol": "FINEORG",
      "name": "Fine Organic Industries Limited",
-     "sector": "Basic Materials",
-     "industry": "Specialty Chemicals",
+     "sector": null,
+     "industry": null,
      "mcap_cr": 18364,
      "price": 5989.5,
      "rsi_D": 72.9,
@@ -47,28 +47,19 @@
      "delivery_ratio": 2.02,
      "delivery_pct_5d": 49.0,
      "delivery_verdict": "Rising delivery",
-     "sector_index": "^CNXMETAL",
-     "sector_trend": {
-      "index": "^CNXMETAL",
-      "last": 11823.8,
-      "above_200dma": false,
-      "above_50dma": false,
-      "ret_3m": -10.4,
-      "rs_3m": -12.9,
-      "rsi_w": 42.9,
-      "date": "2026-12-03"
-     },
-     "sector_verdict": "Weak",
+     "sector_index": null,
+     "sector_trend": null,
+     "sector_verdict": "Unknown",
      "fund": {
       "roce": 20.0,
       "sales_cagr": -8.2,
       "profit_cagr": -12.3,
       "de": 0.03,
       "cash_quality": 1.02,
-      "promoter": 76.0
+      "promoter": null
      },
-     "checks_passed": 4,
-     "checks_available": 6,
+     "checks_passed": 3,
+     "checks_available": 5,
      "fund_verdict": "Weak (red flag)",
      "red_flags": [
       "Profit shrinking"
@@ -106,9 +97,9 @@
       },
       {
        "check": "Promoter holding %",
-       "value": 76.0,
+       "value": null,
        "rule": ">= 40",
-       "result": "pass"
+       "result": "n/a"
       }
      ],
      "news": [
@@ -117,36 +108,28 @@
        "source": "scanx.trade",
        "date": "2026-11-25",
        "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPV253Y3dJdVF0bVZGWVdPbksycGhtX1hmTEw2a21qcEFYV2xvMl93S2RmeXl3aDd1cFVKTzN1Mk4zWGRLNGlFMmZQX0FXUlBpQ1BaM3lzeXlabkJrQk1rVHRlcjBvbUdNbXFnY2dJSkNLRng5XzdQUzJiLVdydXpZRkNOMHB5ZXBjdUxvUVBtWWVMUml5enhMdWRpVEZ3Y3FDNExHZGN6c1RhYmRWYjk4MlhIdUk0UDRmdzlCUjZVVUlMdzg?oc=5",
-       "tags": [
-        "Risk"
-       ]
+       "tags": []
       },
       {
        "title": "We Think You Should Be Aware Of Some Concerning Factors In Fine Organic Industries' (NSE:FINEORG) Earnings",
        "source": "Simply Wall St",
        "date": "2026-11-10",
        "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNT3hSS0hHZlN2eXZSNlNETmllN0d3eFNfWDR0UU1LQ1JuN0JLQ2NYQXAxd2RQMHc0NEJ2YThldTkteWh2UVhCS2hvUmxmUGpocVc0Wld6NEp0QWtIS1Vua1otbE11UGRUNmFITWl3Y3ZDX3BVVmZ3UmNuVUFMRnYxXzhNMUdRUDFfclBjS0M2Zzl5dmxGTDVnaGU5X0NpYXhYWGJpcnEtMDJNckxuWHNEU3RqZDl1czlQVkRJVVQya3hhMnRhNXZUQWFZMHVuWnhjYU5tUlJyckFxclRtUU1IcTQzbE5VQ1ps0gHuAUFVX3lxTE84WjkxdE5jRmdhT3hLNEFEQmxUd1VsWTc4UGl4QVZtVlY0ZDFRbXlEdGF5M0lzX1lySjc3ZXhTbUhmWlhyTEhEWFVxNDlRa2doVGh0MFFoRjBZUzVRVWlZV2tvRVFvdEtRNmh4MWNGOWlzTUVRSGFFUm41NTYta2ZNcnZvRVlPcFhXNWFWU0llN2xtelI1aXRVSHBjMXk4VW82ZDVjNXplUFBHME1MWmFCT19zRW45ZHVnYU93aGpnN0tkVnhzQURLQVJtTlk0VmJsWnZDTlpEbWo0ZXdDTzZyV1IzYl9aa1NUeEFuc1E?oc=5",
-       "tags": [
-        "Risk"
-       ]
+       "tags": []
       },
       {
        "title": "Fine Organic Industries SEZ Preference Share Investment",
        "source": "Kalkine India",
        "date": "2026-11-26",
        "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOLUpyY2ZTXy0wSklxaGlnYldvME5xM3B3eHlhUzhVbEFyWlFPT0Q2RDJXbVRqdUNiTU5XM1ZZWEJZMXRTU25leU5USS0xNnFpR2gtNzZsaUtsdHdCbzR5VkJ6MlJ0LWh4UzNmc09CbEo0XzJwTEpzTFRXaTFhY05Jb2hza1FoX05pSlpMQklyd1pXZktLbDlTbUdPcExFRTNwZTBrbEdKNmdYeXE5eGJmcDhWR1FwNHc?oc=5",
-       "tags": [
-        "Risk"
-       ]
+       "tags": []
       },
       {
        "title": "Fine Organic Industries to host investor conference on November 26, 2026",
        "source": "scanx.trade",
        "date": "2026-11-26",
        "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPT2xlWWtiYkVwUFg4WTVfOVV3a3JOYUtOYV9nZjlMNGNUcC1rckJnd3VnbnByYWt0dGNWaTBtaVFHWFUyMGVZdGMzTkFfRWMxNkdnU3FELVRkb2FpVnREdHNXZkUwdlVkV1NqaEpkSDZqWEdZaldpUjZscWVMWnVXWDFSNmU3X1ZsOW9tRHR4cnlYYlhQTzFKc24wcTRJY1JET0RPaW41MENRM2J2eld3N1ZFeVk1NUpsVnVVamZpbw?oc=5",
-       "tags": [
-        "Risk"
-       ]
+       "tags": []
       },
       {
        "title": "Fine Organic Industries (NSE:FINEORG) Q2 FY27: PAT Up 40.1% YoY",
@@ -154,14 +137,14 @@
        "date": "2026-11-04",
        "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxORnoySXVqdkdrN3gzN2ctSndBLUdSMGFJSDI3NmxZSHAzS2tCUU5vQUkxV1NQUF9QU3NRMzV3WnI0elhNSUp4MENaTmNleWdmRlptQWpMWDc4TUROc3BRWWdJNEFFRjgtaHB3UUtIc3dQMjVKTGwzbGprTHBIbGdiRVNxWEM2VHdCRGQ1SHVvOExiMkFkc2RnNTlrOUpad0J6MHM2RWhRMkFlU0JnTzJIZWF4TjNwOVdILUVjNW42SXVKNVA0ZVpyMU94UkdIR0pCdVE?oc=5",
        "tags": [
-        "Risk"
+        "Development"
        ]
       }
      ],
      "news_tags": [
-      "Risk"
+      "Development"
      ],
-     "news_risk": true,
+     "news_risk": false,
      "final": "Avoid for long term (momentum only)",
      "verify": "Promoter pledge, cash flow, liquidity: check on Screener.in",
      "sector_peers": 0
@@ -169,8 +152,8 @@
     {
      "symbol": "HAL",
      "name": "Hindustan Aeronautics Limited",
-     "sector": "Industrials",
-     "industry": "Aerospace & Defense",
+     "sector": null,
+     "industry": null,
      "mcap_cr": 365820,
      "price": 5470.0,
      "rsi_D": 74.2,
@@ -197,28 +180,19 @@
      "delivery_ratio": 2.91,
      "delivery_pct_5d": 47.3,
      "delivery_verdict": "Rising delivery",
-     "sector_index": "^CNXINFRA",
-     "sector_trend": {
-      "index": "^CNXINFRA",
-      "last": 9466.0,
-      "above_200dma": true,
-      "above_50dma": true,
-      "ret_3m": 3.1,
-      "rs_3m": 0.6,
-      "rsi_w": 56.4,
-      "date": "2026-12-03"
-     },
-     "sector_verdict": "Supportive",
+     "sector_index": null,
+     "sector_trend": null,
+     "sector_verdict": "Unknown",
      "fund": {
       "roce": 13.8,
       "sales_cagr": 6.4,
       "profit_cagr": 16.1,
       "de": 0.0,
       "cash_quality": 1.31,
-      "promoter": 71.6
+      "promoter": null
      },
-     "checks_passed": 3,
-     "checks_available": 6,
+     "checks_passed": 2,
+     "checks_available": 5,
      "fund_verdict": "Weak",
      "red_flags": [],
      "detail": [
@@ -254,9 +228,9 @@
       },
       {
        "check": "Promoter holding %",
-       "value": 71.6,
+       "value": null,
        "rule": ">= 40",
-       "result": "pass"
+       "result": "n/a"
       }
      ],
      "news": [
@@ -285,8 +259,7 @@
        "date": "2026-11-12",
        "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPZDBvRmluR0ZsMll2NXlkb0JIX2hiVmJENzFLTDl1QlZBMXdBbzNfbmNrX2xacktiYk9WVDRSYXp5UmlaMlpXX2xuaWpkNk5SbXNLNW5Sb3k1XzlCUlVWMFdZeXc2MTFBQW9IMGkySWV3VVVQOFVER081MzdXQ3NZV1Vsa0I0Zk9MaUxXVVUzUmdTWU1HYTFfUHFiSmtxNjBpTlQ0dTFYMTFqOXJMQUh0NWMwNFpXUDllR2ZaQkNnMUgyOVN6ZHlNYksyRzF0RFdyN3RzS0JoTW96MG5uZnhWQ2Y3N1VENkhO?oc=5",
        "tags": [
-        "Development",
-        "Risk"
+        "Development"
        ]
       },
       {
@@ -308,10 +281,9 @@
      ],
      "news_tags": [
       "Development",
-      "Order",
-      "Risk"
+      "Order"
      ],
-     "news_risk": true,
+     "news_risk": false,
      "final": "Avoid for long term (momentum only)",
      "verify": "Promoter pledge, cash flow, liquidity: check on Screener.in",
      "sector_peers": 0
@@ -319,9 +291,9 @@
     {
      "symbol": "METROPOLIS",
      "name": "Metropolis Healthcare Limited",
-     "sector": "Healthcare",
-     "industry": "Diagnostics & Research",
-     "mcap_cr": 12985,
+     "sector": null,
+     "industry": null,
+     "mcap_cr": 12972,
      "price": 625.7,
      "rsi_D": 73.7,
      "rsi_W": 58.4,
@@ -347,28 +319,19 @@
      "delivery_ratio": 1.93,
      "delivery_pct_5d": 52.6,
      "delivery_verdict": "Rising delivery",
-     "sector_index": "^CNXPHARMA",
-     "sector_trend": {
-      "index": "^CNXPHARMA",
-      "last": 29890.8,
-      "above_200dma": true,
-      "above_50dma": true,
-      "ret_3m": 9.9,
-      "rs_3m": 7.4,
-      "rsi_w": 76.8,
-      "date": "2026-12-03"
-     },
-     "sector_verdict": "Supportive",
+     "sector_index": null,
+     "sector_trend": null,
+     "sector_verdict": "Unknown",
      "fund": {
       "roce": 15.7,
       "sales_cagr": 12.8,
       "profit_cagr": 10.0,
       "de": 0.15,
       "cash_quality": 1.9,
-      "promoter": 47.8
+      "promoter": null
      },
-     "checks_passed": 3,
-     "checks_available": 6,
+     "checks_passed": 2,
+     "checks_available": 5,
      "fund_verdict": "Weak",
      "red_flags": [],
      "detail": [
@@ -404,9 +367,9 @@
       },
       {
        "check": "Promoter holding %",
-       "value": 47.8,
+       "value": null,
        "rule": ">= 40",
-       "result": "pass"
+       "result": "n/a"
       }
      ],
      "news": [
@@ -441,8 +404,7 @@
        "date": "2026-11-05",
        "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNdEZuZVVPczZheUhRUkxfaExrSnpBcm1JWWRJTmMzTzNsaTRjMEJyMlNRV3d5akdZMDVpeUU4WDlueHhQbEt4SlpUMHVTa2dVb21wVDdUUWdLXzFKOE9xTExCSlA2MHdXS3FQUUViTEYxRlc1em5zaGUyVHh3MmJHTXZwTHJTWExfVnN5WDJtVE9IZnRxdTJjVGYtbW0zSUFtYlNNQkpfVGF4dno1VUpUWnJxa3JSUQ?oc=5",
        "tags": [
-        "Development",
-        "Risk"
+        "Development"
        ]
       },
       {
@@ -454,10 +416,9 @@
       }
      ],
      "news_tags": [
-      "Development",
-      "Risk"
+      "Development"
      ],
-     "news_risk": true,
+     "news_risk": false,
      "final": "Avoid for long term (momentum only)",
      "verify": "Promoter pledge, cash flow, liquidity: check on Screener.in",
      "sector_peers": 0
@@ -492,14 +453,142 @@
     }
    },
    "technical_pass": 24,
-   "picks": 3,
+   "picks": 4,
    "rows": [
+    {
+     "symbol": "RADICO",
+     "name": "Radico Khaitan Limited",
+     "sector": null,
+     "industry": null,
+     "mcap_cr": 61392,
+     "price": 4585.0,
+     "rsi_D": 51.5,
+     "rsi_W": 62.7,
+     "rsi_M": 75.2,
+     "rsi_Q": 80.4,
+     "hi52": 4808.6,
+     "dist_52w_pct": 4.7,
+     "breakout": null,
+     "cross": null,
+     "support": {
+      "daily_support": "swing low 4562.0 (+0.5% from price)",
+      "weekly_support": "20-week avg 4465.1 (+2.7% from price)",
+      "at_daily_support": true,
+      "at_weekly_support": true
+     },
+     "volume_ratio": 1.27,
+     "delivery_ratio": 0.98,
+     "delivery_pct_5d": 51.4,
+     "delivery_verdict": "Flat delivery",
+     "sector_index": null,
+     "sector_trend": null,
+     "sector_verdict": "Unknown",
+     "fund": {
+      "roce": 24.0,
+      "sales_cagr": 24.6,
+      "profit_cagr": 40.0,
+      "de": 0.24,
+      "cash_quality": 1.05,
+      "promoter": null
+     },
+     "checks_passed": 5,
+     "checks_available": 5,
+     "fund_verdict": "Strong",
+     "red_flags": [],
+     "detail": [
+      {
+       "check": "ROCE %",
+       "value": 24.0,
+       "rule": ">= 20",
+       "result": "pass"
+      },
+      {
+       "check": "Sales growth (CAGR) %",
+       "value": 24.6,
+       "rule": ">= 20",
+       "result": "pass"
+      },
+      {
+       "check": "Profit growth (CAGR) %",
+       "value": 40.0,
+       "rule": ">= 20",
+       "result": "pass"
+      },
+      {
+       "check": "Debt / Equity",
+       "value": 0.24,
+       "rule": "<= 0.5",
+       "result": "pass"
+      },
+      {
+       "check": "Cash flow vs profit",
+       "value": 1.05,
+       "rule": ">= 0.7",
+       "result": "pass"
+      },
+      {
+       "check": "Promoter holding %",
+       "value": null,
+       "rule": ">= 40",
+       "result": "n/a"
+      }
+     ],
+     "news": [
+      {
+       "title": "Radico Khaitan to hold investor meetings at 360 One and CLSA events",
+       "source": "scanx.trade",
+       "date": "2026-11-10",
+       "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQcXJ6WmthRy1FcnFSR2RkSm0wcngxaUVaWFdmWEJGdXQ4WUNuX24wZmpLRktyb0FTcTgxbENCQXFXNXlhTy10V1I3MGFybVR0ekQyb2hycnFJNVhxRzdkTFZiQjJETVI5OENNWWhqUHpvZnZlZXd5NzN0bnVwU0FRT0lNeXhacFpMNG9tdUtfTXBGdTZfTXBxZzdVR0EwVU9RSTkwSXZucEZQaGZRSW05VWNZU0g?oc=5",
+       "tags": []
+      },
+      {
+       "title": "Radico Karnataka premium volumes more than double after duty cuts",
+       "source": "Multibagg AI",
+       "date": "2026-11-04",
+       "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPX1N5dU1MOEFINkhrMXIzbHk1eWdOMnNfMEFjRGZ4eHJUWlRiRnZsbWNmcXM0YWRjbDVXSElLRVMtd1JndlJRQTh4dnhCZmtVUnNIaG4yamtuVG9yRUpoekh4U1BxdFRZcDdYeDdPUXljNWxvRnQ4TzhkOEFUUXg1MzFZTWZmN2h6YkRuSlN4bkt2Q3I4WDBUeDBESkFJR2E5RWpmOWZUd3dIemtxNUpXUmRrNnhYUQ?oc=5",
+       "tags": [
+        "Govt/policy"
+       ]
+      },
+      {
+       "title": "Radico Khaitan (NSE:RADICO): What Is Behind the Investor Meet Scheduled for December 2026?",
+       "source": "Kalkine India",
+       "date": "2026-11-30",
+       "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNTjFMVjM0NkxFY1hVZERFOW1hazBlRkxRSWZwRlRsZDlGazB3c2tzbm44UGtDc2dPQnpKMGtua0taWWh5bXM0QWx0dUVQTW1DM0N1MVFCSTNfY29OTWtwMS1GcTVEeXI3SHZRdElfLWt1YlJidms5RXFsUVBjMXF5X2Z3RUt2S2FHZGRFaGZPOUVrMG5WWFR1cGVHZFY4NzNRN3FZMTVZNWoxUXN4dF9Rdk1mdlZxWDJlSlVkZG4xd003ckt6UUo4Mm5oNjREZw?oc=5",
+       "tags": []
+      },
+      {
+       "title": "CLSA maintains Outperform on Radico Khaitan with target of \u20b94909",
+       "source": "scanx.trade",
+       "date": "2026-11-18",
+       "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPWkh4TlYyOWhVU1ljWDVHS25WYjZhN1J0LU14S0NqQ3RKcnpqWi12NzZJZmhZNy1mdEZoSHQ1WmJTcjRWVjV2emNlVmt2X1dPemE3blNRckVkN1N4N3FSSUlla2lOSVRHZXl4ZHhKS29wMmdpdThtQ2Z6NmtfZTdpZDRxSmdoM3ppUEY5RmxId09lbUNfeFdodjdWMkxsUWgzWG9SbHJPT1pfRF9OQmc?oc=5",
+       "tags": []
+      },
+      {
+       "title": "Radico Khaitan RADICO: Rampur Single Malt New Brand Launch",
+       "source": "Kalkine India",
+       "date": "2026-11-11",
+       "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNRWdTcjlkLVUzQkFCNXlCSm9zZVFGVVp2dVdaMV82QnRHUkIyNE5veXdkRGk5MWNMZWJnbG5yWWF4Uk1ZR3JqTEQ0bkRUWEJra1dxS000bVgtWWRKT0RxNkFNZmVXdWVLTXhhVklxM092Yl9GczFQV1R3OEFSRlh6bmZWQklBQjRkVm9zcDUtUm9vc2oza21sV1hkQXFDYVhuZkx0UnBwRjZhR1V2ckxhNE5XSnVOUU5xbHBMU3dNbkQwY3hxY3NiaQ?oc=5",
+       "tags": [
+        "Development"
+       ]
+      }
+     ],
+     "news_tags": [
+      "Development",
+      "Govt/policy"
+     ],
+     "news_risk": false,
+     "final": "Candidate",
+     "verify": "Promoter pledge, cash flow, liquidity: check on Screener.in",
+     "sector_peers": 0
+    },
     {
      "symbol": "CEMPRO",
      "name": "Cemindia Projects Limited",
-     "sector": "Industrials",
-     "industry": "Engineering & Construction",
-     "mcap_cr": 23744,
+     "sector": null,
+     "industry": null,
+     "mcap_cr": 22118,
      "price": 1287.5,
      "rsi_D": 45.1,
      "rsi_W": 62.4,
@@ -519,28 +608,19 @@
      "delivery_ratio": 0.56,
      "delivery_pct_5d": 49.0,
      "delivery_verdict": "Falling delivery",
-     "sector_index": "^CNXINFRA",
-     "sector_trend": {
-      "index": "^CNXINFRA",
-      "last": 9466.0,
-      "above_200dma": true,
-      "above_50dma": true,
-      "ret_3m": 3.1,
-      "rs_3m": 0.6,
-      "rsi_w": 56.4,
-      "date": "2026-12-03"
-     },
-     "sector_verdict": "Supportive",
+     "sector_index": null,
+     "sector_trend": null,
+     "sector_verdict": "Unknown",
      "fund": {
       "roce": 37.1,
       "sales_cagr": 25.5,
       "profit_cagr": 68.8,
       "de": 0.42,
       "cash_quality": 1.12,
-      "promoter": 67.6
+      "promoter": null
      },
-     "checks_passed": 6,
-     "checks_available": 6,
+     "checks_passed": 5,
+     "checks_available": 5,
      "fund_verdict": "Strong",
      "red_flags": [],
      "detail": [
@@ -576,9 +656,9 @@
       },
       {
        "check": "Promoter holding %",
-       "value": 67.6,
+       "value": null,
        "rule": ">= 40",
-       "result": "pass"
+       "result": "n/a"
       }
      ],
      "news": [
@@ -612,178 +692,151 @@
        "source": "ET LegalWorld",
        "date": "2026-12-01",
        "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxPWHU1dS1tdmlrZHZFWG1ZYUxGTk92V1lFSU51dzN4X1ZfQUtwZEdrUjBUYVQyaFN3QWx5UGhWemNjOU5kRnp4QWMzbldvdEF4dXU1dW8yTExndmFxVFVNYnNnaVhNZXRqQVowWWdmVmI4WEtHektkYzRDem9GZ0sxUjBmYnNKdGZNcVdHMDNMU1ZsMF9UeFJYNDZlaTRYVTVjSE1qeE1oQkxacERhOE94VzQyMFREN25aSnVpVlVxX2tRd0JuWllPWnc2YzBwcE5fS0Q1NzdxXzV0dHRBX2NKUFRScE03RjBUZjNhT2lqUkR3N0tIQ2NPaXRucXB0cHFiaXNJ0gGDAkFVX3lxTE9YdTV1LW12aWtkdkVYbVlhTEZOT3ZXWUVJTnV3M3hfVl9BS3BkR2tSMFRhVDJoU3dBbHlQaFZ6Y2M5TmRGenhBYzNuV290QXh1dTV1bzJMTGd2YXFUVU1ic2dpWE1ldGpBWjBZZ2ZWYjhYS0d6S2RjNEN6b0ZnSzFSMGZic0p0Zk1xV0cwM0xTVmwwX1R4Ulg0NmVpNFhVNWNITWp4TWhCTFpwRGE4T3hXNDIwVEQ3blpKdWlWVXFfa1F3Qm5aWU9adzZjMHBwTl9LRDU3N3FfNXR0dEFfY0pQVFJwTTdGMFRmM2FPaWpSRHc3S0hDY09pdG5xcHRwcWJpc0k?oc=5",
-       "tags": [
-        "Govt/policy"
-       ]
+       "tags": []
       },
       {
        "title": "Cemindia discloses DMRC challenge to \u20b9212.54 crore arbitration award",
        "source": "scanx.trade",
        "date": "2026-12-01",
        "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQOUVyY1drM0ZkN1h6TkRQVkQ3bE5CY3p3cFZLdWNvTVZwVEY1djBodlpsaDlzMHpRU2lHODRJQV9sbXZqX2FJY2tyNjZna0J2ZmdmS2hyTF9FNWIyc2dweWZPR185Q0FKSlV6WWlOdzdqSWF5XzJyZmtROVh0SWFPUHc2UXRPOGVJSWZfeDRmcGtjcWlmN2psX1p6SmpnbGJXWXpLdG1WNW1CWlU2U2h6bkNyYVpEdlZuUjJCdlNB?oc=5",
-       "tags": [
-        "Govt/policy"
-       ]
+       "tags": []
       }
      ],
      "news_tags": [
-      "Development",
-      "Govt/policy"
+      "Development"
      ],
      "news_risk": false,
-     "final": "Strong candidate",
+     "final": "Candidate",
      "verify": "Promoter pledge, cash flow, liquidity: check on Screener.in",
-     "sector_peers": 1
+     "sector_peers": 0
     },
     {
-     "symbol": "ALIVUS",
-     "name": "Alivus Life Sciences Limited",
-     "sector": "Healthcare",
-     "industry": "Drug Manufacturers - Specialty & Generic",
-     "mcap_cr": 17400,
-     "price": 1415.0,
-     "rsi_D": 49.2,
-     "rsi_W": 61.0,
-     "rsi_M": 72.7,
-     "rsi_Q": 71.9,
-     "hi52": 1520.7,
-     "dist_52w_pct": 7.0,
+     "symbol": "GABRIEL",
+     "name": "Gabriel India Limited",
+     "sector": null,
+     "industry": null,
+     "mcap_cr": 20544,
+     "price": 1430.2,
+     "rsi_D": 45.2,
+     "rsi_W": 64.2,
+     "rsi_M": 71.5,
+     "rsi_Q": 75.8,
+     "hi52": 1641.2,
+     "dist_52w_pct": 12.9,
      "breakout": null,
      "cross": null,
      "support": {
-      "daily_support": "swing low 1403.4 (+0.8% from price)",
-      "weekly_support": "10-week avg 1388.2 (+1.9% from price)",
+      "daily_support": "50-day avg 1431.1 (-0.1% from price)",
+      "weekly_support": "10-week avg 1438.6 (-0.6% from price)",
       "at_daily_support": true,
       "at_weekly_support": true
      },
-     "volume_ratio": 0.61,
-     "delivery_ratio": 0.55,
-     "delivery_pct_5d": 64.5,
-     "delivery_verdict": "Falling delivery",
-     "sector_index": "^CNXPHARMA",
-     "sector_trend": {
-      "index": "^CNXPHARMA",
-      "last": 29890.8,
-      "above_200dma": true,
-      "above_50dma": true,
-      "ret_3m": 9.9,
-      "rs_3m": 7.4,
-      "rsi_w": 76.8,
-      "date": "2026-12-03"
-     },
-     "sector_verdict": "Supportive",
+     "volume_ratio": 0.36,
+     "delivery_ratio": 0.89,
+     "delivery_pct_5d": 50.0,
+     "delivery_verdict": "Flat delivery",
+     "sector_index": null,
+     "sector_trend": null,
+     "sector_verdict": "Unknown",
      "fund": {
-      "roce": 21.8,
-      "sales_cagr": 6.9,
-      "profit_cagr": 6.5,
-      "de": 0.02,
-      "cash_quality": 0.9,
-      "promoter": 73.0
+      "roce": 22.8,
+      "sales_cagr": 16.3,
+      "profit_cagr": 24.0,
+      "de": 0.11,
+      "cash_quality": 1.07,
+      "promoter": null
      },
      "checks_passed": 4,
-     "checks_available": 6,
+     "checks_available": 5,
      "fund_verdict": "Good",
      "red_flags": [],
      "detail": [
       {
        "check": "ROCE %",
-       "value": 21.8,
+       "value": 22.8,
        "rule": ">= 20",
        "result": "pass"
       },
       {
        "check": "Sales growth (CAGR) %",
-       "value": 6.9,
+       "value": 16.3,
        "rule": ">= 20",
        "result": "fail"
       },
       {
        "check": "Profit growth (CAGR) %",
-       "value": 6.5,
+       "value": 24.0,
        "rule": ">= 20",
-       "result": "fail"
+       "result": "pass"
       },
       {
        "check": "Debt / Equity",
-       "value": 0.02,
+       "value": 0.11,
        "rule": "<= 0.5",
        "result": "pass"
       },
       {
        "check": "Cash flow vs profit",
-       "value": 0.9,
+       "value": 1.07,
        "rule": ">= 0.7",
        "result": "pass"
       },
       {
        "check": "Promoter holding %",
-       "value": 73.0,
+       "value": null,
        "rule": ">= 40",
-       "result": "pass"
+       "result": "n/a"
       }
      ],
      "news": [
       {
-       "title": "SoftBank Group Sells 2.72 crore Lenskart shares; Alivus Life Sciences Promoter Offloads 2.31% Holding",
-       "source": "Kotak Neo",
-       "date": "2026-11-07",
-       "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQQU4wSldNNkY3eXpET0djUjdsMFVrRHA4dTlOemNWejJCUnhFMmI5dGZVX3RyNGxVVGJmTE5vMExlb0F3TzZUYklRTGIwMXFrYXFrY0x6akk2VE1ra0l0MEtRTjlrZnR4eXF5eEJlSk1Oa1NwQTZXbnhCN2pISUg2bjZMU1RUTDVZejFYNmNkMVFZcy1Pekw0QWRvYkl2RHFSMkRwLW5n?oc=5",
-       "tags": [
-        "Govt/policy"
-       ]
+       "title": "Gabriel India (NSEI:GABRIEL) Stock Forecast & Analyst Predictions",
+       "source": "Simply Wall St",
+       "date": "2026-11-29",
+       "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNWmlJX3RwTldua09QUFJhdTlUSkljM0w4TF9iRzc2S3F4MHdqSkJCNi1Gdm42RE8wQlZVTzRZbWk4b0EtRHotX3pZUnBvempzbTBZYVpZWS1jN08wRFNHV1dFTEhCQ2pNZ3U5NHV0YVluOFFxcXB5QldHbFZxU1F3SF95bHJqUS11RVc4?oc=5",
+       "tags": []
       },
       {
-       "title": "Nirma reduces Alivus Life Sciences stake to 71.74% after selling 2.99%",
+       "title": "Gabriel India uploads written transcript of Q2FY27 earnings call",
        "source": "scanx.trade",
+       "date": "2026-11-06",
+       "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOYnJZY0poOUg3OUdReEJhVVJpY1N5TjYzR2tWblNwb1dPQnk5MjBHTU1iOEVhMUtSX1ZsZklNNS1zZGZ3bFMzYk1SMzEtV3RXS3BGOHpVOFgzOXpaSUprQ1NsZTI5QzFkdTUxSE1zTzh2TTdDYnhwTG1NM0dXeFpxeTBjWnQ5eURqUkU2Q05rR01qY1QyQjB1LTMyY2FGX0Z1MmhFOHhIdk5BSU9EQm9sWlNiYjJOYUk?oc=5",
+       "tags": []
+      },
+      {
+       "title": "Greaves Cotton Limited (GREAVESCOT.BO) Stock Price, News, Quote & History",
+       "source": "Yahoo! Finance Canada",
+       "date": "2026-11-20",
+       "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFB0cGJMNXdrbUxOdHZpVlJsYjZKRzlDQ0lXRDZEcXpBZnhDSFE2NDJvOUlVY2hFNWV1QkRaSDQ2NEVCRDV5cHNHb3hZR0x5SlZucnVCT0lNbXZ2OFFJeVE?oc=5",
+       "tags": []
+      },
+      {
+       "title": "Concerns Surrounding Gabriel India's (NSE:GABRIEL) Performance",
+       "source": "Simply Wall St",
        "date": "2026-11-07",
-       "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQQ3ZTcVhfUDNrdUpCNFYwcTdIQU15bGZNSzFRT1FmdUZzY0RCaXppLVZIdjBWTEt6X2x5VUc1WWV6ZmRqWk8tT25jR3ItZkI0VmtpckxkbFp1WEhxNWVvSFgyYXZtNFdyLXBaVFpGVFE3ZVBuc0FlZkRhSkEyXzgxMzhKRGlUNFhMWUZiSUozd2ZaZV9wTlJ2Y0ZjT2FjN2hqVVVlMUZ1UERPQ3A1VElFX0ZxNkFpVkU?oc=5",
-       "tags": [
-        "Development"
-       ]
+       "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPVVhUUVlqUExleHdZQWxHZ1dPVU9CYm9zZjFGZFl2Y0xGYnd5bjJQamUzWGxuWDUyemQtZy1YdnBsUkxweDhRSk1vSzNWcEhGamZmQjdTMG40elpRVG1yTkhnc08xUXBhNUdRS09hTXdpc1BpSHFIWEhiUFRBM2VJM05IZ19Wc1hjaWM3WmMxY0JrMFdVSzMwSlJtdGtRY0NleFIycnJjdEUwSnR5X3d4QTVIOHVhWmdLbHpteUFSRkk1dlB1cmc3X1BWNUFNM096YWVueTdpQdIB3AFBVV95cUxNdHFqeTMwNW8xdXZ5NDd1VmpVTDdDRWVJejA4WDRFR2FjY09rWEtmRUhhTVhRZjh6NWxJcGQ2NnRqSkpsYnV4TDZlWXEtbnNxdU9vX2R4YTc5bDlWTl9ZdjFBeTR5QWoyQVBfNHV3MzFVWUJTLUo2cU4tbW4zNGhvZVVmWlRUUlRpTlNUYWNfRVRpNmdmWTBCbHNmTDAzbDZqNUlGcUREdEdJUm1tSFJ6dnJiQ09DX2VyMGlFUk1GY3dNR0FFR1dnYnV6RFZsRjN5Z1VhNWxZaGVvR0Jq?oc=5",
+       "tags": []
       },
       {
-       "title": "Alivus Life Sciences Completes 76% IQGEN-X Pharma Stake Purchase",
-       "source": "Multibagg AI",
-       "date": "2026-11-27",
-       "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNZzJLT2xwNlR4b0xETlNlcy02WEpYWjdqaFIydEZOdTJCR1RMVWxpMWxVZHJMUmxXR0t0aFFwU3V0YnpZU2k0a203R29lMVRhWXc3TkVreWR1NEx5TllOOFpfYlc4OFBZb3dwcm1OamU3MEJwYndXMmhYamtUNVEwelZkSThjNWhKcDVsTF94dkRNY1RvR3dpZG83amxXbW55ck9hdzR4dEs0dGtNWXc?oc=5",
-       "tags": [
-        "Development"
-       ]
-      },
-      {
-       "title": "Alivus Life Sciences acquires 65.01% stake in IQGEN-X Pharma",
+       "title": "Gabriel India schedules investor meetings in London and Edinburgh for late November",
        "source": "scanx.trade",
-       "date": "2026-11-11",
-       "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNUWtIbnRYLXVwNmY4VWV4ZmV2dkc5QXZBWTU3d2g0NURhdFppcFgzaHZ1Mm5mY0xhMFFqT2hsTm9mMHQxcXBJNHRHSkkwYlNoSjY3YlBjUGVjMDcwYUlmaWRuR0FtNVhVSWhDUVB2MklHWm8zN2xBOUdwLXdyd3dsbGZIdmJxNVNuQWJ6RE9PbUVKRWp0Rk1nNGRCbHlVeE9jMU5pbnh0czZlTTBQVHBmNnk2amRCam5lem5icFNYZ3ZXUQ?oc=5",
-       "tags": [
-        "Development"
-       ]
-      },
-      {
-       "title": "Alivus Life Sciences ALIVUS acquires 65% stake in IQGEN-X Pharma",
-       "source": "Kalkine India",
-       "date": "2026-11-11",
-       "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOdHB2dnpMaTBHczZ1VjlQOHFpWGpldF8ydTJ6SFlNWmh5Rjl0aXo2ZGp0TzVsOXMyUzUxZkVNOHY4QVdtbHFnaGNjMTRwVWNNUXI4WVIxWVVZRzVvcXVnRlhiTGJaUkQxNko4THNCRzNGRkl6aFFvcDhjcUVqbUdwN18wcUxPRGloSnpEb0lXNVRrWGhXRzQ3ZGhEaGVRNXphemw1TFdYa3RsRUxsT21MeHI0YzV3Z1p5WkRR?oc=5",
-       "tags": [
-        "Development"
-       ]
+       "date": "2026-11-19",
+       "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQMXE5eWxmZk5neUhHTnJIZ2V6SzNESVFwLTc0Q2M0TWNfeDhuUzhhVGNTeU9GY2MyaTJjT1JiRWJkTmlOUHI2aW93S0MzYTlxOXAxN29PekI2ckVyS1dtcFhncE11STBXODZhOUJnQlRLUHB0b3A0Y1gzaVhPeERJNzdQNVFia0VldkFlRlRibV96Q09YdGJiU2p1OW9yeWd2b0gzZzlERHJYaGtvM2N1NWhIY0E5b1VILXJXQg?oc=5",
+       "tags": []
       }
      ],
-     "news_tags": [
-      "Development",
-      "Govt/policy"
-     ],
+     "news_tags": [],
      "news_risk": false,
      "final": "Candidate",
      "verify": "Promoter pledge, cash flow, liquidity: check on Screener.in",
-     "sector_peers": 3
+     "sector_peers": 0
     },
     {
      "symbol": "SAKAR",
      "name": "Sakar Healthcare Limited",
-     "sector": "Healthcare",
-     "industry": "Drug Manufacturers - Specialty & Generic",
-     "mcap_cr": 2199,
+     "sector": null,
+     "industry": null,
+     "mcap_cr": 2229,
      "price": 1001.65,
      "rsi_D": 50.9,
      "rsi_W": 54.3,
@@ -803,18 +856,9 @@
      "delivery_ratio": 0.67,
      "delivery_pct_5d": 56.4,
      "delivery_verdict": "Falling delivery",
-     "sector_index": "^CNXPHARMA",
-     "sector_trend": {
-      "index": "^CNXPHARMA",
-      "last": 29890.8,
-      "above_200dma": true,
-      "above_50dma": true,
-      "ret_3m": 9.9,
-      "rs_3m": 7.4,
-      "rsi_w": 76.8,
-      "date": "2026-12-03"
-     },
-     "sector_verdict": "Supportive",
+     "sector_index": null,
+     "sector_trend": null,
+     "sector_verdict": "Unknown",
      "fund": {
       "roce": 12.8,
       "sales_cagr": 23.6,
@@ -878,708 +922,14 @@
      "news_risk": false,
      "final": "Candidate",
      "verify": "Promoter pledge, cash flow, liquidity: check on Screener.in",
-     "sector_peers": 3
-    },
-    {
-     "symbol": "RADICO",
-     "name": "Radico Khaitan Limited",
-     "sector": "Consumer Defensive",
-     "industry": "Beverages - Wineries & Distilleries",
-     "mcap_cr": 61434,
-     "price": 4585.0,
-     "rsi_D": 51.5,
-     "rsi_W": 62.7,
-     "rsi_M": 75.2,
-     "rsi_Q": 80.4,
-     "hi52": 4808.6,
-     "dist_52w_pct": 4.7,
-     "breakout": null,
-     "cross": null,
-     "support": {
-      "daily_support": "swing low 4562.0 (+0.5% from price)",
-      "weekly_support": "20-week avg 4465.1 (+2.7% from price)",
-      "at_daily_support": true,
-      "at_weekly_support": true
-     },
-     "volume_ratio": 1.27,
-     "delivery_ratio": 0.98,
-     "delivery_pct_5d": 51.4,
-     "delivery_verdict": "Flat delivery",
-     "sector_index": "^CNXFMCG",
-     "sector_trend": {
-      "index": "^CNXFMCG",
-      "last": 48801.1,
-      "above_200dma": true,
-      "above_50dma": true,
-      "ret_3m": 6.0,
-      "rs_3m": 3.5,
-      "rsi_w": 55.7,
-      "date": "2026-12-03"
-     },
-     "sector_verdict": "Supportive",
-     "fund": {
-      "roce": 24.0,
-      "sales_cagr": 24.6,
-      "profit_cagr": 40.0,
-      "de": 0.24,
-      "cash_quality": 1.05,
-      "promoter": 42.9
-     },
-     "checks_passed": 6,
-     "checks_available": 6,
-     "fund_verdict": "Strong",
-     "red_flags": [],
-     "detail": [
-      {
-       "check": "ROCE %",
-       "value": 24.0,
-       "rule": ">= 20",
-       "result": "pass"
-      },
-      {
-       "check": "Sales growth (CAGR) %",
-       "value": 24.6,
-       "rule": ">= 20",
-       "result": "pass"
-      },
-      {
-       "check": "Profit growth (CAGR) %",
-       "value": 40.0,
-       "rule": ">= 20",
-       "result": "pass"
-      },
-      {
-       "check": "Debt / Equity",
-       "value": 0.24,
-       "rule": "<= 0.5",
-       "result": "pass"
-      },
-      {
-       "check": "Cash flow vs profit",
-       "value": 1.05,
-       "rule": ">= 0.7",
-       "result": "pass"
-      },
-      {
-       "check": "Promoter holding %",
-       "value": 42.9,
-       "rule": ">= 40",
-       "result": "pass"
-      }
-     ],
-     "news": [
-      {
-       "title": "Radico Khaitan to hold investor meetings at 360 One and CLSA events",
-       "source": "scanx.trade",
-       "date": "2026-11-10",
-       "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQcXJ6WmthRy1FcnFSR2RkSm0wcngxaUVaWFdmWEJGdXQ4WUNuX24wZmpLRktyb0FTcTgxbENCQXFXNXlhTy10V1I3MGFybVR0ekQyb2hycnFJNVhxRzdkTFZiQjJETVI5OENNWWhqUHpvZnZlZXd5NzN0bnVwU0FRT0lNeXhacFpMNG9tdUtfTXBGdTZfTXBxZzdVR0EwVU9RSTkwSXZucEZQaGZRSW05VWNZU0g?oc=5",
-       "tags": []
-      },
-      {
-       "title": "Radico Karnataka premium volumes more than double after duty cuts",
-       "source": "Multibagg AI",
-       "date": "2026-11-04",
-       "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPX1N5dU1MOEFINkhrMXIzbHk1eWdOMnNfMEFjRGZ4eHJUWlRiRnZsbWNmcXM0YWRjbDVXSElLRVMtd1JndlJRQTh4dnhCZmtVUnNIaG4yamtuVG9yRUpoekh4U1BxdFRZcDdYeDdPUXljNWxvRnQ4TzhkOEFUUXg1MzFZTWZmN2h6YkRuSlN4bkt2Q3I4WDBUeDBESkFJR2E5RWpmOWZUd3dIemtxNUpXUmRrNnhYUQ?oc=5",
-       "tags": [
-        "Govt/policy"
-       ]
-      },
-      {
-       "title": "Radico Khaitan (NSE:RADICO): What Is Behind the Investor Meet Scheduled for December 2026?",
-       "source": "Kalkine India",
-       "date": "2026-11-30",
-       "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNTjFMVjM0NkxFY1hVZERFOW1hazBlRkxRSWZwRlRsZDlGazB3c2tzbm44UGtDc2dPQnpKMGtua0taWWh5bXM0QWx0dUVQTW1DM0N1MVFCSTNfY29OTWtwMS1GcTVEeXI3SHZRdElfLWt1YlJidms5RXFsUVBjMXF5X2Z3RUt2S2FHZGRFaGZPOUVrMG5WWFR1cGVHZFY4NzNRN3FZMTVZNWoxUXN4dF9Rdk1mdlZxWDJlSlVkZG4xd003ckt6UUo4Mm5oNjREZw?oc=5",
-       "tags": [
-        "Risk"
-       ]
-      },
-      {
-       "title": "CLSA maintains Outperform on Radico Khaitan with target of \u20b94909",
-       "source": "scanx.trade",
-       "date": "2026-11-18",
-       "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPWkh4TlYyOWhVU1ljWDVHS25WYjZhN1J0LU14S0NqQ3RKcnpqWi12NzZJZmhZNy1mdEZoSHQ1WmJTcjRWVjV2emNlVmt2X1dPemE3blNRckVkN1N4N3FSSUlla2lOSVRHZXl4ZHhKS29wMmdpdThtQ2Z6NmtfZTdpZDRxSmdoM3ppUEY5RmxId09lbUNfeFdodjdWMkxsUWgzWG9SbHJPT1pfRF9OQmc?oc=5",
-       "tags": []
-      },
-      {
-       "title": "Radico Khaitan RADICO: Rampur Single Malt New Brand Launch",
-       "source": "Kalkine India",
-       "date": "2026-11-11",
-       "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNRWdTcjlkLVUzQkFCNXlCSm9zZVFGVVp2dVdaMV82QnRHUkIyNE5veXdkRGk5MWNMZWJnbG5yWWF4Uk1ZR3JqTEQ0bkRUWEJra1dxS000bVgtWWRKT0RxNkFNZmVXdWVLTXhhVklxM092Yl9GczFQV1R3OEFSRlh6bmZWQklBQjRkVm9zcDUtUm9vc2oza21sV1hkQXFDYVhuZkx0UnBwRjZhR1V2ckxhNE5XSnVOUU5xbHBMU3dNbkQwY3hxY3NiaQ?oc=5",
-       "tags": [
-        "Development"
-       ]
-      }
-     ],
-     "news_tags": [
-      "Development",
-      "Govt/policy",
-      "Risk"
-     ],
-     "news_risk": true,
-     "final": "Watch: check news and data",
-     "verify": "Promoter pledge, cash flow, liquidity: check on Screener.in",
-     "sector_peers": 1
-    },
-    {
-     "symbol": "GABRIEL",
-     "name": "Gabriel India Limited",
-     "sector": "Consumer Cyclical",
-     "industry": "Auto Parts",
-     "mcap_cr": 27408,
-     "price": 1430.2,
-     "rsi_D": 45.2,
-     "rsi_W": 64.2,
-     "rsi_M": 71.5,
-     "rsi_Q": 75.8,
-     "hi52": 1641.2,
-     "dist_52w_pct": 12.9,
-     "breakout": null,
-     "cross": null,
-     "support": {
-      "daily_support": "50-day avg 1431.1 (-0.1% from price)",
-      "weekly_support": "10-week avg 1438.6 (-0.6% from price)",
-      "at_daily_support": true,
-      "at_weekly_support": true
-     },
-     "volume_ratio": 0.36,
-     "delivery_ratio": 0.89,
-     "delivery_pct_5d": 50.0,
-     "delivery_verdict": "Flat delivery",
-     "sector_index": "^CNXAUTO",
-     "sector_trend": {
-      "index": "^CNXAUTO",
-      "last": 28128.9,
-      "above_200dma": true,
-      "above_50dma": true,
-      "ret_3m": -2.5,
-      "rs_3m": -5.0,
-      "rsi_w": 55.8,
-      "date": "2026-12-03"
-     },
-     "sector_verdict": "Supportive",
-     "fund": {
-      "roce": 22.8,
-      "sales_cagr": 16.3,
-      "profit_cagr": 24.0,
-      "de": 0.11,
-      "cash_quality": 1.07,
-      "promoter": 67.0
-     },
-     "checks_passed": 5,
-     "checks_available": 6,
-     "fund_verdict": "Strong",
-     "red_flags": [],
-     "detail": [
-      {
-       "check": "ROCE %",
-       "value": 22.8,
-       "rule": ">= 20",
-       "result": "pass"
-      },
-      {
-       "check": "Sales growth (CAGR) %",
-       "value": 16.3,
-       "rule": ">= 20",
-       "result": "fail"
-      },
-      {
-       "check": "Profit growth (CAGR) %",
-       "value": 24.0,
-       "rule": ">= 20",
-       "result": "pass"
-      },
-      {
-       "check": "Debt / Equity",
-       "value": 0.11,
-       "rule": "<= 0.5",
-       "result": "pass"
-      },
-      {
-       "check": "Cash flow vs profit",
-       "value": 1.07,
-       "rule": ">= 0.7",
-       "result": "pass"
-      },
-      {
-       "check": "Promoter holding %",
-       "value": 67.0,
-       "rule": ">= 40",
-       "result": "pass"
-      }
-     ],
-     "news": [
-      {
-       "title": "Gabriel India (NSEI:GABRIEL) Stock Forecast & Analyst Predictions",
-       "source": "Simply Wall St",
-       "date": "2026-11-29",
-       "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNWmlJX3RwTldua09QUFJhdTlUSkljM0w4TF9iRzc2S3F4MHdqSkJCNi1Gdm42RE8wQlZVTzRZbWk4b0EtRHotX3pZUnBvempzbTBZYVpZWS1jN08wRFNHV1dFTEhCQ2pNZ3U5NHV0YVluOFFxcXB5QldHbFZxU1F3SF95bHJqUS11RVc4?oc=5",
-       "tags": []
-      },
-      {
-       "title": "Gabriel India uploads written transcript of Q2FY27 earnings call",
-       "source": "scanx.trade",
-       "date": "2026-11-06",
-       "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOYnJZY0poOUg3OUdReEJhVVJpY1N5TjYzR2tWblNwb1dPQnk5MjBHTU1iOEVhMUtSX1ZsZklNNS1zZGZ3bFMzYk1SMzEtV3RXS3BGOHpVOFgzOXpaSUprQ1NsZTI5QzFkdTUxSE1zTzh2TTdDYnhwTG1NM0dXeFpxeTBjWnQ5eURqUkU2Q05rR01qY1QyQjB1LTMyY2FGX0Z1MmhFOHhIdk5BSU9EQm9sWlNiYjJOYUk?oc=5",
-       "tags": []
-      },
-      {
-       "title": "Greaves Cotton Limited (GREAVESCOT.BO) Stock Price, News, Quote & History",
-       "source": "Yahoo! Finance Canada",
-       "date": "2026-11-20",
-       "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFB0cGJMNXdrbUxOdHZpVlJsYjZKRzlDQ0lXRDZEcXpBZnhDSFE2NDJvOUlVY2hFNWV1QkRaSDQ2NEVCRDV5cHNHb3hZR0x5SlZucnVCT0lNbXZ2OFFJeVE?oc=5",
-       "tags": [
-        "Risk"
-       ]
-      },
-      {
-       "title": "Concerns Surrounding Gabriel India's (NSE:GABRIEL) Performance",
-       "source": "Simply Wall St",
-       "date": "2026-11-07",
-       "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPVVhUUVlqUExleHdZQWxHZ1dPVU9CYm9zZjFGZFl2Y0xGYnd5bjJQamUzWGxuWDUyemQtZy1YdnBsUkxweDhRSk1vSzNWcEhGamZmQjdTMG40elpRVG1yTkhnc08xUXBhNUdRS09hTXdpc1BpSHFIWEhiUFRBM2VJM05IZ19Wc1hjaWM3WmMxY0JrMFdVSzMwSlJtdGtRY0NleFIycnJjdEUwSnR5X3d4QTVIOHVhWmdLbHpteUFSRkk1dlB1cmc3X1BWNUFNM096YWVueTdpQdIB3AFBVV95cUxNdHFqeTMwNW8xdXZ5NDd1VmpVTDdDRWVJejA4WDRFR2FjY09rWEtmRUhhTVhRZjh6NWxJcGQ2NnRqSkpsYnV4TDZlWXEtbnNxdU9vX2R4YTc5bDlWTl9ZdjFBeTR5QWoyQVBfNHV3MzFVWUJTLUo2cU4tbW4zNGhvZVVmWlRUUlRpTlNUYWNfRVRpNmdmWTBCbHNmTDAzbDZqNUlGcUREdEdJUm1tSFJ6dnJiQ09DX2VyMGlFUk1GY3dNR0FFR1dnYnV6RFZsRjN5Z1VhNWxZaGVvR0Jq?oc=5",
-       "tags": []
-      },
-      {
-       "title": "Gabriel India schedules investor meetings in London and Edinburgh for late November",
-       "source": "scanx.trade",
-       "date": "2026-11-19",
-       "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQMXE5eWxmZk5neUhHTnJIZ2V6SzNESVFwLTc0Q2M0TWNfeDhuUzhhVGNTeU9GY2MyaTJjT1JiRWJkTmlOUHI2aW93S0MzYTlxOXAxN29PekI2ckVyS1dtcFhncE11STBXODZhOUJnQlRLUHB0b3A0Y1gzaVhPeERJNzdQNVFia0VldkFlRlRibV96Q09YdGJiU2p1OW9yeWd2b0gzZzlERHJYaGtvM2N1NWhIY0E5b1VILXJXQg?oc=5",
-       "tags": []
-      }
-     ],
-     "news_tags": [
-      "Risk"
-     ],
-     "news_risk": true,
-     "final": "Watch: check news and data",
-     "verify": "Promoter pledge, cash flow, liquidity: check on Screener.in",
-     "sector_peers": 4
-    },
-    {
-     "symbol": "GRWRHITECH",
-     "name": "Garware Hi-Tech Films Limited",
-     "sector": "Basic Materials",
-     "industry": "Specialty Chemicals",
-     "mcap_cr": 17494,
-     "price": 7530.0,
-     "rsi_D": 50.9,
-     "rsi_W": 67.2,
-     "rsi_M": 70.8,
-     "rsi_Q": 79.0,
-     "hi52": 7967.0,
-     "dist_52w_pct": 5.5,
-     "breakout": null,
-     "cross": null,
-     "support": {
-      "daily_support": "swing low 7325.0 (+2.8% from price)",
-      "weekly_support": "10-week avg 7296.6 (+3.2% from price)",
-      "at_daily_support": true,
-      "at_weekly_support": true
-     },
-     "volume_ratio": 0.24,
-     "delivery_ratio": 0.36,
-     "delivery_pct_5d": 43.3,
-     "delivery_verdict": "Falling delivery",
-     "sector_index": "^CNXMETAL",
-     "sector_trend": {
-      "index": "^CNXMETAL",
-      "last": 11823.8,
-      "above_200dma": false,
-      "above_50dma": false,
-      "ret_3m": -10.4,
-      "rs_3m": -12.9,
-      "rsi_w": 42.9,
-      "date": "2026-12-03"
-     },
-     "sector_verdict": "Weak",
-     "fund": {
-      "roce": 16.5,
-      "sales_cagr": 14.0,
-      "profit_cagr": 26.7,
-      "de": 0.01,
-      "cash_quality": 0.89,
-      "promoter": 62.5
-     },
-     "checks_passed": 4,
-     "checks_available": 6,
-     "fund_verdict": "Good",
-     "red_flags": [],
-     "detail": [
-      {
-       "check": "ROCE %",
-       "value": 16.5,
-       "rule": ">= 20",
-       "result": "fail"
-      },
-      {
-       "check": "Sales growth (CAGR) %",
-       "value": 14.0,
-       "rule": ">= 20",
-       "result": "fail"
-      },
-      {
-       "check": "Profit growth (CAGR) %",
-       "value": 26.7,
-       "rule": ">= 20",
-       "result": "pass"
-      },
-      {
-       "check": "Debt / Equity",
-       "value": 0.01,
-       "rule": "<= 0.5",
-       "result": "pass"
-      },
-      {
-       "check": "Cash flow vs profit",
-       "value": 0.89,
-       "rule": ">= 0.7",
-       "result": "pass"
-      },
-      {
-       "check": "Promoter holding %",
-       "value": 62.5,
-       "rule": ">= 40",
-       "result": "pass"
-      }
-     ],
-     "news": [
-      {
-       "title": "Garware Hi-Tech Films gets ad interim order in anti-dumping case",
-       "source": "scanx.trade",
-       "date": "2026-11-28",
-       "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxONDV3UGk4RTFSMlU5TEJETUN5SS04SUlLWEhqa29YaWdTQTNiSTZDNHNYRDY5SEZoZVQ0TnZrUWpiVUItQWhPSlZvekM1aXk1cmV4RTJRcGZWRGkxaWMzcm1CbHg0WTFMV29ZMS0yTEpFZkhQNkI1ZE1NdGI3czVjcVdFOGw1WGpYN1NRZVJUWE1KV2I5VkxfMjN3bGJvLTFERV92eG5jNE5hMGxkenNIT1JLVjF0elV6cWc?oc=5",
-       "tags": [
-        "Order"
-       ]
-      },
-      {
-       "title": "Garware Hi-Tech Films Limited Appoints Monika Garware CMD",
-       "source": "Multibagg AI",
-       "date": "2026-12-01",
-       "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNcTh1MTNObkVNbTRJRkUwX216Um1sNERUTEVfQmJxTU44NEZOUExnWVZ6TFJtZTdNWWZySFBOQ2U4SDgzXzFQdkMxRm1EYzFjYWxCdGRhNGZiaGhQbHdoeEhWSnZ0bE1Xd01FVTdCdGlYY2pObS1fdWpZcmE5TmpwSjQ0ZFBlZUg4YVE3dU13M0gzbnI4YmdfRDROX1lQY21iaTVyR3VOR2JQdjFEc1F5UA?oc=5",
-       "tags": [
-        "Risk"
-       ]
-      },
-      {
-       "title": "Garware Hi-Tech Films Ltd appoints Monika Garware as CMD; Shashikant Garware resigns",
-       "source": "Whispers in the Corridors",
-       "date": "2026-12-02",
-       "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNZFVadmdfVnkyVVpXaUNMNjk1bk5wVk5NYjEtdHJJaTBjTG1fbHY4S0c3bFdJS1E3VWthZUxKYWFBZm9MY0pBeVJaUTJjZjdVeXp6eVBscnduc01QRU1OUUY4ZEtsUDBRZE5Cd0QyNWhESWtQN0U4WEthYmlQdzZwZ3NMQmIzdjNfczZxTHhXbnFSM3JRT1NUQnh4bk54WjVmNGdJTENHNmhHT2gzZGRKTHpINGhIRE92dFE2Z3FwZw?oc=5",
-       "tags": [
-        "Risk"
-       ]
-      },
-      {
-       "title": "Garware Hi-Tech Films Limited Announces CFO Changes, Effective November 26, 2026",
-       "source": "www.marketscreener.com",
-       "date": "2026-11-26",
-       "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOM0JENExkYXhNLXpqVDgzam5xcThNM0E2Q1N2Y2lwelZGVEZXNmtJeXhDRXJxQzhLNDVhWlZILW5VNVZ5eXVTNW1Ucjk0cGNaVWgxM0JhUHJNOFM2bExQY0pkU0pxQ2NKcE5TeUEyUlI0b2ZSM3ZpYk9uRk5TdDFGaGZYd3FRS19veHREQnRSXzYxRlhxYVNNQ29Jdlk5dURFWkppVkpVYnNxN2k0THB2WnhrR2tEclE2T18xQUZlZ0lON0JLcEVzT0pCOA?oc=5",
-       "tags": [
-        "Risk"
-       ]
-      },
-      {
-       "title": "Garware Hi-Tech Films Limited Announces Executive Changes, Effective December 01, 2026",
-       "source": "www.marketscreener.com",
-       "date": "2026-12-01",
-       "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNX3NnOGVucHFoa0x4SEpJRldwdUFEc3ZJX0ZmWDRnZGppWEF3R0pxWkFOTWpqa0FSeWl1eHM5OUk1d2J1MnAtUjZMM0ZoSV9sUmdKYW81YjlHVlkwTnp2Z0VnOVl2WDlPMGVQNWNzem9uMkRnZ01uZlpqOTF0LVRlN0ptYVpQNXNOMXNQanNicmttbXFKN0VUSm5RT0VycjhvQllHeWVpaGxDR1h2WVZGaXd5cTlrZWNEZXBiM3VzUHFrR0RLNHdIcFF6aUNJelBGYzdF?oc=5",
-       "tags": [
-        "Risk"
-       ]
-      }
-     ],
-     "news_tags": [
-      "Order",
-      "Risk"
-     ],
-     "news_risk": true,
-     "final": "Watch: check news and data",
-     "verify": "Promoter pledge, cash flow, liquidity: check on Screener.in",
-     "sector_peers": 4
-    },
-    {
-     "symbol": "WHEELS",
-     "name": "Wheels India Limited",
-     "sector": "Consumer Cyclical",
-     "industry": "Auto Parts",
-     "mcap_cr": 6035,
-     "price": 2246.8,
-     "rsi_D": 50.9,
-     "rsi_W": 58.2,
-     "rsi_M": 73.2,
-     "rsi_Q": 79.0,
-     "hi52": 2452.7,
-     "dist_52w_pct": 8.4,
-     "breakout": null,
-     "cross": null,
-     "support": {
-      "daily_support": "50-day avg 2258.6 (-0.5% from price)",
-      "weekly_support": "10-week avg 2239.8 (+0.3% from price)",
-      "at_daily_support": true,
-      "at_weekly_support": true
-     },
-     "volume_ratio": 0.28,
-     "delivery_ratio": 0.63,
-     "delivery_pct_5d": 43.2,
-     "delivery_verdict": "Falling delivery",
-     "sector_index": "^CNXAUTO",
-     "sector_trend": {
-      "index": "^CNXAUTO",
-      "last": 28128.9,
-      "above_200dma": true,
-      "above_50dma": true,
-      "ret_3m": -2.5,
-      "rs_3m": -5.0,
-      "rsi_w": 55.8,
-      "date": "2026-12-03"
-     },
-     "sector_verdict": "Supportive",
-     "fund": {
-      "roce": 22.4,
-      "sales_cagr": 5.9,
-      "profit_cagr": 41.0,
-      "de": 0.74,
-      "cash_quality": 3.67,
-      "promoter": 55.2
-     },
-     "checks_passed": 4,
-     "checks_available": 6,
-     "fund_verdict": "Good",
-     "red_flags": [],
-     "detail": [
-      {
-       "check": "ROCE %",
-       "value": 22.4,
-       "rule": ">= 20",
-       "result": "pass"
-      },
-      {
-       "check": "Sales growth (CAGR) %",
-       "value": 5.9,
-       "rule": ">= 20",
-       "result": "fail"
-      },
-      {
-       "check": "Profit growth (CAGR) %",
-       "value": 41.0,
-       "rule": ">= 20",
-       "result": "pass"
-      },
-      {
-       "check": "Debt / Equity",
-       "value": 0.74,
-       "rule": "<= 0.5",
-       "result": "fail"
-      },
-      {
-       "check": "Cash flow vs profit",
-       "value": 3.67,
-       "rule": ">= 0.7",
-       "result": "pass"
-      },
-      {
-       "check": "Promoter holding %",
-       "value": 55.2,
-       "rule": ">= 40",
-       "result": "pass"
-      }
-     ],
-     "news": [
-      {
-       "title": "Wheels India seeks approval for \u20b9180 crore preferential equity issue",
-       "source": "scanx.trade",
-       "date": "2026-11-22",
-       "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPelAtR1hFYTNZdjlFRE5QVWFOdGYtT3pBMUN5RXVvNHlvejlqdzZ6YkQzTXhPUEZZUkNTQWhwYzdkUFNQeFoybjZ3LUtXRGlmbVNleFpHN2dCbFJUOER0S0Fzd3Rad0w1N1BsZjRNWk9wckJGUXZmWFhySERDUEVOYjJxNjJNUXVGOXRWaHBZVkpDdFFGeHY2LUdQX29GYk9uUzJTQXdiMnNOYldEODBqdWdhRHU?oc=5",
-       "tags": []
-      },
-      {
-       "title": "Wheels India's (NSE:WHEELS) Earnings Are Of Questionable Quality",
-       "source": "Simply Wall St",
-       "date": "2026-11-06",
-       "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOMlB6ZWZsMmtqVkdPZXlRVDFoVkh0QmxNbGNsVXlrZ0Z1S3VrelowRzZrUlBOS3F3MkdEX3EzTV9qbWFBSzZtUVBYVGlubGZ4cVBvWDRoZEVjZVRqcDJEbVN3SVVuQU5EWmFlWEw3UnFzN0NGb0w5WDdKUVdRMnRPM1RWekw0cVZQQmp6d0R1czI4RlZSVFN3V1NjZXpnR3lvZmw4ZXR0X05JWHdkZDMyTGhXZUhrdktsNC04c0ZobmJoSVExVnVTYk0xb2Jnb1BvYnBXT09XNNIB3AFBVV95cUxQaTRsdmYwbVRJTTJkN0xkVEZZRzlRUmpTUnhBbjRSYUhRdzUxTUVWUXdsNmFVZElsWXdqN2VEZ19oOVoyUUFpZUdpVGEwM204QWNqLTFCMUlXOWN1QVEzNlJsdHRpZlBFNk82dTc2UjU2RThLUDFKUHJ5em9xb3dTcWJCVHc0UXM0Q2c0TDFJeEZDLTMwejl0b215NWVCVS1SV3BMbExra0kwcm9XZmZsSkZNdEIwMlZpRHlaT29YTHU1aDFYR0I3OUVVMy1iRHNNcUdHLVNmc25RMXhk?oc=5",
-       "tags": []
-      },
-      {
-       "title": "TSF Investments exits TVS Holdings for Rs 822.51 crore in October",
-       "source": "Multibagg AI",
-       "date": "2026-11-12",
-       "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOQ1paTkg3TWc2aHNydVQ2dTZaV3daRVdQVW5Bb1RqS3pNbGJMdVd2X1BieGM4MkVnNVkwVHA2ZWdhXzJ3RGFWd2FBU0I1UjlPa3VZTFNGRWctaS1JTDNnempIbEFSOFBOSmJEcXJRQ25tTkx4dHJMS2dmUzJTc3RtU0RkWW15Q1U3dDVsemVaSjJHcnpINDJGZ2dNeGx3Z2dkYzBCaWJjT2gyV1hPVHZlRXF1YXBtR0p5ZHIzcw?oc=5",
-       "tags": []
-      },
-      {
-       "title": "TSF Investments TSFINV Q2 FY27 Unaudited Results",
-       "source": "Kalkine India",
-       "date": "2026-11-11",
-       "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQcDhmN0hYWDlra2Z2UC1qUHhxX29wRzRXVkJQWUEwV1p0LVlGNHhiUHBVZ19SOHFxRmJwN1FvZVBuUGUxTVdpV25CRF8zeDRKWXhlUGhCYkMyWDZiZzQwS0N0b0tWUjRsUjlsU0RTSDM0SnQtU3k1Q200aUEzUWxScGlNZkZ5TjlLTmdqdm04UDRyNzlnZTdqeWlXMF9pX3dKcFZ4QkNHVVJiei1lWlE?oc=5",
-       "tags": [
-        "Development",
-        "Risk"
-       ]
-      },
-      {
-       "title": "Valliappan Subramaniam Appointed VP-HR At SDF",
-       "source": "BW People",
-       "date": "2026-12-02",
-       "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQNmNiM2MzVVRIS1gxV1JKa0RyUDJlVUs2LUNmLW9ZaFlVZGlrSElHU19vcUM5bTQycy1WNHBsVXItdVZJOVNzSmowc0ZmM2lRWmpnQ2hpbks1UG1NTHpLams5NHg0VUpOWThBOFFtMGIyRFdVUVZyc1BNcXQ2Tk1hSFdwWS02ejlBRlNoaA?oc=5",
-       "tags": [
-        "Risk"
-       ]
-      }
-     ],
-     "news_tags": [
-      "Development",
-      "Risk"
-     ],
-     "news_risk": true,
-     "final": "Watch: check news and data",
-     "verify": "Promoter pledge, cash flow, liquidity: check on Screener.in",
-     "sector_peers": 4
-    },
-    {
-     "symbol": "STEELCAS",
-     "name": "Steelcast Limited",
-     "sector": "Basic Materials",
-     "industry": "Steel",
-     "mcap_cr": 3644,
-     "price": 360.05,
-     "rsi_D": 49.4,
-     "rsi_W": 55.7,
-     "rsi_M": 72.7,
-     "rsi_Q": 90.5,
-     "hi52": 387.55,
-     "dist_52w_pct": 7.1,
-     "breakout": null,
-     "cross": null,
-     "support": {
-      "daily_support": "50-day avg 359.8 (+0.1% from price)",
-      "weekly_support": "10-week avg 356.9 (+0.9% from price)",
-      "at_daily_support": true,
-      "at_weekly_support": true
-     },
-     "volume_ratio": 0.22,
-     "delivery_ratio": 0.4,
-     "delivery_pct_5d": 49.3,
-     "delivery_verdict": "Falling delivery",
-     "sector_index": "^CNXMETAL",
-     "sector_trend": {
-      "index": "^CNXMETAL",
-      "last": 11823.8,
-      "above_200dma": false,
-      "above_50dma": false,
-      "ret_3m": -10.4,
-      "rs_3m": -12.9,
-      "rsi_w": 42.9,
-      "date": "2026-12-03"
-     },
-     "sector_verdict": "Weak",
-     "fund": {
-      "roce": 28.6,
-      "sales_cagr": -3.5,
-      "profit_cagr": 7.2,
-      "de": 0.0,
-      "cash_quality": 1.04,
-      "promoter": 58.3
-     },
-     "checks_passed": 4,
-     "checks_available": 6,
-     "fund_verdict": "Good",
-     "red_flags": [],
-     "detail": [
-      {
-       "check": "ROCE %",
-       "value": 28.6,
-       "rule": ">= 20",
-       "result": "pass"
-      },
-      {
-       "check": "Sales growth (CAGR) %",
-       "value": -3.5,
-       "rule": ">= 20",
-       "result": "fail"
-      },
-      {
-       "check": "Profit growth (CAGR) %",
-       "value": 7.2,
-       "rule": ">= 20",
-       "result": "fail"
-      },
-      {
-       "check": "Debt / Equity",
-       "value": 0.0,
-       "rule": "<= 0.5",
-       "result": "pass"
-      },
-      {
-       "check": "Cash flow vs profit",
-       "value": 1.04,
-       "rule": ">= 0.7",
-       "result": "pass"
-      },
-      {
-       "check": "Promoter holding %",
-       "value": 58.3,
-       "rule": ">= 40",
-       "result": "pass"
-      }
-     ],
-     "news": [
-      {
-       "title": "Steelcast Limited (NSE:STEELCAS) Looks Interesting, And It's About To Pay A Dividend",
-       "source": "Simply Wall St",
-       "date": "2026-11-17",
-       "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQU3BPUDNjVWMwWTBEbktKU1B3SFdvLTlsVEdkU0RsbjZzTEs4cVlyNG5aaF9fb2MwWnVpRUtqWE5HV1pXRE5iU0JuSGJzYkw3VkVKSGRUMUNyTEVjV19XcUtaRXg2Q3V3WGZ5UktEQXFSSm1LanVXQWNVM3RNOFRISWxvR0M5bkxNZ1FNX3ctWWk2cDNOa19FSXFYRHNSWVdpWnhsaTA2SzhTdXk5UmpVVW5fY0VGQ3VwSHRtU0NRZ05nQ3NseDBKZWlGY3BPdWl6RC1FR0530gHbAUFVX3lxTE1yeU1lbFROc2NhTXdUQnk5Nk5tM2lIVmtMeG1DLVAxOE1wM1ljaG1JUkFwQXdjeVNEdU1YZXZDMHdMTENBQWtZZS1JVWdWZVpvWTUxa1JGOG5iLWRXS2dQRXlsVHNYbkZQX3JfenFUaHJlTGhFeVkzdHBVRW1ZZmIxQkQtVDVtNS1OZmNlSzF6MGxzbi1PR0FjdUFfUXJpanlNMXY2VUdJR0RjTGlOczZhUE5nRW5mSjhlN1p0cmpiaUVYeDIyYXUycmthTVVmcWhyZVhOWkg0dUFWTQ?oc=5",
-       "tags": [
-        "Risk"
-       ]
-      },
-      {
-       "title": "HAPPY STEELS LIMITED Share Price",
-       "source": "Upstox",
-       "date": "2026-11-27",
-       "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE41UGQ3eEg3M1B5aUVHVGtqcUNDcm9CRldIaWQ0UlhqMVVxX29NMF9GcXJ0N1BVcEJJdnFoY1dNZDBPUG5hOUdOUGxjWExNclRWMmYwTmVwbnZkTDhtSmE2Y2hETEREOGlubjJR?oc=5",
-       "tags": [
-        "Risk"
-       ]
-      },
-      {
-       "title": "Steelcast sees Q3 margin pressure before Q4 pass-through",
-       "source": "Multibagg AI",
-       "date": "2026-11-19",
-       "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOTlJyUVlnREcweEdjeXVBU3dQR05nUC1DNi1SOFkwVWZzZGdEMEYzVmEwMUk1Q042czVZZEJCT0txek9zc2c2U2g1UkJRZF9GNGltTjJ5bHBrMFMyYXhHQXVFU2dOS1NtTXRMdFd3cG5acmFLQzB2dGpCV3p6clpmUkpLeXdyc0tEcjNhdXprRXE5WUN3cXotSkVKeTgzR2hRZE9MaC1NUEZuU0V0bjdnSVI0NA?oc=5",
-       "tags": []
-      },
-      {
-       "title": "Steelcast (NSE:STEELCAS) Q2 FY27: Revenue Up 29%, Interim Dividend",
-       "source": "Kalkine India",
-       "date": "2026-11-16",
-       "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOdlVnbGVHc2NfV2FvenFpcWJsa1QyRXRNeUk3Z2tWclZORFRkYUVheTFWZndRR3VWZGtPamFxTWxqWFNmaVo4WjRNQ2VZUmtzRVNTVTVvSC1pM0k1UENaTjJSSVhkQXc5ZUpDSV9aOVRzUmJobjM5ZW5lT2FMUGlSTlQ2NDBPT2lfU3Z6T244MFRScGlBYm8tTnI3V2RzVjNSb0lfdnJWN2VpdkJpWnJPQkxlWUVCODlQZmoxS1FJSXNLY1djOWx3R2p1MkplcjhucFpOcXBHRTVqYlNBU3pRUE5zUG9iaXNic0xnTVZ3?oc=5",
-       "tags": [
-        "Development"
-       ]
-      },
-      {
-       "title": "Sterling Tools Share Price - Live NSE: STERTOOLS Stock Price & Chart",
-       "source": "Upstox",
-       "date": "2026-11-27",
-       "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5MdWVxdHNDYnhpd1dyWFdCMDEzV3RIa2FiTlhsU1pKVEVXREkxTTQwZVBkbFRXQ1JoZDBCcmR5MXU2OXFDb3JvMzVSNmx6alFXUXN6c1lNYTJIaW9uYmRsdUIwNk9od3lvancyVGlB?oc=5",
-       "tags": []
-      }
-     ],
-     "news_tags": [
-      "Development",
-      "Risk"
-     ],
-     "news_risk": true,
-     "final": "Watch: check news and data",
-     "verify": "Promoter pledge, cash flow, liquidity: check on Screener.in",
-     "sector_peers": 4
+     "sector_peers": 0
     },
     {
      "symbol": "TVSMOTOR",
      "name": "TVS Motor Company Limited",
-     "sector": "Consumer Cyclical",
-     "industry": "Auto Manufacturers",
-     "mcap_cr": 208624,
+     "sector": null,
+     "industry": null,
+     "mcap_cr": 208507,
      "price": 4390.0,
      "rsi_D": 49.2,
      "rsi_W": 63.7,
@@ -1599,28 +949,19 @@
      "delivery_ratio": 1.27,
      "delivery_pct_5d": 54.8,
      "delivery_verdict": "Rising delivery",
-     "sector_index": "^CNXAUTO",
-     "sector_trend": {
-      "index": "^CNXAUTO",
-      "last": 28128.9,
-      "above_200dma": true,
-      "above_50dma": true,
-      "ret_3m": -2.5,
-      "rs_3m": -5.0,
-      "rsi_w": 55.8,
-      "date": "2026-12-03"
-     },
-     "sector_verdict": "Supportive",
+     "sector_index": null,
+     "sector_trend": null,
+     "sector_verdict": "Unknown",
      "fund": {
       "roce": 28.8,
       "sales_cagr": 20.2,
       "profit_cagr": 31.5,
       "de": 3.43,
       "cash_quality": 0.59,
-      "promoter": 52.3
+      "promoter": null
      },
-     "checks_passed": 4,
-     "checks_available": 6,
+     "checks_passed": 3,
+     "checks_available": 5,
      "fund_verdict": "Weak (red flag)",
      "red_flags": [
       "High debt (D/E 3.43)"
@@ -1658,9 +999,9 @@
       },
       {
        "check": "Promoter holding %",
-       "value": 52.3,
+       "value": null,
        "rule": ">= 40",
-       "result": "pass"
+       "result": "n/a"
       }
      ],
      "news": [
@@ -1676,10 +1017,7 @@
        "source": "Multibagg AI",
        "date": "2026-12-03",
        "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOUWlTUHN4RG1PT3NmelFBczZWZUpiZ3FuaGg5d0hHaWlwZDloWVhLajFIa3dhdW1kZlFfeGVzYVl6X2xWV0F6MThwR3JFbUloRF9jRWhwOC1mOFFkVFB6UE5uZVI5dEpsVUhaeF9Ecm8wOHpqMklSRlRXRjNuYjRXbFdyZ1cxUGVucVd6MWE0eExMOWNzV0hSYktBNDQ2a0QwR25vSQ?oc=5",
-       "tags": [
-        "Development",
-        "Risk"
-       ]
+       "tags": []
       },
       {
        "title": "TVS Motor signs MoU for \u20b92,000 crore investment in Tamil Nadu",
@@ -1703,21 +1041,620 @@
        "tags": []
       }
      ],
+     "news_tags": [],
+     "news_risk": false,
+     "final": "Avoid for long term (momentum only)",
+     "verify": "Promoter pledge, cash flow, liquidity: check on Screener.in",
+     "sector_peers": 0
+    },
+    {
+     "symbol": "KARURVYSYA",
+     "name": "Karur Vysya Bank Limited",
+     "sector": null,
+     "industry": null,
+     "mcap_cr": 32092,
+     "price": 332.0,
+     "rsi_D": 34.3,
+     "rsi_W": 63.9,
+     "rsi_M": 71.0,
+     "rsi_Q": 86.6,
+     "hi52": 393.5,
+     "dist_52w_pct": 15.6,
+     "breakout": null,
+     "cross": null,
+     "support": {
+      "daily_support": "swing low 330.2 (+0.5% from price)",
+      "weekly_support": "swing low 326.6 (+1.7% from price)",
+      "at_daily_support": true,
+      "at_weekly_support": true
+     },
+     "volume_ratio": 2.59,
+     "delivery_ratio": 1.94,
+     "delivery_pct_5d": 55.5,
+     "delivery_verdict": "Rising delivery",
+     "sector_index": null,
+     "sector_trend": null,
+     "sector_verdict": "Unknown",
+     "fund": {
+      "roce": null,
+      "sales_cagr": 18.7,
+      "profit_cagr": 31.4,
+      "de": 0.19,
+      "cash_quality": 1.14,
+      "promoter": null
+     },
+     "checks_passed": 3,
+     "checks_available": 4,
+     "fund_verdict": "Weak",
+     "red_flags": [],
+     "detail": [
+      {
+       "check": "ROCE %",
+       "value": null,
+       "rule": ">= 20",
+       "result": "n/a"
+      },
+      {
+       "check": "Sales growth (CAGR) %",
+       "value": 18.7,
+       "rule": ">= 20",
+       "result": "fail"
+      },
+      {
+       "check": "Profit growth (CAGR) %",
+       "value": 31.4,
+       "rule": ">= 20",
+       "result": "pass"
+      },
+      {
+       "check": "Debt / Equity",
+       "value": 0.19,
+       "rule": "<= 0.5",
+       "result": "pass"
+      },
+      {
+       "check": "Cash flow vs profit",
+       "value": 1.14,
+       "rule": ">= 0.7",
+       "result": "pass"
+      },
+      {
+       "check": "Promoter holding %",
+       "value": null,
+       "rule": ">= 40",
+       "result": "n/a"
+      }
+     ],
+     "news": [
+      {
+       "title": "Karur Vysya Bank (BSE:590003) Stock Forecast & Analyst Predictions",
+       "source": "Simply Wall St",
+       "date": "2026-11-27",
+       "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQYUtnMWQtdHd4RENFckR0OGZEM2lvQWRHYU5tNE1kaUxBd1l1dTRKNzdGblRxMHplS1hXelB4aXc1cVcwLUEtUVUwcjRmNVpUU1MtZjY2YUZtcHNEeXVLMGtYZFdmSVZ6NGlGZGNoa21VbjFEMEQ1QklSSmxiTERhdXlOM0ROQQ?oc=5",
+       "tags": []
+      },
+      {
+       "title": "The Karnataka Bank Limited (KTKBANK.BO) stock price, news, quote and history",
+       "source": "Yahoo Finance UK",
+       "date": "2026-11-24",
+       "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5ubF9pYlpGU0dZQ0JnNVk1N3dUUnJKbEpST1k4YkNfQkVOWnJQVHdjUWhWWVNfM3I0R3pERTNxX0JPSW9uZWtwNkwxbTJuclctVmZhSWNsMk9mUQ?oc=5",
+       "tags": []
+      },
+      {
+       "title": "Karur Vysya Bank (NSEI:KARURVYSYA) Stock Forecast & Analyst Predictions",
+       "source": "Simply Wall St",
+       "date": "2026-11-27",
+       "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPbGZNMFRoNVRFNnM3U3F5b1FiZkZ5b2ozdk1DbjBpdTFzejRaZGJ0aXM0YktoNjc2Nm1reWFLbFBPSWI1VUpleG1tTFdkZDhzZjFwdkZOelJaSGEtREMxUThUVWQ2R203SkNNZjhPdVFCRFYtb2ZhNVdTdHozR2FWY0hFVU94bFJhZWdv?oc=5",
+       "tags": []
+      },
+      {
+       "title": "KVB Tax Saving Deposit: 6.55% Rate, Five-Year Lock-in, Tax and DICGC Cover",
+       "source": "TaxGuru",
+       "date": "2026-11-30",
+       "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNaU9MNkR1NjRVNHZMMF8zSUEwVkRDclZzV25WQzJsa0U4ckN0QTVfZ21NN0Q3dU9hSWRPaUdUUzNweWZNcm9pLW1QM0VhcVZFdFVwcEp2NUUxTFVNMmtUdFNEN1hCeGRfaEpYY0pvUUdLenFtU0RxRUFJM0o0aVhSSjhSUXJ4N2NMS0VCV3p0WFd1ckt6bHg3ZkJSVUI5Z0k?oc=5",
+       "tags": [
+        "Govt/policy"
+       ]
+      },
+      {
+       "title": "Karur Vysya Bank to Open Two New Branches in Kalyan and Ahmedabad on November 20 and 23, 2026",
+       "source": "EquityBulls",
+       "date": "2026-11-17",
+       "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPcWlodGNjcDktNkhvaW5hM09rSGVudUdoWTcwSkdmeU5kaVNTTEpjQTJhT1pwcGV3Q0lqQ29rR19hVFpxQVYtVTBrWEpySDk4Q2Q4cmQ1cFlUTzVuRTl6a0RCVWdCaXlwTmV5UkdhUEdjTURpSGhJTWRRaEpnS3UtdV9jcWhhYzc3ZHBubmpR?oc=5",
+       "tags": []
+      }
+     ],
      "news_tags": [
-      "Development",
+      "Govt/policy"
+     ],
+     "news_risk": false,
+     "final": "Avoid for long term (momentum only)",
+     "verify": "Promoter pledge, cash flow, liquidity: check on Screener.in",
+     "sector_peers": 0
+    },
+    {
+     "symbol": "GRWRHITECH",
+     "name": "Garware Hi-Tech Films Limited",
+     "sector": null,
+     "industry": null,
+     "mcap_cr": 17494,
+     "price": 7530.0,
+     "rsi_D": 50.9,
+     "rsi_W": 67.2,
+     "rsi_M": 70.8,
+     "rsi_Q": 79.0,
+     "hi52": 7967.0,
+     "dist_52w_pct": 5.5,
+     "breakout": null,
+     "cross": null,
+     "support": {
+      "daily_support": "swing low 7325.0 (+2.8% from price)",
+      "weekly_support": "10-week avg 7296.6 (+3.2% from price)",
+      "at_daily_support": true,
+      "at_weekly_support": true
+     },
+     "volume_ratio": 0.24,
+     "delivery_ratio": 0.36,
+     "delivery_pct_5d": 43.3,
+     "delivery_verdict": "Falling delivery",
+     "sector_index": null,
+     "sector_trend": null,
+     "sector_verdict": "Unknown",
+     "fund": {
+      "roce": 16.5,
+      "sales_cagr": 14.0,
+      "profit_cagr": 26.7,
+      "de": 0.01,
+      "cash_quality": 0.89,
+      "promoter": null
+     },
+     "checks_passed": 3,
+     "checks_available": 5,
+     "fund_verdict": "Weak",
+     "red_flags": [],
+     "detail": [
+      {
+       "check": "ROCE %",
+       "value": 16.5,
+       "rule": ">= 20",
+       "result": "fail"
+      },
+      {
+       "check": "Sales growth (CAGR) %",
+       "value": 14.0,
+       "rule": ">= 20",
+       "result": "fail"
+      },
+      {
+       "check": "Profit growth (CAGR) %",
+       "value": 26.7,
+       "rule": ">= 20",
+       "result": "pass"
+      },
+      {
+       "check": "Debt / Equity",
+       "value": 0.01,
+       "rule": "<= 0.5",
+       "result": "pass"
+      },
+      {
+       "check": "Cash flow vs profit",
+       "value": 0.89,
+       "rule": ">= 0.7",
+       "result": "pass"
+      },
+      {
+       "check": "Promoter holding %",
+       "value": null,
+       "rule": ">= 40",
+       "result": "n/a"
+      }
+     ],
+     "news": [
+      {
+       "title": "Garware Hi-Tech Films Ltd appoints Monika Garware as CMD; Shashikant Garware resigns",
+       "source": "Whispers in the Corridors",
+       "date": "2026-12-02",
+       "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQT3c5ZGFZdVNybllJYjNrUmRKVnpnNkh6VHNILWRoUXAwenp0SzZrckhucUdFcDZyeldKRmdDWWhHVnBqLVNZbjNjaTBXeHc1TDg1NVh6Ym5xaDRNVjlnVnI1VWxRR1ZaUHlhUnZDejZyWUl5UkdkSFpqSGo5U1BtQjRDVmdCeU9sTVJuT2ozM2Zrb2pabWdhY0hFbTNzWFZ2RVg1SW1nV1prT0IxYm1ZU0U4VVBiOTBfQ201Qkl0U28?oc=5",
+       "tags": [
+        "Risk"
+       ]
+      },
+      {
+       "title": "Garware Hi-Tech Films gets ad interim order in anti-dumping case",
+       "source": "scanx.trade",
+       "date": "2026-11-28",
+       "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxONDV3UGk4RTFSMlU5TEJETUN5SS04SUlLWEhqa29YaWdTQTNiSTZDNHNYRDY5SEZoZVQ0TnZrUWpiVUItQWhPSlZvekM1aXk1cmV4RTJRcGZWRGkxaWMzcm1CbHg0WTFMV29ZMS0yTEpFZkhQNkI1ZE1NdGI3czVjcVdFOGw1WGpYN1NRZVJUWE1KV2I5VkxfMjN3bGJvLTFERV92eG5jNE5hMGxkenNIT1JLVjF0elV6cWc?oc=5",
+       "tags": [
+        "Order"
+       ]
+      },
+      {
+       "title": "Garware Hi-Tech Films Limited Appoints Monika Garware CMD",
+       "source": "Multibagg AI",
+       "date": "2026-12-01",
+       "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNcTh1MTNObkVNbTRJRkUwX216Um1sNERUTEVfQmJxTU44NEZOUExnWVZ6TFJtZTdNWWZySFBOQ2U4SDgzXzFQdkMxRm1EYzFjYWxCdGRhNGZiaGhQbHdoeEhWSnZ0bE1Xd01FVTdCdGlYY2pObS1fdWpZcmE5TmpwSjQ0ZFBlZUg4YVE3dU13M0gzbnI4YmdfRDROX1lQY21iaTVyR3VOR2JQdjFEc1F5UA?oc=5",
+       "tags": []
+      },
+      {
+       "title": "Garware Hi-Tech Films Limited Announces CFO Changes, Effective November 26, 2026",
+       "source": "www.marketscreener.com",
+       "date": "2026-11-26",
+       "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOM0JENExkYXhNLXpqVDgzam5xcThNM0E2Q1N2Y2lwelZGVEZXNmtJeXhDRXJxQzhLNDVhWlZILW5VNVZ5eXVTNW1Ucjk0cGNaVWgxM0JhUHJNOFM2bExQY0pkU0pxQ2NKcE5TeUEyUlI0b2ZSM3ZpYk9uRk5TdDFGaGZYd3FRS19veHREQnRSXzYxRlhxYVNNQ29Jdlk5dURFWkppVkpVYnNxN2k0THB2WnhrR2tEclE2T18xQUZlZ0lON0JLcEVzT0pCOA?oc=5",
+       "tags": []
+      },
+      {
+       "title": "Garware Hi-Tech Films Limited Announces Executive Changes, Effective December 01, 2026",
+       "source": "www.marketscreener.com",
+       "date": "2026-12-01",
+       "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNX3NnOGVucHFoa0x4SEpJRldwdUFEc3ZJX0ZmWDRnZGppWEF3R0pxWkFOTWpqa0FSeWl1eHM5OUk1d2J1MnAtUjZMM0ZoSV9sUmdKYW81YjlHVlkwTnp2Z0VnOVl2WDlPMGVQNWNzem9uMkRnZ01uZlpqOTF0LVRlN0ptYVpQNXNOMXNQanNicmttbXFKN0VUSm5RT0VycjhvQllHeWVpaGxDR1h2WVZGaXd5cTlrZWNEZXBiM3VzUHFrR0RLNHdIcFF6aUNJelBGYzdF?oc=5",
+       "tags": []
+      }
+     ],
+     "news_tags": [
+      "Order",
       "Risk"
      ],
      "news_risk": true,
      "final": "Avoid for long term (momentum only)",
      "verify": "Promoter pledge, cash flow, liquidity: check on Screener.in",
-     "sector_peers": 4
+     "sector_peers": 0
+    },
+    {
+     "symbol": "ALIVUS",
+     "name": "Alivus Life Sciences Limited",
+     "sector": null,
+     "industry": null,
+     "mcap_cr": 17367,
+     "price": 1415.0,
+     "rsi_D": 49.2,
+     "rsi_W": 61.0,
+     "rsi_M": 72.7,
+     "rsi_Q": 71.9,
+     "hi52": 1520.7,
+     "dist_52w_pct": 7.0,
+     "breakout": null,
+     "cross": null,
+     "support": {
+      "daily_support": "swing low 1403.4 (+0.8% from price)",
+      "weekly_support": "10-week avg 1388.2 (+1.9% from price)",
+      "at_daily_support": true,
+      "at_weekly_support": true
+     },
+     "volume_ratio": 0.61,
+     "delivery_ratio": 0.55,
+     "delivery_pct_5d": 64.5,
+     "delivery_verdict": "Falling delivery",
+     "sector_index": null,
+     "sector_trend": null,
+     "sector_verdict": "Unknown",
+     "fund": {
+      "roce": 21.8,
+      "sales_cagr": 6.9,
+      "profit_cagr": 6.5,
+      "de": 0.02,
+      "cash_quality": 0.9,
+      "promoter": null
+     },
+     "checks_passed": 3,
+     "checks_available": 5,
+     "fund_verdict": "Weak",
+     "red_flags": [],
+     "detail": [
+      {
+       "check": "ROCE %",
+       "value": 21.8,
+       "rule": ">= 20",
+       "result": "pass"
+      },
+      {
+       "check": "Sales growth (CAGR) %",
+       "value": 6.9,
+       "rule": ">= 20",
+       "result": "fail"
+      },
+      {
+       "check": "Profit growth (CAGR) %",
+       "value": 6.5,
+       "rule": ">= 20",
+       "result": "fail"
+      },
+      {
+       "check": "Debt / Equity",
+       "value": 0.02,
+       "rule": "<= 0.5",
+       "result": "pass"
+      },
+      {
+       "check": "Cash flow vs profit",
+       "value": 0.9,
+       "rule": ">= 0.7",
+       "result": "pass"
+      },
+      {
+       "check": "Promoter holding %",
+       "value": null,
+       "rule": ">= 40",
+       "result": "n/a"
+      }
+     ],
+     "news": [
+      {
+       "title": "SoftBank Group Sells 2.72 crore Lenskart shares; Alivus Life Sciences Promoter Offloads 2.31% Holding",
+       "source": "Kotak Neo",
+       "date": "2026-11-07",
+       "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQQU4wSldNNkY3eXpET0djUjdsMFVrRHA4dTlOemNWejJCUnhFMmI5dGZVX3RyNGxVVGJmTE5vMExlb0F3TzZUYklRTGIwMXFrYXFrY0x6akk2VE1ra0l0MEtRTjlrZnR4eXF5eEJlSk1Oa1NwQTZXbnhCN2pISUg2bjZMU1RUTDVZejFYNmNkMVFZcy1Pekw0QWRvYkl2RHFSMkRwLW5n?oc=5",
+       "tags": []
+      },
+      {
+       "title": "Nirma reduces Alivus Life Sciences stake to 71.74% after selling 2.99%",
+       "source": "scanx.trade",
+       "date": "2026-11-07",
+       "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQQ3ZTcVhfUDNrdUpCNFYwcTdIQU15bGZNSzFRT1FmdUZzY0RCaXppLVZIdjBWTEt6X2x5VUc1WWV6ZmRqWk8tT25jR3ItZkI0VmtpckxkbFp1WEhxNWVvSFgyYXZtNFdyLXBaVFpGVFE3ZVBuc0FlZkRhSkEyXzgxMzhKRGlUNFhMWUZiSUozd2ZaZV9wTlJ2Y0ZjT2FjN2hqVVVlMUZ1UERPQ3A1VElFX0ZxNkFpVkU?oc=5",
+       "tags": []
+      },
+      {
+       "title": "Alivus Life Sciences Completes 76% IQGEN-X Pharma Stake Purchase",
+       "source": "Multibagg AI",
+       "date": "2026-11-27",
+       "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNZzJLT2xwNlR4b0xETlNlcy02WEpYWjdqaFIydEZOdTJCR1RMVWxpMWxVZHJMUmxXR0t0aFFwU3V0YnpZU2k0a203R29lMVRhWXc3TkVreWR1NEx5TllOOFpfYlc4OFBZb3dwcm1OamU3MEJwYndXMmhYamtUNVEwelZkSThjNWhKcDVsTF94dkRNY1RvR3dpZG83amxXbW55ck9hdzR4dEs0dGtNWXc?oc=5",
+       "tags": []
+      },
+      {
+       "title": "Alivus Life Sciences acquires 65.01% stake in IQGEN-X Pharma",
+       "source": "scanx.trade",
+       "date": "2026-11-11",
+       "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNUWtIbnRYLXVwNmY4VWV4ZmV2dkc5QXZBWTU3d2g0NURhdFppcFgzaHZ1Mm5mY0xhMFFqT2hsTm9mMHQxcXBJNHRHSkkwYlNoSjY3YlBjUGVjMDcwYUlmaWRuR0FtNVhVSWhDUVB2MklHWm8zN2xBOUdwLXdyd3dsbGZIdmJxNVNuQWJ6RE9PbUVKRWp0Rk1nNGRCbHlVeE9jMU5pbnh0czZlTTBQVHBmNnk2amRCam5lem5icFNYZ3ZXUQ?oc=5",
+       "tags": [
+        "Development"
+       ]
+      },
+      {
+       "title": "Alivus Life Sciences ALIVUS acquires 65% stake in IQGEN-X Pharma",
+       "source": "Kalkine India",
+       "date": "2026-11-11",
+       "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOdHB2dnpMaTBHczZ1VjlQOHFpWGpldF8ydTJ6SFlNWmh5Rjl0aXo2ZGp0TzVsOXMyUzUxZkVNOHY4QVdtbHFnaGNjMTRwVWNNUXI4WVIxWVVZRzVvcXVnRlhiTGJaUkQxNko4THNCRzNGRkl6aFFvcDhjcUVqbUdwN18wcUxPRGloSnpEb0lXNVRrWGhXRzQ3ZGhEaGVRNXphemw1TFdYa3RsRUxsT21MeHI0YzV3Z1p5WkRR?oc=5",
+       "tags": [
+        "Development"
+       ]
+      }
+     ],
+     "news_tags": [
+      "Development"
+     ],
+     "news_risk": false,
+     "final": "Avoid for long term (momentum only)",
+     "verify": "Promoter pledge, cash flow, liquidity: check on Screener.in",
+     "sector_peers": 0
+    },
+    {
+     "symbol": "NAZARA",
+     "name": "Nazara Technologies Limited",
+     "sector": null,
+     "industry": null,
+     "mcap_cr": 14485,
+     "price": 391.0,
+     "rsi_D": 45.8,
+     "rsi_W": 54.9,
+     "rsi_M": 68.4,
+     "rsi_Q": 64.5,
+     "hi52": 430.4,
+     "dist_52w_pct": 9.2,
+     "breakout": null,
+     "cross": null,
+     "support": {
+      "daily_support": null,
+      "weekly_support": "20-week avg 378.2 (+3.4% from price)",
+      "at_daily_support": false,
+      "at_weekly_support": true
+     },
+     "volume_ratio": 0.38,
+     "delivery_ratio": 0.57,
+     "delivery_pct_5d": 56.5,
+     "delivery_verdict": "Falling delivery",
+     "sector_index": null,
+     "sector_trend": null,
+     "sector_verdict": "Unknown",
+     "fund": {
+      "roce": 1.8,
+      "sales_cagr": 18.8,
+      "profit_cagr": 34.5,
+      "de": 0.06,
+      "cash_quality": 1.34,
+      "promoter": null
+     },
+     "checks_passed": 3,
+     "checks_available": 5,
+     "fund_verdict": "Weak",
+     "red_flags": [],
+     "detail": [
+      {
+       "check": "ROCE %",
+       "value": 1.8,
+       "rule": ">= 20",
+       "result": "fail"
+      },
+      {
+       "check": "Sales growth (CAGR) %",
+       "value": 18.8,
+       "rule": ">= 20",
+       "result": "fail"
+      },
+      {
+       "check": "Profit growth (CAGR) %",
+       "value": 34.5,
+       "rule": ">= 20",
+       "result": "pass"
+      },
+      {
+       "check": "Debt / Equity",
+       "value": 0.06,
+       "rule": "<= 0.5",
+       "result": "pass"
+      },
+      {
+       "check": "Cash flow vs profit",
+       "value": 1.34,
+       "rule": ">= 0.7",
+       "result": "pass"
+      },
+      {
+       "check": "Promoter holding %",
+       "value": null,
+       "rule": ">= 40",
+       "result": "n/a"
+      }
+     ],
+     "news": [
+      {
+       "title": "Nazara Technologies utilises \u20b9500.006 crore preferential issue, reports deviation in fund usage",
+       "source": "Business Upturn",
+       "date": "2026-11-14",
+       "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQYUpEWjhWbGlrLUF1SE9oUzBoZW9RYVduYlo1Zmd2Y0k4Qy1yZnM5YmxIT2RiM1BNdTJNcEFCb0VMU1hQOHJpLWJ3bGhZV0xuRFNXRkhESDYybE9mY1kzbFhnb1A0dmFEVnlvNUNpbXdOR2R4RFZfeG9rbGoyMDFXY0pWS0EwZmRILTc4SEZsU3M0c20xTnlSS0N3R0JVOFJVQ3h1UVY5eDV2ZG5DUlR4QzVZbkFfanhUUV94UTJDSmZSVnJaMnBCSXpXYlE?oc=5",
+       "tags": []
+      },
+      {
+       "title": "Nazara Technologies reports on preferential issue proceeds utilization for Q2 FY27",
+       "source": "InvestyWise",
+       "date": "2026-11-14",
+       "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQSFZOajdVaUpLaFl2OVVNTDZyZzl4Y1FDNlV2WV9OZkF2SEFacjViRk5lXzVKYjlGdGFQYnhfV2YyZWRFSVlhRzNlMGVwQ2RRLXNqRG8xWFBxaWt0OEdIN3dvMk13LXJtX0Y1YlRmYXRlREdDY1UxYWExV21WbWhaN21ER3lZS1NMX1NlYXZB?oc=5",
+       "tags": [
+        "Development"
+       ]
+      }
+     ],
+     "news_tags": [
+      "Development"
+     ],
+     "news_risk": false,
+     "final": "Avoid for long term (momentum only)",
+     "verify": "Promoter pledge, cash flow, liquidity: check on Screener.in",
+     "sector_peers": 0
+    },
+    {
+     "symbol": "SOUTHBANK",
+     "name": "The South Indian Bank Limited",
+     "sector": null,
+     "industry": null,
+     "mcap_cr": 14255,
+     "price": 54.46,
+     "rsi_D": 39.9,
+     "rsi_W": 67.7,
+     "rsi_M": 77.5,
+     "rsi_Q": 72.4,
+     "hi52": 61.86,
+     "dist_52w_pct": 12.0,
+     "breakout": null,
+     "cross": null,
+     "support": {
+      "daily_support": "50-day avg 53.9 (+1.1% from price)",
+      "weekly_support": "10-week avg 54.6 (-0.2% from price)",
+      "at_daily_support": true,
+      "at_weekly_support": true
+     },
+     "volume_ratio": 1.43,
+     "delivery_ratio": 1.02,
+     "delivery_pct_5d": 49.8,
+     "delivery_verdict": "Flat delivery",
+     "sector_index": null,
+     "sector_trend": null,
+     "sector_verdict": "Unknown",
+     "fund": {
+      "roce": null,
+      "sales_cagr": 9.5,
+      "profit_cagr": 23.4,
+      "de": 0.3,
+      "cash_quality": 2.25,
+      "promoter": null
+     },
+     "checks_passed": 3,
+     "checks_available": 4,
+     "fund_verdict": "Weak",
+     "red_flags": [],
+     "detail": [
+      {
+       "check": "ROCE %",
+       "value": null,
+       "rule": ">= 20",
+       "result": "n/a"
+      },
+      {
+       "check": "Sales growth (CAGR) %",
+       "value": 9.5,
+       "rule": ">= 20",
+       "result": "fail"
+      },
+      {
+       "check": "Profit growth (CAGR) %",
+       "value": 23.4,
+       "rule": ">= 20",
+       "result": "pass"
+      },
+      {
+       "check": "Debt / Equity",
+       "value": 0.3,
+       "rule": "<= 0.5",
+       "result": "pass"
+      },
+      {
+       "check": "Cash flow vs profit",
+       "value": 2.25,
+       "rule": ">= 0.7",
+       "result": "pass"
+      },
+      {
+       "check": "Promoter holding %",
+       "value": null,
+       "rule": ">= 40",
+       "result": "n/a"
+      }
+     ],
+     "news": [
+      {
+       "title": "The Karnataka Bank Limited (KTKBANK.BO) stock price, news, quote and history",
+       "source": "Yahoo Finance UK",
+       "date": "2026-11-24",
+       "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5ubF9pYlpGU0dZQ0JnNVk1N3dUUnJKbEpST1k4YkNfQkVOWnJQVHdjUWhWWVNfM3I0R3pERTNxX0JPSW9uZWtwNkwxbTJuclctVmZhSWNsMk9mUQ?oc=5",
+       "tags": []
+      },
+      {
+       "title": "The South Indian Bank Ltd. Announces Management Changes",
+       "source": "www.marketscreener.com",
+       "date": "2026-11-25",
+       "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQUy0zdWVBd2ozQlZ3YU5EbDh5bUVxVDBKQ2loQnFFWnJqZkl3aVlvLTA3NnpaRkFULS00U2I2UTE2Y25kemlYWGJQdmNjY1U2OVpQR0dGemNIM3oxZWZ1cEdzUnkwaGFiamNGbFB4MEpLaTQ0YndSaS1iNk9xbExfcG0yYzRMUGpibUtzVTNnTUNEcTUzMXo0d1lJbmlqZWlTY3RnOEpqaUZjWFE?oc=5",
+       "tags": []
+      },
+      {
+       "title": "ICICI Bank Limited (ICICIBANK.BO) Stock Price, News, Quote & History",
+       "source": "Yahoo! Finance Canada",
+       "date": "2026-12-01",
+       "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5zZXdaSWJXdjdwSXNqbThBWURJVmlCUktjYmF2dHNqZnJMNjdReUpFUUtsQlZEY0o0OWpBWnEtdXN1MWNwVXFaLVhVVVpad0RNWGpRR19GSGFGLThm?oc=5",
+       "tags": []
+      },
+      {
+       "title": "Madras High Court Allows Writ Petition Seeking Entry of Sale Certificate in Book I Without Stamp Duty. Registering Authority Directed to Comply with Section 89(4) of Registration Act, 1908 for Sale Certificate Issued Under SARFAESI Act.",
+       "source": "Lawtext",
+       "date": "2026-12-01",
+       "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE50UWtRWVU1a2x1S1RhX1hucXNtTlM5QnBrLVJOelJ2SG8ybWtEU1N5bkJHakUtY2RJQjVKM1RVS2tmcEM5TEhtMTVOLXFwcnJiUUotOFpBZ3NFajdPMkMwUXRyeENSdw?oc=5",
+       "tags": [
+        "Govt/policy"
+       ]
+      }
+     ],
+     "news_tags": [
+      "Govt/policy"
+     ],
+     "news_risk": false,
+     "final": "Avoid for long term (momentum only)",
+     "verify": "Promoter pledge, cash flow, liquidity: check on Screener.in",
+     "sector_peers": 0
     },
     {
      "symbol": "MANORAMA",
      "name": "Manorama Industries Limited",
-     "sector": "Consumer Defensive",
-     "industry": "Packaged Foods",
-     "mcap_cr": 11482,
+     "sector": null,
+     "industry": null,
+     "mcap_cr": 10861,
      "price": 1819.0,
      "rsi_D": 41.7,
      "rsi_W": 54.5,
@@ -1737,28 +1674,19 @@
      "delivery_ratio": 0.75,
      "delivery_pct_5d": 57.6,
      "delivery_verdict": "Falling delivery",
-     "sector_index": "^CNXFMCG",
-     "sector_trend": {
-      "index": "^CNXFMCG",
-      "last": 48801.1,
-      "above_200dma": true,
-      "above_50dma": true,
-      "ret_3m": 6.0,
-      "rs_3m": 3.5,
-      "rsi_w": 55.7,
-      "date": "2026-12-03"
-     },
-     "sector_verdict": "Supportive",
+     "sector_index": null,
+     "sector_trend": null,
+     "sector_verdict": "Unknown",
      "fund": {
       "roce": 47.4,
       "sales_cagr": 57.6,
       "profit_cagr": 96.2,
       "de": 0.52,
       "cash_quality": 0.11,
-      "promoter": 67.3
+      "promoter": null
      },
-     "checks_passed": 4,
-     "checks_available": 6,
+     "checks_passed": 3,
+     "checks_available": 5,
      "fund_verdict": "Weak (red flag)",
      "red_flags": [
       "Cash flow far below profit"
@@ -1796,9 +1724,9 @@
       },
       {
        "check": "Promoter holding %",
-       "value": 67.3,
+       "value": null,
        "rule": ">= 40",
-       "result": "pass"
+       "result": "n/a"
       }
      ],
      "news": [
@@ -1823,7 +1751,9 @@
        "source": "Kalkine India",
        "date": "2026-11-10",
        "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOczdqRGgzdHVEdERLN3lkSGh2QVFUekNqdmM2YUJjaEo5NkRfNUNiTV9TZER5SzhScjJhSGlHdkI1LVQ5OElkR0hiU3Y3eDlOXzBXVUxIcEFtT3ZqWE94N0Y0aXloTjJOY1I3ekpudE5aTTJnTF9UQ0llMWZ5aURMZXhpelJVWmhrRlgzbWpGZ1BLRkprVWRjN0JlUjVqVFNPbTNKSWdGT1JfQThrZDl3S2psQU1GMHdTeEVSQnUyS25xdjJx?oc=5",
-       "tags": []
+       "tags": [
+        "Development"
+       ]
       },
       {
        "title": "Manorama Industries seeks approval for Deep Saraf as MD, Singh as Chairman",
@@ -1846,14 +1776,14 @@
      "news_risk": false,
      "final": "Avoid for long term (momentum only)",
      "verify": "Promoter pledge, cash flow, liquidity: check on Screener.in",
-     "sector_peers": 1
+     "sector_peers": 0
     },
     {
      "symbol": "SPECTRUM",
      "name": "Spectrum Electrical Industries Limited",
-     "sector": "Industrials",
-     "industry": "Electrical Equipment & Parts",
-     "mcap_cr": 6837,
+     "sector": null,
+     "industry": null,
+     "mcap_cr": 6287,
      "price": 4001.1,
      "rsi_D": 47.8,
      "rsi_W": 61.4,
@@ -1873,28 +1803,19 @@
      "delivery_ratio": 0.83,
      "delivery_pct_5d": 66.1,
      "delivery_verdict": "Flat delivery",
-     "sector_index": "^CNXINFRA",
-     "sector_trend": {
-      "index": "^CNXINFRA",
-      "last": 9466.0,
-      "above_200dma": true,
-      "above_50dma": true,
-      "ret_3m": 3.1,
-      "rs_3m": 0.6,
-      "rsi_w": 56.4,
-      "date": "2026-12-03"
-     },
-     "sector_verdict": "Supportive",
+     "sector_index": null,
+     "sector_trend": null,
+     "sector_verdict": "Unknown",
      "fund": {
       "roce": 16.3,
       "sales_cagr": 25.5,
       "profit_cagr": 73.9,
       "de": 1.02,
       "cash_quality": 0.81,
-      "promoter": 81.0
+      "promoter": null
      },
-     "checks_passed": 4,
-     "checks_available": 6,
+     "checks_passed": 3,
+     "checks_available": 5,
      "fund_verdict": "Weak (red flag)",
      "red_flags": [
       "High debt (D/E 1.02)"
@@ -1932,9 +1853,9 @@
       },
       {
        "check": "Promoter holding %",
-       "value": 81.0,
+       "value": null,
        "rule": ">= 40",
-       "result": "pass"
+       "result": "n/a"
       }
      ],
      "news": [
@@ -1952,9 +1873,7 @@
        "source": "Multibagg AI",
        "date": "2026-11-07",
        "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQbWw4dDc5bE5jbm9SZHFJTVo1UzJzdmNudWFMbVdqTkYyQ3hRaUhUclg3SUNNWnZOV3h2WTZvYjlfeGFLWlJiUmV4RWhWbVFHVUZIZ1VxWm5KUWxxT05iRXhYRWFRcmJxTUdyampiSVIzX3dSTXpxNS02U3QxMlh5M0VNY0Z0c1RtVnZUd3VWZHY0d2lyV2stQk1va21JRE5ld3lmMzVxWVdwVXp1aWRVQTVIblhmQy16eTh2Z1dyRl9ZMjI1bElQT3dLYw?oc=5",
-       "tags": [
-        "Risk"
-       ]
+       "tags": []
       },
       {
        "title": "Spectrum Electrical Industries Q2 FY27 Results Published",
@@ -1967,165 +1886,272 @@
       }
      ],
      "news_tags": [
-      "Development",
-      "Risk"
+      "Development"
      ],
-     "news_risk": true,
+     "news_risk": false,
      "final": "Avoid for long term (momentum only)",
      "verify": "Promoter pledge, cash flow, liquidity: check on Screener.in",
-     "sector_peers": 1
+     "sector_peers": 0
     },
     {
-     "symbol": "KARURVYSYA",
-     "name": "Karur Vysya Bank Limited",
-     "sector": "Financial Services",
-     "industry": "Banks - Regional",
-     "mcap_cr": 32093,
-     "price": 332.0,
-     "rsi_D": 34.3,
-     "rsi_W": 63.9,
-     "rsi_M": 71.0,
-     "rsi_Q": 86.6,
-     "hi52": 393.5,
-     "dist_52w_pct": 15.6,
+     "symbol": "WHEELS",
+     "name": "Wheels India Limited",
+     "sector": null,
+     "industry": null,
+     "mcap_cr": 5490,
+     "price": 2246.8,
+     "rsi_D": 50.9,
+     "rsi_W": 58.2,
+     "rsi_M": 73.2,
+     "rsi_Q": 79.0,
+     "hi52": 2452.7,
+     "dist_52w_pct": 8.4,
      "breakout": null,
      "cross": null,
      "support": {
-      "daily_support": "swing low 330.2 (+0.5% from price)",
-      "weekly_support": "swing low 326.6 (+1.7% from price)",
+      "daily_support": "50-day avg 2258.6 (-0.5% from price)",
+      "weekly_support": "10-week avg 2239.8 (+0.3% from price)",
       "at_daily_support": true,
       "at_weekly_support": true
      },
-     "volume_ratio": 2.59,
-     "delivery_ratio": 1.94,
-     "delivery_pct_5d": 55.5,
-     "delivery_verdict": "Rising delivery",
-     "sector_index": "NIFTY_FIN_SERVICE.NS",
-     "sector_trend": {
-      "index": "NIFTY_FIN_SERVICE.NS",
-      "last": 28613.0,
-      "above_200dma": true,
-      "above_50dma": true,
-      "ret_3m": 8.8,
-      "rs_3m": 6.3,
-      "rsi_w": 64.5,
-      "date": "2026-12-03"
-     },
-     "sector_verdict": "Supportive",
+     "volume_ratio": 0.28,
+     "delivery_ratio": 0.63,
+     "delivery_pct_5d": 43.2,
+     "delivery_verdict": "Falling delivery",
+     "sector_index": null,
+     "sector_trend": null,
+     "sector_verdict": "Unknown",
      "fund": {
-      "roce": null,
-      "sales_cagr": 18.7,
-      "profit_cagr": 31.4,
-      "de": 0.19,
-      "cash_quality": 1.14,
-      "promoter": 1.1
+      "roce": 22.4,
+      "sales_cagr": 5.9,
+      "profit_cagr": 41.0,
+      "de": 0.74,
+      "cash_quality": 3.67,
+      "promoter": null
      },
      "checks_passed": 3,
      "checks_available": 5,
-     "fund_verdict": "Weak (red flag)",
-     "red_flags": [
-      "Low promoter holding"
-     ],
+     "fund_verdict": "Weak",
+     "red_flags": [],
      "detail": [
       {
        "check": "ROCE %",
-       "value": null,
+       "value": 22.4,
        "rule": ">= 20",
-       "result": "n/a"
+       "result": "pass"
       },
       {
        "check": "Sales growth (CAGR) %",
-       "value": 18.7,
+       "value": 5.9,
        "rule": ">= 20",
        "result": "fail"
       },
       {
        "check": "Profit growth (CAGR) %",
-       "value": 31.4,
+       "value": 41.0,
        "rule": ">= 20",
        "result": "pass"
       },
       {
        "check": "Debt / Equity",
-       "value": 0.19,
+       "value": 0.74,
        "rule": "<= 0.5",
-       "result": "pass"
+       "result": "fail"
       },
       {
        "check": "Cash flow vs profit",
-       "value": 1.14,
+       "value": 3.67,
        "rule": ">= 0.7",
        "result": "pass"
       },
       {
        "check": "Promoter holding %",
-       "value": 1.1,
+       "value": null,
        "rule": ">= 40",
-       "result": "fail"
+       "result": "n/a"
       }
      ],
      "news": [
       {
-       "title": "Karur Vysya Bank (BSE:590003) Stock Forecast & Analyst Predictions",
+       "title": "Wheels India seeks approval for \u20b9180 crore preferential equity issue",
+       "source": "scanx.trade",
+       "date": "2026-11-22",
+       "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPelAtR1hFYTNZdjlFRE5QVWFOdGYtT3pBMUN5RXVvNHlvejlqdzZ6YkQzTXhPUEZZUkNTQWhwYzdkUFNQeFoybjZ3LUtXRGlmbVNleFpHN2dCbFJUOER0S0Fzd3Rad0w1N1BsZjRNWk9wckJGUXZmWFhySERDUEVOYjJxNjJNUXVGOXRWaHBZVkpDdFFGeHY2LUdQX29GYk9uUzJTQXdiMnNOYldEODBqdWdhRHU?oc=5",
+       "tags": []
+      },
+      {
+       "title": "Wheels India's (NSE:WHEELS) Earnings Are Of Questionable Quality",
        "source": "Simply Wall St",
-       "date": "2026-11-27",
-       "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQYUtnMWQtdHd4RENFckR0OGZEM2lvQWRHYU5tNE1kaUxBd1l1dTRKNzdGblRxMHplS1hXelB4aXc1cVcwLUEtUVUwcjRmNVpUU1MtZjY2YUZtcHNEeXVLMGtYZFdmSVZ6NGlGZGNoa21VbjFEMEQ1QklSSmxiTERhdXlOM0ROQQ?oc=5",
+       "date": "2026-11-06",
+       "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOMlB6ZWZsMmtqVkdPZXlRVDFoVkh0QmxNbGNsVXlrZ0Z1S3VrelowRzZrUlBOS3F3MkdEX3EzTV9qbWFBSzZtUVBYVGlubGZ4cVBvWDRoZEVjZVRqcDJEbVN3SVVuQU5EWmFlWEw3UnFzN0NGb0w5WDdKUVdRMnRPM1RWekw0cVZQQmp6d0R1czI4RlZSVFN3V1NjZXpnR3lvZmw4ZXR0X05JWHdkZDMyTGhXZUhrdktsNC04c0ZobmJoSVExVnVTYk0xb2Jnb1BvYnBXT09XNNIB3AFBVV95cUxQaTRsdmYwbVRJTTJkN0xkVEZZRzlRUmpTUnhBbjRSYUhRdzUxTUVWUXdsNmFVZElsWXdqN2VEZ19oOVoyUUFpZUdpVGEwM204QWNqLTFCMUlXOWN1QVEzNlJsdHRpZlBFNk82dTc2UjU2RThLUDFKUHJ5em9xb3dTcWJCVHc0UXM0Q2c0TDFJeEZDLTMwejl0b215NWVCVS1SV3BMbExra0kwcm9XZmZsSkZNdEIwMlZpRHlaT29YTHU1aDFYR0I3OUVVMy1iRHNNcUdHLVNmc25RMXhk?oc=5",
+       "tags": []
+      },
+      {
+       "title": "TSF Investments exits TVS Holdings for Rs 822.51 crore in October",
+       "source": "Multibagg AI",
+       "date": "2026-11-12",
+       "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOQ1paTkg3TWc2aHNydVQ2dTZaV3daRVdQVW5Bb1RqS3pNbGJMdVd2X1BieGM4MkVnNVkwVHA2ZWdhXzJ3RGFWd2FBU0I1UjlPa3VZTFNGRWctaS1JTDNnempIbEFSOFBOSmJEcXJRQ25tTkx4dHJMS2dmUzJTc3RtU0RkWW15Q1U3dDVsemVaSjJHcnpINDJGZ2dNeGx3Z2dkYzBCaWJjT2gyV1hPVHZlRXF1YXBtR0p5ZHIzcw?oc=5",
+       "tags": []
+      },
+      {
+       "title": "TSF Investments TSFINV Q2 FY27 Unaudited Results",
+       "source": "Kalkine India",
+       "date": "2026-11-11",
+       "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQcDhmN0hYWDlra2Z2UC1qUHhxX29wRzRXVkJQWUEwV1p0LVlGNHhiUHBVZ19SOHFxRmJwN1FvZVBuUGUxTVdpV25CRF8zeDRKWXhlUGhCYkMyWDZiZzQwS0N0b0tWUjRsUjlsU0RTSDM0SnQtU3k1Q200aUEzUWxScGlNZkZ5TjlLTmdqdm04UDRyNzlnZTdqeWlXMF9pX3dKcFZ4QkNHVVJiei1lWlE?oc=5",
        "tags": [
-        "Govt/policy"
+        "Development"
        ]
       },
       {
-       "title": "The Karnataka Bank Limited (KTKBANK.BO) stock price, news, quote and history",
-       "source": "Yahoo Finance UK",
-       "date": "2026-11-24",
-       "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5ubF9pYlpGU0dZQ0JnNVk1N3dUUnJKbEpST1k4YkNfQkVOWnJQVHdjUWhWWVNfM3I0R3pERTNxX0JPSW9uZWtwNkwxbTJuclctVmZhSWNsMk9mUQ?oc=5",
-       "tags": [
-        "Govt/policy",
-        "Risk"
-       ]
-      },
-      {
-       "title": "Karur Vysya Bank (NSEI:KARURVYSYA) Stock Forecast & Analyst Predictions",
-       "source": "Simply Wall St",
-       "date": "2026-11-27",
-       "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPbGZNMFRoNVRFNnM3U3F5b1FiZkZ5b2ozdk1DbjBpdTFzejRaZGJ0aXM0YktoNjc2Nm1reWFLbFBPSWI1VUpleG1tTFdkZDhzZjFwdkZOelJaSGEtREMxUThUVWQ2R203SkNNZjhPdVFCRFYtb2ZhNVdTdHozR2FWY0hFVU94bFJhZWdv?oc=5",
-       "tags": [
-        "Govt/policy"
-       ]
-      },
-      {
-       "title": "KVB Tax Saving Deposit: 6.55% Rate, Five-Year Lock-in, Tax and DICGC Cover",
-       "source": "TaxGuru",
-       "date": "2026-11-30",
-       "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNaU9MNkR1NjRVNHZMMF8zSUEwVkRDclZzV25WQzJsa0U4ckN0QTVfZ21NN0Q3dU9hSWRPaUdUUzNweWZNcm9pLW1QM0VhcVZFdFVwcEp2NUUxTFVNMmtUdFNEN1hCeGRfaEpYY0pvUUdLenFtU0RxRUFJM0o0aVhSSjhSUXJ4N2NMS0VCV3p0WFd1ckt6bHg3ZkJSVUI5Z0k?oc=5",
-       "tags": [
-        "Govt/policy"
-       ]
-      },
-      {
-       "title": "Karur Vysya Bank to Open Two New Branches in Kalyan and Ahmedabad on November 20 and 23, 2026",
-       "source": "EquityBulls",
-       "date": "2026-11-17",
-       "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPcWlodGNjcDktNkhvaW5hM09rSGVudUdoWTcwSkdmeU5kaVNTTEpjQTJhT1pwcGV3Q0lqQ29rR19hVFpxQVYtVTBrWEpySDk4Q2Q4cmQ1cFlUTzVuRTl6a0RCVWdCaXlwTmV5UkdhUEdjTURpSGhJTWRRaEpnS3UtdV9jcWhhYzc3ZHBubmpR?oc=5",
-       "tags": [
-        "Govt/policy"
-       ]
+       "title": "Valliappan Subramaniam Appointed VP-HR At SDF",
+       "source": "BW People",
+       "date": "2026-12-02",
+       "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQNmNiM2MzVVRIS1gxV1JKa0RyUDJlVUs2LUNmLW9ZaFlVZGlrSElHU19vcUM5bTQycy1WNHBsVXItdVZJOVNzSmowc0ZmM2lRWmpnQ2hpbks1UG1NTHpLams5NHg0VUpOWThBOFFtMGIyRFdVUVZyc1BNcXQ2Tk1hSFdwWS02ejlBRlNoaA?oc=5",
+       "tags": []
       }
      ],
      "news_tags": [
-      "Govt/policy",
-      "Risk"
+      "Development"
      ],
-     "news_risk": true,
+     "news_risk": false,
      "final": "Avoid for long term (momentum only)",
      "verify": "Promoter pledge, cash flow, liquidity: check on Screener.in",
-     "sector_peers": 3
+     "sector_peers": 0
+    },
+    {
+     "symbol": "STEELCAS",
+     "name": "Steelcast Limited",
+     "sector": null,
+     "industry": null,
+     "mcap_cr": 3644,
+     "price": 360.05,
+     "rsi_D": 49.4,
+     "rsi_W": 55.7,
+     "rsi_M": 72.7,
+     "rsi_Q": 90.5,
+     "hi52": 387.55,
+     "dist_52w_pct": 7.1,
+     "breakout": null,
+     "cross": null,
+     "support": {
+      "daily_support": "50-day avg 359.8 (+0.1% from price)",
+      "weekly_support": "10-week avg 356.9 (+0.9% from price)",
+      "at_daily_support": true,
+      "at_weekly_support": true
+     },
+     "volume_ratio": 0.22,
+     "delivery_ratio": 0.4,
+     "delivery_pct_5d": 49.3,
+     "delivery_verdict": "Falling delivery",
+     "sector_index": null,
+     "sector_trend": null,
+     "sector_verdict": "Unknown",
+     "fund": {
+      "roce": 28.6,
+      "sales_cagr": -3.5,
+      "profit_cagr": 7.2,
+      "de": 0.0,
+      "cash_quality": 1.04,
+      "promoter": null
+     },
+     "checks_passed": 3,
+     "checks_available": 5,
+     "fund_verdict": "Weak",
+     "red_flags": [],
+     "detail": [
+      {
+       "check": "ROCE %",
+       "value": 28.6,
+       "rule": ">= 20",
+       "result": "pass"
+      },
+      {
+       "check": "Sales growth (CAGR) %",
+       "value": -3.5,
+       "rule": ">= 20",
+       "result": "fail"
+      },
+      {
+       "check": "Profit growth (CAGR) %",
+       "value": 7.2,
+       "rule": ">= 20",
+       "result": "fail"
+      },
+      {
+       "check": "Debt / Equity",
+       "value": 0.0,
+       "rule": "<= 0.5",
+       "result": "pass"
+      },
+      {
+       "check": "Cash flow vs profit",
+       "value": 1.04,
+       "rule": ">= 0.7",
+       "result": "pass"
+      },
+      {
+       "check": "Promoter holding %",
+       "value": null,
+       "rule": ">= 40",
+       "result": "n/a"
+      }
+     ],
+     "news": [
+      {
+       "title": "Steelcast Limited (NSE:STEELCAS) Looks Interesting, And It's About To Pay A Dividend",
+       "source": "Simply Wall St",
+       "date": "2026-11-17",
+       "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQU3BPUDNjVWMwWTBEbktKU1B3SFdvLTlsVEdkU0RsbjZzTEs4cVlyNG5aaF9fb2MwWnVpRUtqWE5HV1pXRE5iU0JuSGJzYkw3VkVKSGRUMUNyTEVjV19XcUtaRXg2Q3V3WGZ5UktEQXFSSm1LanVXQWNVM3RNOFRISWxvR0M5bkxNZ1FNX3ctWWk2cDNOa19FSXFYRHNSWVdpWnhsaTA2SzhTdXk5UmpVVW5fY0VGQ3VwSHRtU0NRZ05nQ3NseDBKZWlGY3BPdWl6RC1FR0530gHbAUFVX3lxTE1yeU1lbFROc2NhTXdUQnk5Nk5tM2lIVmtMeG1DLVAxOE1wM1ljaG1JUkFwQXdjeVNEdU1YZXZDMHdMTENBQWtZZS1JVWdWZVpvWTUxa1JGOG5iLWRXS2dQRXlsVHNYbkZQX3JfenFUaHJlTGhFeVkzdHBVRW1ZZmIxQkQtVDVtNS1OZmNlSzF6MGxzbi1PR0FjdUFfUXJpanlNMXY2VUdJR0RjTGlOczZhUE5nRW5mSjhlN1p0cmpiaUVYeDIyYXUycmthTVVmcWhyZVhOWkg0dUFWTQ?oc=5",
+       "tags": [
+        "Development"
+       ]
+      },
+      {
+       "title": "HAPPY STEELS LIMITED Share Price",
+       "source": "Upstox",
+       "date": "2026-11-27",
+       "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE41UGQ3eEg3M1B5aUVHVGtqcUNDcm9CRldIaWQ0UlhqMVVxX29NMF9GcXJ0N1BVcEJJdnFoY1dNZDBPUG5hOUdOUGxjWExNclRWMmYwTmVwbnZkTDhtSmE2Y2hETEREOGlubjJR?oc=5",
+       "tags": []
+      },
+      {
+       "title": "Steelcast sees Q3 margin pressure before Q4 pass-through",
+       "source": "Multibagg AI",
+       "date": "2026-11-19",
+       "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOTlJyUVlnREcweEdjeXVBU3dQR05nUC1DNi1SOFkwVWZzZGdEMEYzVmEwMUk1Q042czVZZEJCT0txek9zc2c2U2g1UkJRZF9GNGltTjJ5bHBrMFMyYXhHQXVFU2dOS1NtTXRMdFd3cG5acmFLQzB2dGpCV3p6clpmUkpLeXdyc0tEcjNhdXprRXE5WUN3cXotSkVKeTgzR2hRZE9MaC1NUEZuU0V0bjdnSVI0NA?oc=5",
+       "tags": [
+        "Development"
+       ]
+      },
+      {
+       "title": "Steelcast Q2 FY27 Earnings Call: Revenue, PAT and Expansion",
+       "source": "Kalkine India",
+       "date": "2026-11-19",
+       "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxONnZ1bnZYMGFvWExHSm9yS2JXS3FYcS1DWFNKZ2pWU0w5OHNkTWc2a1BTSW9NakNuUy1KR0o2cWotbkxXN1ZUYWlMV1NnbmZrN01wSTV3YkNxcXFCZ0h3Zmw5RW50M3JKbGY2andrWVhQTFZTXzUzV1pwcVVOMmRReXdYdkgxZFNUZHU2XzEtMzVkaWZCejJpd0ctVXFfUDVYN181WnNfY3VEd2hJdi1Sc3FlWXJsYXZ0X2xLZE9R?oc=5",
+       "tags": [
+        "Development"
+       ]
+      },
+      {
+       "title": "Sterling Tools Share Price - Live NSE: STERTOOLS Stock Price & Chart",
+       "source": "Upstox",
+       "date": "2026-11-27",
+       "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5MdWVxdHNDYnhpd1dyWFdCMDEzV3RIa2FiTlhsU1pKVEVXREkxTTQwZVBkbFRXQ1JoZDBCcmR5MXU2OXFDb3JvMzVSNmx6alFXUXN6c1lNYTJIaW9uYmRsdUIwNk9od3lvancyVGlB?oc=5",
+       "tags": []
+      }
+     ],
+     "news_tags": [
+      "Development"
+     ],
+     "news_risk": false,
+     "final": "Avoid for long term (momentum only)",
+     "verify": "Promoter pledge, cash flow, liquidity: check on Screener.in",
+     "sector_peers": 0
     },
     {
      "symbol": "SHILPAMED",
      "name": "Shilpa Medicare Limited",
-     "sector": "Healthcare",
-     "industry": "Drug Manufacturers - Specialty & Generic",
+     "sector": null,
+     "industry": null,
      "mcap_cr": 17380,
      "price": 888.65,
      "rsi_D": 46.3,
@@ -2146,28 +2172,19 @@
      "delivery_ratio": 1.04,
      "delivery_pct_5d": 52.0,
      "delivery_verdict": "Flat delivery",
-     "sector_index": "^CNXPHARMA",
-     "sector_trend": {
-      "index": "^CNXPHARMA",
-      "last": 29890.8,
-      "above_200dma": true,
-      "above_50dma": true,
-      "ret_3m": 9.9,
-      "rs_3m": 7.4,
-      "rsi_w": 76.8,
-      "date": "2026-12-03"
-     },
-     "sector_verdict": "Supportive",
+     "sector_index": null,
+     "sector_trend": null,
+     "sector_verdict": "Unknown",
      "fund": {
       "roce": 12.0,
       "sales_cagr": 13.8,
       "profit_cagr": null,
       "de": 0.25,
       "cash_quality": 1.73,
-      "promoter": 55.5
+      "promoter": null
      },
-     "checks_passed": 3,
-     "checks_available": 5,
+     "checks_passed": 2,
+     "checks_available": 4,
      "fund_verdict": "Weak",
      "red_flags": [],
      "detail": [
@@ -2203,9 +2220,9 @@
       },
       {
        "check": "Promoter holding %",
-       "value": 55.5,
+       "value": null,
        "rule": ">= 40",
-       "result": "pass"
+       "result": "n/a"
       }
      ],
      "news": [
@@ -2240,8 +2257,7 @@
        "date": "2026-11-08",
        "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOanNaMXRaR0xVZEJQdGZCdWtpcnlwbWcwZGFNdXRkZ0NWQ1ExNmxxRXR0UXllZ1ZscUk2TWlwMGhPZnVnblFaSzlyaF9ScTV1blRuaWFvYS1kWF9MaVloV3REamU2VlVYVGlDa1VxVVZoT0w4cHg3UHJiYmx1WEdtSk9qTFUzSjBpX2tRTDR0ZlZJT1VNY1VYb2hOMEkwRE8wbk5fbzF4RGRkQzg5bkFKTnVVcC14QkhrY2hkRkdBd2pWR2tRU09JdzNSVjNkZjVCS2pNQ2RqUklfc0g3QU56WXJLMjc0Yk42UEFOMWszVdIB9AFBVV95cUxORE45SkxraU1VNVljZFZQYXdTQ2szOF9uTUtJOGZlWUotNXFBaVhDSXFXWkdmNDBORG1aSnBydVRkN1hNNU05V29fMmVTS2tzalp0RzVxMjFtRkRIelRpbkRGYlZ1UmtJVDRzU29NQ181ZDNQaG5vVm9reHYzaXgzZGR4TzlSaUlwWUJmTDRKeXl4LUVhVHNHZlRzeUpOcWVsbW1YTHhPR1JWcm16ZWx3NS1SV055Tlc2Qi0tRm1BbjZQMk0weFlrLWk0MzYyR3FhYVllaHBmLXd5ZjNlanFKWTdBLTh0YnZILUl1bkZraVVnYloz?oc=5",
        "tags": [
-        "Development",
-        "Risk"
+        "Development"
        ]
       },
       {
@@ -2249,265 +2265,23 @@
        "source": "Kalkine India",
        "date": "2026-12-02",
        "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQWHRHQ3ZNcmVNRGpoZjVJOWZZQ01iS1hwWnhGcWIxWVg4blhONVZfY01RbnJLdmlNRVJCMGZZeFJ2NWU5amFiX015RHN5Vno0Uml4UlM4YWp0RlJJVjNFV2FadVRQTEFrVklMR24wNUJybmdIbGRzOC04QW5KR2xKUnV1UjF1NVluTGdxbXRJR3BULWRtOS1ORkgzUkFsSkQ4WlViekFfaHdKWGdYY1h4ZlZtc1VkY1dNRUljN19qUkRTTjF2Yy1QZw?oc=5",
-       "tags": [
-        "Risk"
-       ]
+       "tags": []
       }
      ],
      "news_tags": [
       "Development",
-      "Order",
-      "Risk"
+      "Order"
      ],
-     "news_risk": true,
-     "final": "Avoid for long term (momentum only)",
-     "verify": "Promoter pledge, cash flow, liquidity: check on Screener.in",
-     "sector_peers": 3
-    },
-    {
-     "symbol": "NAZARA",
-     "name": "Nazara Technologies Limited",
-     "sector": "Communication Services",
-     "industry": "Electronic Gaming & Multimedia",
-     "mcap_cr": 15975,
-     "price": 391.0,
-     "rsi_D": 45.8,
-     "rsi_W": 54.9,
-     "rsi_M": 68.4,
-     "rsi_Q": 64.5,
-     "hi52": 430.4,
-     "dist_52w_pct": 9.2,
-     "breakout": null,
-     "cross": null,
-     "support": {
-      "daily_support": null,
-      "weekly_support": "20-week avg 378.2 (+3.4% from price)",
-      "at_daily_support": false,
-      "at_weekly_support": true
-     },
-     "volume_ratio": 0.38,
-     "delivery_ratio": 0.57,
-     "delivery_pct_5d": 56.5,
-     "delivery_verdict": "Falling delivery",
-     "sector_index": "^CNXMEDIA",
-     "sector_trend": null,
-     "sector_verdict": "Unknown",
-     "fund": {
-      "roce": 1.8,
-      "sales_cagr": 18.8,
-      "profit_cagr": 34.5,
-      "de": 0.06,
-      "cash_quality": 1.34,
-      "promoter": 39.7
-     },
-     "checks_passed": 3,
-     "checks_available": 6,
-     "fund_verdict": "Weak",
-     "red_flags": [],
-     "detail": [
-      {
-       "check": "ROCE %",
-       "value": 1.8,
-       "rule": ">= 20",
-       "result": "fail"
-      },
-      {
-       "check": "Sales growth (CAGR) %",
-       "value": 18.8,
-       "rule": ">= 20",
-       "result": "fail"
-      },
-      {
-       "check": "Profit growth (CAGR) %",
-       "value": 34.5,
-       "rule": ">= 20",
-       "result": "pass"
-      },
-      {
-       "check": "Debt / Equity",
-       "value": 0.06,
-       "rule": "<= 0.5",
-       "result": "pass"
-      },
-      {
-       "check": "Cash flow vs profit",
-       "value": 1.34,
-       "rule": ">= 0.7",
-       "result": "pass"
-      },
-      {
-       "check": "Promoter holding %",
-       "value": 39.7,
-       "rule": ">= 40",
-       "result": "fail"
-      }
-     ],
-     "news": [
-      {
-       "title": "Nazara Technologies utilises \u20b9500.006 crore preferential issue, reports deviation in fund usage",
-       "source": "Business Upturn",
-       "date": "2026-11-14",
-       "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQYUpEWjhWbGlrLUF1SE9oUzBoZW9RYVduYlo1Zmd2Y0k4Qy1yZnM5YmxIT2RiM1BNdTJNcEFCb0VMU1hQOHJpLWJ3bGhZV0xuRFNXRkhESDYybE9mY1kzbFhnb1A0dmFEVnlvNUNpbXdOR2R4RFZfeG9rbGoyMDFXY0pWS0EwZmRILTc4SEZsU3M0c20xTnlSS0N3R0JVOFJVQ3h1UVY5eDV2ZG5DUlR4QzVZbkFfanhUUV94UTJDSmZSVnJaMnBCSXpXYlE?oc=5",
-       "tags": []
-      },
-      {
-       "title": "Nazara Technologies reports on preferential issue proceeds utilization for Q2 FY27",
-       "source": "InvestyWise",
-       "date": "2026-11-14",
-       "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQSFZOajdVaUpLaFl2OVVNTDZyZzl4Y1FDNlV2WV9OZkF2SEFacjViRk5lXzVKYjlGdGFQYnhfV2YyZWRFSVlhRzNlMGVwQ2RRLXNqRG8xWFBxaWt0OEdIN3dvMk13LXJtX0Y1YlRmYXRlREdDY1UxYWExV21WbWhaN21ER3lZS1NMX1NlYXZB?oc=5",
-       "tags": []
-      }
-     ],
-     "news_tags": [],
      "news_risk": false,
      "final": "Avoid for long term (momentum only)",
      "verify": "Promoter pledge, cash flow, liquidity: check on Screener.in",
      "sector_peers": 0
     },
     {
-     "symbol": "SOUTHBANK",
-     "name": "The South Indian Bank Limited",
-     "sector": "Financial Services",
-     "industry": "Banks - Regional",
-     "mcap_cr": 14279,
-     "price": 54.46,
-     "rsi_D": 39.9,
-     "rsi_W": 67.7,
-     "rsi_M": 77.5,
-     "rsi_Q": 72.4,
-     "hi52": 61.86,
-     "dist_52w_pct": 12.0,
-     "breakout": null,
-     "cross": null,
-     "support": {
-      "daily_support": "50-day avg 53.9 (+1.1% from price)",
-      "weekly_support": "10-week avg 54.6 (-0.2% from price)",
-      "at_daily_support": true,
-      "at_weekly_support": true
-     },
-     "volume_ratio": 1.43,
-     "delivery_ratio": 1.02,
-     "delivery_pct_5d": 49.8,
-     "delivery_verdict": "Flat delivery",
-     "sector_index": "NIFTY_FIN_SERVICE.NS",
-     "sector_trend": {
-      "index": "NIFTY_FIN_SERVICE.NS",
-      "last": 28613.0,
-      "above_200dma": true,
-      "above_50dma": true,
-      "ret_3m": 8.8,
-      "rs_3m": 6.3,
-      "rsi_w": 64.5,
-      "date": "2026-12-03"
-     },
-     "sector_verdict": "Supportive",
-     "fund": {
-      "roce": null,
-      "sales_cagr": 9.5,
-      "profit_cagr": 23.4,
-      "de": 0.3,
-      "cash_quality": 2.25,
-      "promoter": 4.3
-     },
-     "checks_passed": 3,
-     "checks_available": 5,
-     "fund_verdict": "Weak (red flag)",
-     "red_flags": [
-      "Low promoter holding"
-     ],
-     "detail": [
-      {
-       "check": "ROCE %",
-       "value": null,
-       "rule": ">= 20",
-       "result": "n/a"
-      },
-      {
-       "check": "Sales growth (CAGR) %",
-       "value": 9.5,
-       "rule": ">= 20",
-       "result": "fail"
-      },
-      {
-       "check": "Profit growth (CAGR) %",
-       "value": 23.4,
-       "rule": ">= 20",
-       "result": "pass"
-      },
-      {
-       "check": "Debt / Equity",
-       "value": 0.3,
-       "rule": "<= 0.5",
-       "result": "pass"
-      },
-      {
-       "check": "Cash flow vs profit",
-       "value": 2.25,
-       "rule": ">= 0.7",
-       "result": "pass"
-      },
-      {
-       "check": "Promoter holding %",
-       "value": 4.3,
-       "rule": ">= 40",
-       "result": "fail"
-      }
-     ],
-     "news": [
-      {
-       "title": "The Karnataka Bank Limited (KTKBANK.BO) stock price, news, quote and history",
-       "source": "Yahoo Finance UK",
-       "date": "2026-11-24",
-       "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5ubF9pYlpGU0dZQ0JnNVk1N3dUUnJKbEpST1k4YkNfQkVOWnJQVHdjUWhWWVNfM3I0R3pERTNxX0JPSW9uZWtwNkwxbTJuclctVmZhSWNsMk9mUQ?oc=5",
-       "tags": [
-        "Govt/policy",
-        "Risk"
-       ]
-      },
-      {
-       "title": "The South Indian Bank Ltd. Announces Management Changes",
-       "source": "www.marketscreener.com",
-       "date": "2026-11-25",
-       "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQUy0zdWVBd2ozQlZ3YU5EbDh5bUVxVDBKQ2loQnFFWnJqZkl3aVlvLTA3NnpaRkFULS00U2I2UTE2Y25kemlYWGJQdmNjY1U2OVpQR0dGemNIM3oxZWZ1cEdzUnkwaGFiamNGbFB4MEpLaTQ0YndSaS1iNk9xbExfcG0yYzRMUGpibUtzVTNnTUNEcTUzMXo0d1lJbmlqZWlTY3RnOEpqaUZjWFE?oc=5",
-       "tags": [
-        "Govt/policy"
-       ]
-      },
-      {
-       "title": "ICICI Bank Limited (ICICIBANK.BO) Stock Price, News, Quote & History",
-       "source": "Yahoo! Finance Canada",
-       "date": "2026-12-01",
-       "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5zZXdaSWJXdjdwSXNqbThBWURJVmlCUktjYmF2dHNqZnJMNjdReUpFUUtsQlZEY0o0OWpBWnEtdXN1MWNwVXFaLVhVVVpad0RNWGpRR19GSGFGLThm?oc=5",
-       "tags": [
-        "Govt/policy",
-        "Risk"
-       ]
-      },
-      {
-       "title": "Madras High Court Allows Writ Petition Seeking Entry of Sale Certificate in Book I Without Stamp Duty. Registering Authority Directed to Comply with Section 89(4) of Registration Act, 1908 for Sale Certificate Issued Under SARFAESI Act.",
-       "source": "Lawtext",
-       "date": "2026-12-01",
-       "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE50UWtRWVU1a2x1S1RhX1hucXNtTlM5QnBrLVJOelJ2SG8ybWtEU1N5bkJHakUtY2RJQjVKM1RVS2tmcEM5TEhtMTVOLXFwcnJiUUotOFpBZ3NFajdPMkMwUXRyeENSdw?oc=5",
-       "tags": [
-        "Govt/policy",
-        "Risk"
-       ]
-      }
-     ],
-     "news_tags": [
-      "Govt/policy",
-      "Risk"
-     ],
-     "news_risk": true,
-     "final": "Avoid for long term (momentum only)",
-     "verify": "Promoter pledge, cash flow, liquidity: check on Screener.in",
-     "sector_peers": 3
-    },
-    {
      "symbol": "KINGFA",
      "name": "Kingfa Science & Technology (India) Limited",
-     "sector": "Basic Materials",
-     "industry": "Specialty Chemicals",
+     "sector": null,
+     "industry": null,
      "mcap_cr": 8239,
      "price": 6080.0,
      "rsi_D": 40.4,
@@ -2528,28 +2302,19 @@
      "delivery_ratio": 0.55,
      "delivery_pct_5d": 59.0,
      "delivery_verdict": "Falling delivery",
-     "sector_index": "^CNXMETAL",
-     "sector_trend": {
-      "index": "^CNXMETAL",
-      "last": 11823.8,
-      "above_200dma": false,
-      "above_50dma": false,
-      "ret_3m": -10.4,
-      "rs_3m": -12.9,
-      "rsi_w": 42.9,
-      "date": "2026-12-03"
-     },
-     "sector_verdict": "Weak",
+     "sector_index": null,
+     "sector_trend": null,
+     "sector_verdict": "Unknown",
      "fund": {
       "roce": 17.9,
       "sales_cagr": 12.4,
       "profit_cagr": 31.5,
       "de": 0.01,
       "cash_quality": 0.31,
-      "promoter": 75.3
+      "promoter": null
      },
-     "checks_passed": 3,
-     "checks_available": 6,
+     "checks_passed": 2,
+     "checks_available": 5,
      "fund_verdict": "Weak (red flag)",
      "red_flags": [
       "Cash flow far below profit"
@@ -2587,9 +2352,9 @@
       },
       {
        "check": "Promoter holding %",
-       "value": 75.3,
+       "value": null,
        "rule": ">= 40",
-       "result": "pass"
+       "result": "n/a"
       }
      ],
      "news": [
@@ -2627,14 +2392,14 @@
      "news_risk": false,
      "final": "Avoid for long term (momentum only)",
      "verify": "Promoter pledge, cash flow, liquidity: check on Screener.in",
-     "sector_peers": 4
+     "sector_peers": 0
     },
     {
      "symbol": "SSWL",
      "name": "Steel Strips Wheels Limited",
-     "sector": "Consumer Cyclical",
-     "industry": "Auto Parts",
-     "mcap_cr": 7073,
+     "sector": null,
+     "industry": null,
+     "mcap_cr": 7069,
      "price": 449.75,
      "rsi_D": 40.4,
      "rsi_W": 69.2,
@@ -2654,28 +2419,19 @@
      "delivery_ratio": 1.38,
      "delivery_pct_5d": 45.4,
      "delivery_verdict": "Rising delivery",
-     "sector_index": "^CNXAUTO",
-     "sector_trend": {
-      "index": "^CNXAUTO",
-      "last": 28128.9,
-      "above_200dma": true,
-      "above_50dma": true,
-      "ret_3m": -2.5,
-      "rs_3m": -5.0,
-      "rsi_w": 55.8,
-      "date": "2026-12-03"
-     },
-     "sector_verdict": "Supportive",
+     "sector_index": null,
+     "sector_trend": null,
+     "sector_verdict": "Unknown",
      "fund": {
       "roce": 17.0,
       "sales_cagr": 8.7,
       "profit_cagr": -0.6,
       "de": 0.46,
       "cash_quality": 0.98,
-      "promoter": 75.3
+      "promoter": null
      },
-     "checks_passed": 3,
-     "checks_available": 6,
+     "checks_passed": 2,
+     "checks_available": 5,
      "fund_verdict": "Weak (red flag)",
      "red_flags": [
       "Profit shrinking"
@@ -2713,9 +2469,9 @@
       },
       {
        "check": "Promoter holding %",
-       "value": 75.3,
+       "value": null,
        "rule": ">= 40",
-       "result": "pass"
+       "result": "n/a"
       }
      ],
      "news": [
@@ -2744,14 +2500,14 @@
      "news_risk": false,
      "final": "Avoid for long term (momentum only)",
      "verify": "Promoter pledge, cash flow, liquidity: check on Screener.in",
-     "sector_peers": 4
+     "sector_peers": 0
     },
     {
      "symbol": "ARIHANT",
      "name": "Arihant Foundations & Housing Limited",
-     "sector": "Real Estate",
-     "industry": "Real Estate - Development",
-     "mcap_cr": 920,
+     "sector": null,
+     "industry": null,
+     "mcap_cr": 844,
      "price": 847.4,
      "rsi_D": 43.8,
      "rsi_W": 62.3,
@@ -2771,28 +2527,19 @@
      "delivery_ratio": 0.34,
      "delivery_pct_5d": 79.0,
      "delivery_verdict": "Falling delivery",
-     "sector_index": "^CNXREALTY",
-     "sector_trend": {
-      "index": "^CNXREALTY",
-      "last": 953.8,
-      "above_200dma": true,
-      "above_50dma": true,
-      "ret_3m": 5.5,
-      "rs_3m": 2.9,
-      "rsi_w": 62.3,
-      "date": "2026-12-03"
-     },
-     "sector_verdict": "Supportive",
+     "sector_index": null,
+     "sector_trend": null,
+     "sector_verdict": "Unknown",
      "fund": {
       "roce": 15.2,
       "sales_cagr": 85.8,
       "profit_cagr": 80.8,
       "de": 1.29,
       "cash_quality": 0.11,
-      "promoter": 62.6
+      "promoter": null
      },
-     "checks_passed": 3,
-     "checks_available": 6,
+     "checks_passed": 2,
+     "checks_available": 5,
      "fund_verdict": "Weak (red flag)",
      "red_flags": [
       "High debt (D/E 1.29)",
@@ -2831,9 +2578,9 @@
       },
       {
        "check": "Promoter holding %",
-       "value": 62.6,
+       "value": null,
        "rule": ">= 40",
-       "result": "pass"
+       "result": "n/a"
       }
      ],
      "news": [
@@ -2842,9 +2589,7 @@
        "source": "Multibagg AI",
        "date": "2026-11-16",
        "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPeHl6bVU0MEtyaTdpcjRocms5Zm1FX1lTSUNRVnNqS3pKRnE0S0doSV9wZUNCQ1hrdERIcGFzOWpJVmpJbm5qQkFxUjZvbUl6dng0TXk5WXRWb2phMUNYUmZJVFNGQUNHVlotc3h1cjNlSzA2WWhxcmNSR04tTkVnRWo1SnpoWWJ3ek9lYVB2dzRrVEpYMHhMY2ZlNzVJZTJOeEJZdTJR?oc=5",
-       "tags": [
-        "Risk"
-       ]
+       "tags": []
       },
       {
        "title": "Ashiana Housing books \u20b984.77 crore in November 2026",
@@ -2864,10 +2609,239 @@
       }
      ],
      "news_tags": [
-      "Development",
-      "Risk"
+      "Development"
      ],
-     "news_risk": true,
+     "news_risk": false,
+     "final": "Avoid for long term (momentum only)",
+     "verify": "Promoter pledge, cash flow, liquidity: check on Screener.in",
+     "sector_peers": 0
+    },
+    {
+     "symbol": "FEDERALBNK",
+     "name": "The Federal Bank  Limited",
+     "sector": null,
+     "industry": null,
+     "mcap_cr": 86003,
+     "price": 349.0,
+     "rsi_D": 46.8,
+     "rsi_W": 62.3,
+     "rsi_M": 72.2,
+     "rsi_Q": 76.8,
+     "hi52": 377.6,
+     "dist_52w_pct": 7.6,
+     "breakout": null,
+     "cross": null,
+     "support": {
+      "daily_support": "swing low 349.6 (-0.2% from price)",
+      "weekly_support": "20-week avg 345.9 (+0.9% from price)",
+      "at_daily_support": true,
+      "at_weekly_support": true
+     },
+     "volume_ratio": 1.43,
+     "delivery_ratio": 1.65,
+     "delivery_pct_5d": 58.1,
+     "delivery_verdict": "Rising delivery",
+     "sector_index": null,
+     "sector_trend": null,
+     "sector_verdict": "Unknown",
+     "fund": {
+      "roce": null,
+      "sales_cagr": 16.6,
+      "profit_cagr": 11.1,
+      "de": 0.77,
+      "cash_quality": 1.58,
+      "promoter": null
+     },
+     "checks_passed": 1,
+     "checks_available": 4,
+     "fund_verdict": "Weak",
+     "red_flags": [],
+     "detail": [
+      {
+       "check": "ROCE %",
+       "value": null,
+       "rule": ">= 20",
+       "result": "n/a"
+      },
+      {
+       "check": "Sales growth (CAGR) %",
+       "value": 16.6,
+       "rule": ">= 20",
+       "result": "fail"
+      },
+      {
+       "check": "Profit growth (CAGR) %",
+       "value": 11.1,
+       "rule": ">= 20",
+       "result": "fail"
+      },
+      {
+       "check": "Debt / Equity",
+       "value": 0.77,
+       "rule": "<= 0.5",
+       "result": "fail"
+      },
+      {
+       "check": "Cash flow vs profit",
+       "value": 1.58,
+       "rule": ">= 0.7",
+       "result": "pass"
+      },
+      {
+       "check": "Promoter holding %",
+       "value": null,
+       "rule": ">= 40",
+       "result": "n/a"
+      }
+     ],
+     "news": [
+      {
+       "title": "The Karnataka Bank Limited (KTKBANK.BO) stock price, news, quote and history",
+       "source": "Yahoo Finance UK",
+       "date": "2026-11-24",
+       "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5ubF9pYlpGU0dZQ0JnNVk1N3dUUnJKbEpST1k4YkNfQkVOWnJQVHdjUWhWWVNfM3I0R3pERTNxX0JPSW9uZWtwNkwxbTJuclctVmZhSWNsMk9mUQ?oc=5",
+       "tags": []
+      },
+      {
+       "title": "Federal Bank (NSEI:FEDERALBNK) Stock Forecast & Analyst Predictions",
+       "source": "Simply Wall St",
+       "date": "2026-11-27",
+       "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPR21TUUo5WjdOZEZscFVtbWh4S2JaellPdnczSzJfY0dPdGtxSlNrMllCMFdTTWFWNUo2cTVwZGV1aWs1OFpmcmc2QklWa0RMYnZGZ2gzS3hNX2RZWXU1MjNqM3RkS01JaHd3bXBJWmZJazlkS3o3VVlFc2VRSDJYekx2dTNkQQ?oc=5",
+       "tags": []
+      },
+      {
+       "title": "The Federal Bank Limited (NSE:FEDERALBNK) Allots Shares Under ESOS 2010, ESOS 2017 and ESIS 2023",
+       "source": "Kalkine India",
+       "date": "2026-12-03",
+       "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQcVB2cmUtS1BxeWJDeE9pUllnc1doMDF5OXR4VUxNOUcyRmpWZnJJQWhub3FKbUw1OUFmQlJ6a3BhbFB5ZVFvRHVLR05FMGJWZzNuUGR4Mk16UFhTczl5M0E0c0FldU14TGFCTmwwdWNRM0RLSzhjeUtMYU5BdDFRRWZlMkFvQm9iY0NGRXF2QW5sU1pGd1Z2aXVQUmJvR0poMGhWNmhjemJHeTVUQUE4NHVtOXZDVUd4WGNaSmgweVMzZEFMS1ljN1lzektZOWl3RGEwWm5qbF9YMEhPYlpPRnhIQQ?oc=5",
+       "tags": []
+      },
+      {
+       "title": "ICICI Bank Limited (ICICIBANK.NS) stock price, news, quote and history",
+       "source": "Yahoo Finance UK",
+       "date": "2026-12-01",
+       "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE95MGkwMmVZNUp0YUZEeXlmVkZaeGFZcFhfMHpBVHZydU5ZOXhiQ29OY3Rac0VRWF80ZDNwTDYyTXRzdDF1bDZqNFU3RUdET0Nmd29oSjZ0TExtOUF3?oc=5",
+       "tags": []
+      },
+      {
+       "title": "A. K. Capital Services Completes \u20b95 Crore Commercial Paper Allotment",
+       "source": "scanx.trade",
+       "date": "2026-11-25",
+       "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPLUY0TjUyTWlaSEFINzF6bExyMzh0emRTS2R6QnNRMW4ySnhnR2JyZWhaQ2hscE5aX2JZT1ZncG9MSm5GbWdVVGZXU2lRZGQtVWRfc3VqMjhnUDFVaHBIVTc3emFLNjA2WXBHRUJzNkg2WlVfbS1kWWNTRVFCMl9VbGJxNThXQi1DVTdWTEU2U0ZBSVBVMi1kRFhCS25FN3RlRmYtUVlkOEMwbl9ZalF6cF9ub3czTkJ4Z0ZkUW5iem5MLW9JNDlIU1c0ZlJCMlozR0VuelJzM1NFZGc?oc=5",
+       "tags": []
+      }
+     ],
+     "news_tags": [],
+     "news_risk": false,
+     "final": "Avoid for long term (momentum only)",
+     "verify": "Promoter pledge, cash flow, liquidity: check on Screener.in",
+     "sector_peers": 0
+    },
+    {
+     "symbol": "KTKBANK",
+     "name": "The Karnataka Bank Limited",
+     "sector": null,
+     "industry": null,
+     "mcap_cr": 11898,
+     "price": 314.6,
+     "rsi_D": 39.7,
+     "rsi_W": 58.7,
+     "rsi_M": 68.0,
+     "rsi_Q": 72.6,
+     "hi52": 368.8,
+     "dist_52w_pct": 14.7,
+     "breakout": null,
+     "cross": null,
+     "support": {
+      "daily_support": "swing low 316.4 (-0.6% from price)",
+      "weekly_support": "swing low 309.9 (+1.5% from price)",
+      "at_daily_support": true,
+      "at_weekly_support": true
+     },
+     "volume_ratio": 0.51,
+     "delivery_ratio": 0.59,
+     "delivery_pct_5d": 56.1,
+     "delivery_verdict": "Falling delivery",
+     "sector_index": null,
+     "sector_trend": null,
+     "sector_verdict": "Unknown",
+     "fund": {
+      "roce": null,
+      "sales_cagr": 2.7,
+      "profit_cagr": 3.6,
+      "de": 0.07,
+      "cash_quality": 0.38,
+      "promoter": null
+     },
+     "checks_passed": 1,
+     "checks_available": 4,
+     "fund_verdict": "Weak (red flag)",
+     "red_flags": [
+      "Cash flow far below profit"
+     ],
+     "detail": [
+      {
+       "check": "ROCE %",
+       "value": null,
+       "rule": ">= 20",
+       "result": "n/a"
+      },
+      {
+       "check": "Sales growth (CAGR) %",
+       "value": 2.7,
+       "rule": ">= 20",
+       "result": "fail"
+      },
+      {
+       "check": "Profit growth (CAGR) %",
+       "value": 3.6,
+       "rule": ">= 20",
+       "result": "fail"
+      },
+      {
+       "check": "Debt / Equity",
+       "value": 0.07,
+       "rule": "<= 0.5",
+       "result": "pass"
+      },
+      {
+       "check": "Cash flow vs profit",
+       "value": 0.38,
+       "rule": ">= 0.7",
+       "result": "fail"
+      },
+      {
+       "check": "Promoter holding %",
+       "value": null,
+       "rule": ">= 40",
+       "result": "n/a"
+      }
+     ],
+     "news": [
+      {
+       "title": "The Karnataka Bank Limited (KTKBANK.BO) stock price, news, quote and history",
+       "source": "Yahoo Finance UK",
+       "date": "2026-11-24",
+       "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5ubF9pYlpGU0dZQ0JnNVk1N3dUUnJKbEpST1k4YkNfQkVOWnJQVHdjUWhWWVNfM3I0R3pERTNxX0JPSW9uZWtwNkwxbTJuclctVmZhSWNsMk9mUQ?oc=5",
+       "tags": []
+      },
+      {
+       "title": "Karnataka Bank Ltd Announces Notice Of Strike By Labor Unions",
+       "source": "www.marketscreener.com",
+       "date": "2026-12-01",
+       "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQbkE1dGlsdEkxSE1tdHkxeXRrREcwRmJtWmZwSzM2UG1SRUY5SU1FQURtQjRkUUFNNTYzRzJheXk0Ykx2WENiS3Q2RjZvVnhYOThSSk9yaVRwMDFXUW9nbkFub0RpeEx6aGp1RVA4azJnSjIwUVo1QzB2SjNCbG5WbWQ0SHB1T2RNS0x6VVEyNUJJSFNzZnVrTkwzNnB0em5FVVRKQkU0SWhya3lyN1BfU01QOHA?oc=5",
+       "tags": []
+      },
+      {
+       "title": "Karnataka Bank names interim MD & CEO for up to two months",
+       "source": "Multibagg AI",
+       "date": "2026-11-15",
+       "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPQnpSV3FrUzBiMlFIMzYydmtRUEQwQU0tY3Y2MVh3QkhLZWZBYU1Zb3o4Zm9HQ21kUERGRWRIaW5sX2NWV2pXSTk3cFVSYzhhbG5TYVZqd3VGLVFKcVBJeC04cGhWcGttRXN1MFM2cUdPeWNDS2Y4V2prTk9hcXdmYjlVTjV5Vk0zZjJUMmctUWdKaU5SVWc1WFdqYzRIVXpGSlk3ZXdPNFhoM3ZXZGVTTzJqeHFRZw?oc=5",
+       "tags": []
+      }
+     ],
+     "news_tags": [],
+     "news_risk": false,
      "final": "Avoid for long term (momentum only)",
      "verify": "Promoter pledge, cash flow, liquidity: check on Screener.in",
      "sector_peers": 0
@@ -2875,9 +2849,9 @@
     {
      "symbol": "INDSWFTLAB",
      "name": "Ind-Swift Laboratories Limited",
-     "sector": "Healthcare",
-     "industry": "Drug Manufacturers - Specialty & Generic",
-     "mcap_cr": 2847,
+     "sector": null,
+     "industry": null,
+     "mcap_cr": 2798,
      "price": 322.25,
      "rsi_D": 42.5,
      "rsi_W": 53.2,
@@ -2897,28 +2871,19 @@
      "delivery_ratio": 0.54,
      "delivery_pct_5d": 49.8,
      "delivery_verdict": "Falling delivery",
-     "sector_index": "^CNXPHARMA",
-     "sector_trend": {
-      "index": "^CNXPHARMA",
-      "last": 29890.8,
-      "above_200dma": true,
-      "above_50dma": true,
-      "ret_3m": 9.9,
-      "rs_3m": 7.4,
-      "rsi_w": 76.8,
-      "date": "2026-12-03"
-     },
-     "sector_verdict": "Supportive",
+     "sector_index": null,
+     "sector_trend": null,
+     "sector_verdict": "Unknown",
      "fund": {
       "roce": 3.6,
       "sales_cagr": -19.7,
       "profit_cagr": -3.2,
       "de": 0.01,
       "cash_quality": -0.34,
-      "promoter": 67.7
+      "promoter": null
      },
-     "checks_passed": 2,
-     "checks_available": 6,
+     "checks_passed": 1,
+     "checks_available": 5,
      "fund_verdict": "Weak (red flag)",
      "red_flags": [
       "Cash flow far below profit",
@@ -2957,9 +2922,9 @@
       },
       {
        "check": "Promoter holding %",
-       "value": 67.7,
+       "value": null,
        "rule": ">= 40",
-       "result": "pass"
+       "result": "n/a"
       }
      ],
      "news": [
@@ -2969,7 +2934,7 @@
        "date": "2026-11-04",
        "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNM1N2NkswX1pFZ180bHhEamFMc2phRUVFNzhDRFRVdXgxdHA0dUpSQ09HMlNVaU5yREF1Q19LRzVxcnZZS1l3MXZhalNIemFKanBReF9mdy1FUjQ2b1pBYVJvM0dGdmZzaXZ2elNsanlLSndjNGRkc213ckZHc2wxVENhd3NmdmZ0cXNRRjlGYkhuMklJSk9XS0lJdXoxRzlY?oc=5",
        "tags": [
-        "Risk"
+        "Development"
        ]
       },
       {
@@ -2977,24 +2942,126 @@
        "source": "Yahoo Finance UK",
        "date": "2026-12-02",
        "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9Ud3p1QlBHMC1wMXliSGRLNW1ra2ZsT3dteVE4eGFKTndqZUh2QjllTGNtQ29JMVNmazJsX25hS01kU21HUFcwM2xnei1JQ1ZZRzl4SXBSTzJPbThhQy1kNFVJNk0xVV9tcEpB?oc=5",
+       "tags": []
+      }
+     ],
+     "news_tags": [
+      "Development"
+     ],
+     "news_risk": false,
+     "final": "Avoid for long term (momentum only)",
+     "verify": "Promoter pledge, cash flow, liquidity: check on Screener.in",
+     "sector_peers": 0
+    },
+    {
+     "symbol": "MMP",
+     "name": "MMP Industries Limited",
+     "sector": null,
+     "industry": null,
+     "mcap_cr": 1166,
+     "price": 459.1,
+     "rsi_D": 51.9,
+     "rsi_W": 61.2,
+     "rsi_M": 71.5,
+     "rsi_Q": 68.7,
+     "hi52": 508.65,
+     "dist_52w_pct": 9.7,
+     "breakout": null,
+     "cross": null,
+     "support": {
+      "daily_support": "50-day avg 459.6 (-0.1% from price)",
+      "weekly_support": "10-week avg 457.3 (+0.4% from price)",
+      "at_daily_support": true,
+      "at_weekly_support": true
+     },
+     "volume_ratio": 0.39,
+     "delivery_ratio": 1.06,
+     "delivery_pct_5d": 63.1,
+     "delivery_verdict": "Flat delivery",
+     "sector_index": null,
+     "sector_trend": null,
+     "sector_verdict": "Unknown",
+     "fund": {
+      "roce": 12.9,
+      "sales_cagr": 15.2,
+      "profit_cagr": 13.3,
+      "de": 0.53,
+      "cash_quality": 1.51,
+      "promoter": null
+     },
+     "checks_passed": 1,
+     "checks_available": 5,
+     "fund_verdict": "Weak",
+     "red_flags": [],
+     "detail": [
+      {
+       "check": "ROCE %",
+       "value": 12.9,
+       "rule": ">= 20",
+       "result": "fail"
+      },
+      {
+       "check": "Sales growth (CAGR) %",
+       "value": 15.2,
+       "rule": ">= 20",
+       "result": "fail"
+      },
+      {
+       "check": "Profit growth (CAGR) %",
+       "value": 13.3,
+       "rule": ">= 20",
+       "result": "fail"
+      },
+      {
+       "check": "Debt / Equity",
+       "value": 0.53,
+       "rule": "<= 0.5",
+       "result": "fail"
+      },
+      {
+       "check": "Cash flow vs profit",
+       "value": 1.51,
+       "rule": ">= 0.7",
+       "result": "pass"
+      },
+      {
+       "check": "Promoter holding %",
+       "value": null,
+       "rule": ">= 40",
+       "result": "n/a"
+      }
+     ],
+     "news": [
+      {
+       "title": "MMP Solar Commissioning Slips to January-February on Approvals",
+       "source": "Multibagg AI",
+       "date": "2026-11-12",
+       "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPd1JLMlZPTDNFclVGMG9Sd3BIdGh5RGFqcXUzaXlQSmV0Q2Y1bFhlWWtvWWprTG16OXRmaHRfVnBuSHVnUEd3MU42UGtUQ3o0RTZlUkRQZmN5bV8yUkpfNlAwaXhJTU83dmd2ZkxEOHUyMWNpanhJRURSMGM3dTFqLWQ0eVI0YVY3TU1QWm0tbDNSQVlhOE1HOUdpVnY3MjNQamZoX09FZmxranlKb2VlS2RjYVY2Y3pSRFRBTw?oc=5",
+       "tags": []
+      },
+      {
+       "title": "MMP Industries Secures PGCIL Approval",
+       "source": "EquityBulls",
+       "date": "2026-11-23",
+       "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQMUpBWlFGcUNKVVJkeTVvMF9KVElUZktTT1ZiY0JkWVAyREw5aWNXTWpza2pwYXp1U3pXcUpnMDF6NGVwSnNFWjJqdXFTdEZmT0VybDI5bEdhOWE1a2RyUjRGZTByTXh3X1JrRW9DMjM0NVdjNDdvYkhQU3U5OTFTeTJaQQ?oc=5",
        "tags": [
-        "Risk"
+        "Order"
        ]
       }
      ],
      "news_tags": [
-      "Risk"
+      "Order"
      ],
-     "news_risk": true,
+     "news_risk": false,
      "final": "Avoid for long term (momentum only)",
      "verify": "Promoter pledge, cash flow, liquidity: check on Screener.in",
-     "sector_peers": 3
+     "sector_peers": 0
     },
     {
      "symbol": "SHIVAUM",
      "name": "Shiv Aum Steels Limited",
-     "sector": "Basic Materials",
-     "industry": "Steel",
+     "sector": null,
+     "industry": null,
      "mcap_cr": 743,
      "price": 546.15,
      "rsi_D": 48.7,
@@ -3015,28 +3082,19 @@
      "delivery_ratio": 0.06,
      "delivery_pct_5d": 67.6,
      "delivery_verdict": "Falling delivery",
-     "sector_index": "^CNXMETAL",
-     "sector_trend": {
-      "index": "^CNXMETAL",
-      "last": 11823.8,
-      "above_200dma": false,
-      "above_50dma": false,
-      "ret_3m": -10.4,
-      "rs_3m": -12.9,
-      "rsi_w": 42.9,
-      "date": "2026-12-03"
-     },
-     "sector_verdict": "Weak",
+     "sector_index": null,
+     "sector_trend": null,
+     "sector_verdict": "Unknown",
      "fund": {
       "roce": 12.8,
       "sales_cagr": 5.0,
       "profit_cagr": -20.5,
       "de": 0.8,
       "cash_quality": 1.15,
-      "promoter": 90.3
+      "promoter": null
      },
-     "checks_passed": 2,
-     "checks_available": 6,
+     "checks_passed": 1,
+     "checks_available": 5,
      "fund_verdict": "Weak (red flag)",
      "red_flags": [
       "Profit shrinking"
@@ -3074,9 +3132,9 @@
       },
       {
        "check": "Promoter holding %",
-       "value": 90.3,
+       "value": null,
        "rule": ">= 40",
-       "result": "pass"
+       "result": "n/a"
       }
      ],
      "news": [
@@ -3086,300 +3144,23 @@
        "date": "2026-11-13",
        "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPam80Y2lVUGltT2RBcFl2UDRWSlExOGxYMVhRMUNlSDVGVi1wcU5hUTFrSnVLWVVYNmtEV1dDaFJkbnN5MTVyLS1GY3ZyeW85d0ZrNjdzcU9mVlRzOVJOU1lJNi05TVVaZWpJNmFzZXRQNlVwZHFJS3d0bG1PemY4V0FGQlNJM2Vic2wwVGFOVWVQeEpnOXRfRXkxR1B6VVl5QmYwRmM0cmUyODJoMnFjV2RRZ25CMzJmaldvQU90YTJOR2J6OU9QTkdZUmt1YWVIblhHSmJSWTdaSVJrQ1RRV29XeVdYQ1Z2?oc=5",
        "tags": [
-        "Development",
-        "Risk"
+        "Development"
        ]
       }
      ],
      "news_tags": [
-      "Development",
-      "Risk"
+      "Development"
      ],
-     "news_risk": true,
+     "news_risk": false,
      "final": "Avoid for long term (momentum only)",
      "verify": "Promoter pledge, cash flow, liquidity: check on Screener.in",
-     "sector_peers": 4
-    },
-    {
-     "symbol": "FEDERALBNK",
-     "name": "The Federal Bank  Limited",
-     "sector": "Financial Services",
-     "industry": "Banks - Regional",
-     "mcap_cr": 86234,
-     "price": 349.0,
-     "rsi_D": 46.8,
-     "rsi_W": 62.3,
-     "rsi_M": 72.2,
-     "rsi_Q": 76.8,
-     "hi52": 377.6,
-     "dist_52w_pct": 7.6,
-     "breakout": null,
-     "cross": null,
-     "support": {
-      "daily_support": "swing low 349.6 (-0.2% from price)",
-      "weekly_support": "20-week avg 345.9 (+0.9% from price)",
-      "at_daily_support": true,
-      "at_weekly_support": true
-     },
-     "volume_ratio": 1.43,
-     "delivery_ratio": 1.65,
-     "delivery_pct_5d": 58.1,
-     "delivery_verdict": "Rising delivery",
-     "sector_index": "NIFTY_FIN_SERVICE.NS",
-     "sector_trend": {
-      "index": "NIFTY_FIN_SERVICE.NS",
-      "last": 28613.0,
-      "above_200dma": true,
-      "above_50dma": true,
-      "ret_3m": 8.8,
-      "rs_3m": 6.3,
-      "rsi_w": 64.5,
-      "date": "2026-12-03"
-     },
-     "sector_verdict": "Supportive",
-     "fund": {
-      "roce": null,
-      "sales_cagr": 16.6,
-      "profit_cagr": 11.1,
-      "de": 0.77,
-      "cash_quality": 1.58,
-      "promoter": 11.1
-     },
-     "checks_passed": 1,
-     "checks_available": 5,
-     "fund_verdict": "Weak (red flag)",
-     "red_flags": [
-      "Low promoter holding"
-     ],
-     "detail": [
-      {
-       "check": "ROCE %",
-       "value": null,
-       "rule": ">= 20",
-       "result": "n/a"
-      },
-      {
-       "check": "Sales growth (CAGR) %",
-       "value": 16.6,
-       "rule": ">= 20",
-       "result": "fail"
-      },
-      {
-       "check": "Profit growth (CAGR) %",
-       "value": 11.1,
-       "rule": ">= 20",
-       "result": "fail"
-      },
-      {
-       "check": "Debt / Equity",
-       "value": 0.77,
-       "rule": "<= 0.5",
-       "result": "fail"
-      },
-      {
-       "check": "Cash flow vs profit",
-       "value": 1.58,
-       "rule": ">= 0.7",
-       "result": "pass"
-      },
-      {
-       "check": "Promoter holding %",
-       "value": 11.1,
-       "rule": ">= 40",
-       "result": "fail"
-      }
-     ],
-     "news": [
-      {
-       "title": "The Karnataka Bank Limited (KTKBANK.BO) stock price, news, quote and history",
-       "source": "Yahoo Finance UK",
-       "date": "2026-11-24",
-       "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5ubF9pYlpGU0dZQ0JnNVk1N3dUUnJKbEpST1k4YkNfQkVOWnJQVHdjUWhWWVNfM3I0R3pERTNxX0JPSW9uZWtwNkwxbTJuclctVmZhSWNsMk9mUQ?oc=5",
-       "tags": [
-        "Govt/policy",
-        "Risk"
-       ]
-      },
-      {
-       "title": "Federal Bank (NSEI:FEDERALBNK) Stock Forecast & Analyst Predictions",
-       "source": "Simply Wall St",
-       "date": "2026-11-27",
-       "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPR21TUUo5WjdOZEZscFVtbWh4S2JaellPdnczSzJfY0dPdGtxSlNrMllCMFdTTWFWNUo2cTVwZGV1aWs1OFpmcmc2QklWa0RMYnZGZ2gzS3hNX2RZWXU1MjNqM3RkS01JaHd3bXBJWmZJazlkS3o3VVlFc2VRSDJYekx2dTNkQQ?oc=5",
-       "tags": [
-        "Govt/policy"
-       ]
-      },
-      {
-       "title": "The Federal Bank Limited (NSE:FEDERALBNK) Allots Shares Under ESOS 2010, ESOS 2017 and ESIS 2023",
-       "source": "Kalkine India",
-       "date": "2026-12-03",
-       "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQcVB2cmUtS1BxeWJDeE9pUllnc1doMDF5OXR4VUxNOUcyRmpWZnJJQWhub3FKbUw1OUFmQlJ6a3BhbFB5ZVFvRHVLR05FMGJWZzNuUGR4Mk16UFhTczl5M0E0c0FldU14TGFCTmwwdWNRM0RLSzhjeUtMYU5BdDFRRWZlMkFvQm9iY0NGRXF2QW5sU1pGd1Z2aXVQUmJvR0poMGhWNmhjemJHeTVUQUE4NHVtOXZDVUd4WGNaSmgweVMzZEFMS1ljN1lzektZOWl3RGEwWm5qbF9YMEhPYlpPRnhIQQ?oc=5",
-       "tags": [
-        "Govt/policy",
-        "Risk"
-       ]
-      },
-      {
-       "title": "ICICI Bank Limited (ICICIBANK.NS) stock price, news, quote and history",
-       "source": "Yahoo Finance UK",
-       "date": "2026-12-01",
-       "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE95MGkwMmVZNUp0YUZEeXlmVkZaeGFZcFhfMHpBVHZydU5ZOXhiQ29OY3Rac0VRWF80ZDNwTDYyTXRzdDF1bDZqNFU3RUdET0Nmd29oSjZ0TExtOUF3?oc=5",
-       "tags": [
-        "Govt/policy",
-        "Risk"
-       ]
-      },
-      {
-       "title": "A. K. Capital Services Completes \u20b95 Crore Commercial Paper Allotment",
-       "source": "scanx.trade",
-       "date": "2026-11-25",
-       "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPLUY0TjUyTWlaSEFINzF6bExyMzh0emRTS2R6QnNRMW4ySnhnR2JyZWhaQ2hscE5aX2JZT1ZncG9MSm5GbWdVVGZXU2lRZGQtVWRfc3VqMjhnUDFVaHBIVTc3emFLNjA2WXBHRUJzNkg2WlVfbS1kWWNTRVFCMl9VbGJxNThXQi1DVTdWTEU2U0ZBSVBVMi1kRFhCS25FN3RlRmYtUVlkOEMwbl9ZalF6cF9ub3czTkJ4Z0ZkUW5iem5MLW9JNDlIU1c0ZlJCMlozR0VuelJzM1NFZGc?oc=5",
-       "tags": []
-      }
-     ],
-     "news_tags": [
-      "Govt/policy",
-      "Risk"
-     ],
-     "news_risk": true,
-     "final": "Avoid for long term (momentum only)",
-     "verify": "Promoter pledge, cash flow, liquidity: check on Screener.in",
-     "sector_peers": 3
-    },
-    {
-     "symbol": "KTKBANK",
-     "name": "The Karnataka Bank Limited",
-     "sector": "Financial Services",
-     "industry": "Banks - Regional",
-     "mcap_cr": 11904,
-     "price": 314.6,
-     "rsi_D": 39.7,
-     "rsi_W": 58.7,
-     "rsi_M": 68.0,
-     "rsi_Q": 72.6,
-     "hi52": 368.8,
-     "dist_52w_pct": 14.7,
-     "breakout": null,
-     "cross": null,
-     "support": {
-      "daily_support": "swing low 316.4 (-0.6% from price)",
-      "weekly_support": "swing low 309.9 (+1.5% from price)",
-      "at_daily_support": true,
-      "at_weekly_support": true
-     },
-     "volume_ratio": 0.51,
-     "delivery_ratio": 0.59,
-     "delivery_pct_5d": 56.1,
-     "delivery_verdict": "Falling delivery",
-     "sector_index": "NIFTY_FIN_SERVICE.NS",
-     "sector_trend": {
-      "index": "NIFTY_FIN_SERVICE.NS",
-      "last": 28613.0,
-      "above_200dma": true,
-      "above_50dma": true,
-      "ret_3m": 8.8,
-      "rs_3m": 6.3,
-      "rsi_w": 64.5,
-      "date": "2026-12-03"
-     },
-     "sector_verdict": "Supportive",
-     "fund": {
-      "roce": null,
-      "sales_cagr": 2.7,
-      "profit_cagr": 3.6,
-      "de": 0.07,
-      "cash_quality": 0.38,
-      "promoter": 5.9
-     },
-     "checks_passed": 1,
-     "checks_available": 5,
-     "fund_verdict": "Weak (red flag)",
-     "red_flags": [
-      "Cash flow far below profit",
-      "Low promoter holding"
-     ],
-     "detail": [
-      {
-       "check": "ROCE %",
-       "value": null,
-       "rule": ">= 20",
-       "result": "n/a"
-      },
-      {
-       "check": "Sales growth (CAGR) %",
-       "value": 2.7,
-       "rule": ">= 20",
-       "result": "fail"
-      },
-      {
-       "check": "Profit growth (CAGR) %",
-       "value": 3.6,
-       "rule": ">= 20",
-       "result": "fail"
-      },
-      {
-       "check": "Debt / Equity",
-       "value": 0.07,
-       "rule": "<= 0.5",
-       "result": "pass"
-      },
-      {
-       "check": "Cash flow vs profit",
-       "value": 0.38,
-       "rule": ">= 0.7",
-       "result": "fail"
-      },
-      {
-       "check": "Promoter holding %",
-       "value": 5.9,
-       "rule": ">= 40",
-       "result": "fail"
-      }
-     ],
-     "news": [
-      {
-       "title": "The Karnataka Bank Limited (KTKBANK.BO) stock price, news, quote and history",
-       "source": "Yahoo Finance UK",
-       "date": "2026-11-24",
-       "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5ubF9pYlpGU0dZQ0JnNVk1N3dUUnJKbEpST1k4YkNfQkVOWnJQVHdjUWhWWVNfM3I0R3pERTNxX0JPSW9uZWtwNkwxbTJuclctVmZhSWNsMk9mUQ?oc=5",
-       "tags": [
-        "Govt/policy",
-        "Risk"
-       ]
-      },
-      {
-       "title": "Karnataka Bank Ltd Announces Notice Of Strike By Labor Unions",
-       "source": "www.marketscreener.com",
-       "date": "2026-12-01",
-       "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQbkE1dGlsdEkxSE1tdHkxeXRrREcwRmJtWmZwSzM2UG1SRUY5SU1FQURtQjRkUUFNNTYzRzJheXk0Ykx2WENiS3Q2RjZvVnhYOThSSk9yaVRwMDFXUW9nbkFub0RpeEx6aGp1RVA4azJnSjIwUVo1QzB2SjNCbG5WbWQ0SHB1T2RNS0x6VVEyNUJJSFNzZnVrTkwzNnB0em5FVVRKQkU0SWhya3lyN1BfU01QOHA?oc=5",
-       "tags": [
-        "Govt/policy"
-       ]
-      },
-      {
-       "title": "Karnataka Bank names interim MD & CEO for up to two months",
-       "source": "Multibagg AI",
-       "date": "2026-11-15",
-       "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPQnpSV3FrUzBiMlFIMzYydmtRUEQwQU0tY3Y2MVh3QkhLZWZBYU1Zb3o4Zm9HQ21kUERGRWRIaW5sX2NWV2pXSTk3cFVSYzhhbG5TYVZqd3VGLVFKcVBJeC04cGhWcGttRXN1MFM2cUdPeWNDS2Y4V2prTk9hcXdmYjlVTjV5Vk0zZjJUMmctUWdKaU5SVWc1WFdqYzRIVXpGSlk3ZXdPNFhoM3ZXZGVTTzJqeHFRZw?oc=5",
-       "tags": [
-        "Govt/policy"
-       ]
-      }
-     ],
-     "news_tags": [
-      "Govt/policy",
-      "Risk"
-     ],
-     "news_risk": true,
-     "final": "Avoid for long term (momentum only)",
-     "verify": "Promoter pledge, cash flow, liquidity: check on Screener.in",
-     "sector_peers": 3
+     "sector_peers": 0
     },
     {
      "symbol": "RUBYMILLS",
      "name": "The Ruby Mills Limited",
-     "sector": "Consumer Cyclical",
-     "industry": "Textile Manufacturing",
+     "sector": null,
+     "industry": null,
      "mcap_cr": 1504,
      "price": 449.65,
      "rsi_D": 44.7,
@@ -3409,10 +3190,10 @@
       "profit_cagr": 7.3,
       "de": 0.56,
       "cash_quality": 0.59,
-      "promoter": 81.6
+      "promoter": null
      },
-     "checks_passed": 1,
-     "checks_available": 6,
+     "checks_passed": 0,
+     "checks_available": 5,
      "fund_verdict": "Weak",
      "red_flags": [],
      "detail": [
@@ -3448,9 +3229,9 @@
       },
       {
        "check": "Promoter holding %",
-       "value": 81.6,
+       "value": null,
        "rule": ">= 40",
-       "result": "pass"
+       "result": "n/a"
       }
      ],
      "news": [
@@ -3460,8 +3241,7 @@
        "date": "2026-11-12",
        "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNNUhIbFpBWUtWZ3dBOWJXSE5tTkl0RVZLTTNPMUJYLVh6Njd1b1MxVnloTE9LVndsVEFTejdxdzJNTUhod0pUb1JocEhkLXl1Q1FKRGVLTG9ySXcyWHUxNDJoUTF5R2VnY1dPQVpvdC1EamU0UXZpOHNzdi1yMHQzaGRIZmEzVE9nbXZwZHJsQ1p3RVVOMEdwQU45NTBTem5UeDJKbTBQamszSm9ORVJrcEhuVjFUbXhi?oc=5",
        "tags": [
-        "Development",
-        "Risk"
+        "Development"
        ]
       },
       {
@@ -3480,128 +3260,12 @@
       }
      ],
      "news_tags": [
-      "Development",
-      "Risk"
-     ],
-     "news_risk": true,
-     "final": "Avoid for long term (momentum only)",
-     "verify": "Promoter pledge, cash flow, liquidity: check on Screener.in",
-     "sector_peers": 4
-    },
-    {
-     "symbol": "MMP",
-     "name": "MMP Industries Limited",
-     "sector": "Basic Materials",
-     "industry": "Aluminum",
-     "mcap_cr": 1166,
-     "price": 459.1,
-     "rsi_D": 51.9,
-     "rsi_W": 61.2,
-     "rsi_M": 71.5,
-     "rsi_Q": 68.7,
-     "hi52": 508.65,
-     "dist_52w_pct": 9.7,
-     "breakout": null,
-     "cross": null,
-     "support": {
-      "daily_support": "50-day avg 459.6 (-0.1% from price)",
-      "weekly_support": "10-week avg 457.3 (+0.4% from price)",
-      "at_daily_support": true,
-      "at_weekly_support": true
-     },
-     "volume_ratio": 0.39,
-     "delivery_ratio": 1.06,
-     "delivery_pct_5d": 63.1,
-     "delivery_verdict": "Flat delivery",
-     "sector_index": "^CNXMETAL",
-     "sector_trend": {
-      "index": "^CNXMETAL",
-      "last": 11823.8,
-      "above_200dma": false,
-      "above_50dma": false,
-      "ret_3m": -10.4,
-      "rs_3m": -12.9,
-      "rsi_w": 42.9,
-      "date": "2026-12-03"
-     },
-     "sector_verdict": "Weak",
-     "fund": {
-      "roce": 12.9,
-      "sales_cagr": 15.2,
-      "profit_cagr": 13.3,
-      "de": 0.53,
-      "cash_quality": 1.51,
-      "promoter": 0.0
-     },
-     "checks_passed": 1,
-     "checks_available": 6,
-     "fund_verdict": "Weak (red flag)",
-     "red_flags": [
-      "Low promoter holding"
-     ],
-     "detail": [
-      {
-       "check": "ROCE %",
-       "value": 12.9,
-       "rule": ">= 20",
-       "result": "fail"
-      },
-      {
-       "check": "Sales growth (CAGR) %",
-       "value": 15.2,
-       "rule": ">= 20",
-       "result": "fail"
-      },
-      {
-       "check": "Profit growth (CAGR) %",
-       "value": 13.3,
-       "rule": ">= 20",
-       "result": "fail"
-      },
-      {
-       "check": "Debt / Equity",
-       "value": 0.53,
-       "rule": "<= 0.5",
-       "result": "fail"
-      },
-      {
-       "check": "Cash flow vs profit",
-       "value": 1.51,
-       "rule": ">= 0.7",
-       "result": "pass"
-      },
-      {
-       "check": "Promoter holding %",
-       "value": 0.0,
-       "rule": ">= 40",
-       "result": "fail"
-      }
-     ],
-     "news": [
-      {
-       "title": "MMP Solar Commissioning Slips to January-February on Approvals",
-       "source": "Multibagg AI",
-       "date": "2026-11-12",
-       "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPd1JLMlZPTDNFclVGMG9Sd3BIdGh5RGFqcXUzaXlQSmV0Q2Y1bFhlWWtvWWprTG16OXRmaHRfVnBuSHVnUEd3MU42UGtUQ3o0RTZlUkRQZmN5bV8yUkpfNlAwaXhJTU83dmd2ZkxEOHUyMWNpanhJRURSMGM3dTFqLWQ0eVI0YVY3TU1QWm0tbDNSQVlhOE1HOUdpVnY3MjNQamZoX09FZmxranlKb2VlS2RjYVY2Y3pSRFRBTw?oc=5",
-       "tags": []
-      },
-      {
-       "title": "MMP Industries Secures PGCIL Approval",
-       "source": "EquityBulls",
-       "date": "2026-11-23",
-       "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQMUpBWlFGcUNKVVJkeTVvMF9KVElUZktTT1ZiY0JkWVAyREw5aWNXTWpza2pwYXp1U3pXcUpnMDF6NGVwSnNFWjJqdXFTdEZmT0VybDI5bEdhOWE1a2RyUjRGZTByTXh3X1JrRW9DMjM0NVdjNDdvYkhQU3U5OTFTeTJaQQ?oc=5",
-       "tags": [
-        "Order"
-       ]
-      }
-     ],
-     "news_tags": [
-      "Order"
+      "Development"
      ],
      "news_risk": false,
      "final": "Avoid for long term (momentum only)",
      "verify": "Promoter pledge, cash flow, liquidity: check on Screener.in",
-     "sector_peers": 4
+     "sector_peers": 0
     }
    ],
    "new_this_week": [],
@@ -3626,123 +3290,10 @@
    "picks": 0,
    "rows": [
     {
-     "symbol": "DHANBANK",
-     "name": "Dhanlaxmi Bank Limited",
-     "sector": "Financial Services",
-     "industry": "Banks - Regional",
-     "mcap_cr": 1654,
-     "price": 41.9,
-     "rsi_D": 60.5,
-     "rsi_W": 61.8,
-     "rsi_M": 61.0,
-     "rsi_Q": 51.1,
-     "hi52": 44.44,
-     "dist_52w_pct": 5.7,
-     "breakout": null,
-     "cross": {
-      "candle": "2026-11",
-      "rsi": 61.0,
-      "prev_rsi": 53.3,
-      "candles_below": 27
-     },
-     "support": {
-      "daily_support": null,
-      "weekly_support": null,
-      "at_daily_support": false,
-      "at_weekly_support": false
-     },
-     "volume_ratio": 0.82,
-     "delivery_ratio": 2.18,
-     "delivery_pct_5d": 11.2,
-     "delivery_verdict": "Rising delivery",
-     "sector_index": "NIFTY_FIN_SERVICE.NS",
-     "sector_trend": {
-      "index": "NIFTY_FIN_SERVICE.NS",
-      "last": 28613.0,
-      "above_200dma": true,
-      "above_50dma": true,
-      "ret_3m": 8.8,
-      "rs_3m": 6.3,
-      "rsi_w": 64.5,
-      "date": "2026-12-03"
-     },
-     "sector_verdict": "Supportive",
-     "fund": {
-      "roce": null,
-      "sales_cagr": 12.7,
-      "profit_cagr": 27.7,
-      "de": 0.36,
-      "cash_quality": 2.83,
-      "promoter": 51.0
-     },
-     "checks_passed": 4,
-     "checks_available": 5,
-     "fund_verdict": "Good",
-     "red_flags": [],
-     "detail": [
-      {
-       "check": "ROCE %",
-       "value": null,
-       "rule": ">= 20",
-       "result": "n/a"
-      },
-      {
-       "check": "Sales growth (CAGR) %",
-       "value": 12.7,
-       "rule": ">= 20",
-       "result": "fail"
-      },
-      {
-       "check": "Profit growth (CAGR) %",
-       "value": 27.7,
-       "rule": ">= 20",
-       "result": "pass"
-      },
-      {
-       "check": "Debt / Equity",
-       "value": 0.36,
-       "rule": "<= 0.5",
-       "result": "pass"
-      },
-      {
-       "check": "Cash flow vs profit",
-       "value": 2.83,
-       "rule": ">= 0.7",
-       "result": "pass"
-      },
-      {
-       "check": "Promoter holding %",
-       "value": 51.0,
-       "rule": ">= 40",
-       "result": "pass"
-      }
-     ],
-     "news": [
-      {
-       "title": "HDFC Bank Limited (HDFCBANK.BO) Stock Price, News, Quote & History",
-       "source": "Yahoo! Finance Canada",
-       "date": "2026-11-30",
-       "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE92ODBqenF6TWh5YVliRVRGZzVDSVZLMXB4Q2hzMUlqbWtqdi1MenQtaFgtek5iWTBySkhzajNCa19GRkFseGttdmlEQVZ1dm5yb2pOb3J2TkpVWkE?oc=5",
-       "tags": [
-        "Govt/policy",
-        "Risk"
-       ]
-      }
-     ],
-     "news_tags": [
-      "Govt/policy",
-      "Risk"
-     ],
-     "news_risk": true,
-     "final": "Watch: check news and data",
-     "verify": "Promoter pledge, cash flow, liquidity: check on Screener.in",
-     "sector_peers": 0
-    },
-    {
      "symbol": "FINEORG",
      "name": "Fine Organic Industries Limited",
-     "sector": "Basic Materials",
-     "industry": "Specialty Chemicals",
+     "sector": null,
+     "industry": null,
      "mcap_cr": 18364,
      "price": 5989.5,
      "rsi_D": 72.9,
@@ -3768,28 +3319,19 @@
      "delivery_ratio": 2.02,
      "delivery_pct_5d": 49.0,
      "delivery_verdict": "Rising delivery",
-     "sector_index": "^CNXMETAL",
-     "sector_trend": {
-      "index": "^CNXMETAL",
-      "last": 11823.8,
-      "above_200dma": false,
-      "above_50dma": false,
-      "ret_3m": -10.4,
-      "rs_3m": -12.9,
-      "rsi_w": 42.9,
-      "date": "2026-12-03"
-     },
-     "sector_verdict": "Weak",
+     "sector_index": null,
+     "sector_trend": null,
+     "sector_verdict": "Unknown",
      "fund": {
       "roce": 20.0,
       "sales_cagr": -8.2,
       "profit_cagr": -12.3,
       "de": 0.03,
       "cash_quality": 1.02,
-      "promoter": 76.0
+      "promoter": null
      },
-     "checks_passed": 4,
-     "checks_available": 6,
+     "checks_passed": 3,
+     "checks_available": 5,
      "fund_verdict": "Weak (red flag)",
      "red_flags": [
       "Profit shrinking"
@@ -3827,9 +3369,9 @@
       },
       {
        "check": "Promoter holding %",
-       "value": 76.0,
+       "value": null,
        "rule": ">= 40",
-       "result": "pass"
+       "result": "n/a"
       }
      ],
      "news": [
@@ -3838,36 +3380,28 @@
        "source": "scanx.trade",
        "date": "2026-11-25",
        "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPV253Y3dJdVF0bVZGWVdPbksycGhtX1hmTEw2a21qcEFYV2xvMl93S2RmeXl3aDd1cFVKTzN1Mk4zWGRLNGlFMmZQX0FXUlBpQ1BaM3lzeXlabkJrQk1rVHRlcjBvbUdNbXFnY2dJSkNLRng5XzdQUzJiLVdydXpZRkNOMHB5ZXBjdUxvUVBtWWVMUml5enhMdWRpVEZ3Y3FDNExHZGN6c1RhYmRWYjk4MlhIdUk0UDRmdzlCUjZVVUlMdzg?oc=5",
-       "tags": [
-        "Risk"
-       ]
+       "tags": []
       },
       {
        "title": "We Think You Should Be Aware Of Some Concerning Factors In Fine Organic Industries' (NSE:FINEORG) Earnings",
        "source": "Simply Wall St",
        "date": "2026-11-10",
        "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNT3hSS0hHZlN2eXZSNlNETmllN0d3eFNfWDR0UU1LQ1JuN0JLQ2NYQXAxd2RQMHc0NEJ2YThldTkteWh2UVhCS2hvUmxmUGpocVc0Wld6NEp0QWtIS1Vua1otbE11UGRUNmFITWl3Y3ZDX3BVVmZ3UmNuVUFMRnYxXzhNMUdRUDFfclBjS0M2Zzl5dmxGTDVnaGU5X0NpYXhYWGJpcnEtMDJNckxuWHNEU3RqZDl1czlQVkRJVVQya3hhMnRhNXZUQWFZMHVuWnhjYU5tUlJyckFxclRtUU1IcTQzbE5VQ1ps0gHuAUFVX3lxTE84WjkxdE5jRmdhT3hLNEFEQmxUd1VsWTc4UGl4QVZtVlY0ZDFRbXlEdGF5M0lzX1lySjc3ZXhTbUhmWlhyTEhEWFVxNDlRa2doVGh0MFFoRjBZUzVRVWlZV2tvRVFvdEtRNmh4MWNGOWlzTUVRSGFFUm41NTYta2ZNcnZvRVlPcFhXNWFWU0llN2xtelI1aXRVSHBjMXk4VW82ZDVjNXplUFBHME1MWmFCT19zRW45ZHVnYU93aGpnN0tkVnhzQURLQVJtTlk0VmJsWnZDTlpEbWo0ZXdDTzZyV1IzYl9aa1NUeEFuc1E?oc=5",
-       "tags": [
-        "Risk"
-       ]
+       "tags": []
       },
       {
        "title": "Fine Organic Industries SEZ Preference Share Investment",
        "source": "Kalkine India",
        "date": "2026-11-26",
        "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOLUpyY2ZTXy0wSklxaGlnYldvME5xM3B3eHlhUzhVbEFyWlFPT0Q2RDJXbVRqdUNiTU5XM1ZZWEJZMXRTU25leU5USS0xNnFpR2gtNzZsaUtsdHdCbzR5VkJ6MlJ0LWh4UzNmc09CbEo0XzJwTEpzTFRXaTFhY05Jb2hza1FoX05pSlpMQklyd1pXZktLbDlTbUdPcExFRTNwZTBrbEdKNmdYeXE5eGJmcDhWR1FwNHc?oc=5",
-       "tags": [
-        "Risk"
-       ]
+       "tags": []
       },
       {
        "title": "Fine Organic Industries to host investor conference on November 26, 2026",
        "source": "scanx.trade",
        "date": "2026-11-26",
        "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPT2xlWWtiYkVwUFg4WTVfOVV3a3JOYUtOYV9nZjlMNGNUcC1rckJnd3VnbnByYWt0dGNWaTBtaVFHWFUyMGVZdGMzTkFfRWMxNkdnU3FELVRkb2FpVnREdHNXZkUwdlVkV1NqaEpkSDZqWEdZaldpUjZscWVMWnVXWDFSNmU3X1ZsOW9tRHR4cnlYYlhQTzFKc24wcTRJY1JET0RPaW41MENRM2J2eld3N1ZFeVk1NUpsVnVVamZpbw?oc=5",
-       "tags": [
-        "Risk"
-       ]
+       "tags": []
       },
       {
        "title": "Fine Organic Industries (NSE:FINEORG) Q2 FY27: PAT Up 40.1% YoY",
@@ -3875,14 +3409,112 @@
        "date": "2026-11-04",
        "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxORnoySXVqdkdrN3gzN2ctSndBLUdSMGFJSDI3NmxZSHAzS2tCUU5vQUkxV1NQUF9QU3NRMzV3WnI0elhNSUp4MENaTmNleWdmRlptQWpMWDc4TUROc3BRWWdJNEFFRjgtaHB3UUtIc3dQMjVKTGwzbGprTHBIbGdiRVNxWEM2VHdCRGQ1SHVvOExiMkFkc2RnNTlrOUpad0J6MHM2RWhRMkFlU0JnTzJIZWF4TjNwOVdILUVjNW42SXVKNVA0ZVpyMU94UkdIR0pCdVE?oc=5",
        "tags": [
-        "Risk"
+        "Development"
        ]
       }
      ],
      "news_tags": [
-      "Risk"
+      "Development"
      ],
-     "news_risk": true,
+     "news_risk": false,
+     "final": "Avoid for long term (momentum only)",
+     "verify": "Promoter pledge, cash flow, liquidity: check on Screener.in",
+     "sector_peers": 0
+    },
+    {
+     "symbol": "DHANBANK",
+     "name": "Dhanlaxmi Bank Limited",
+     "sector": null,
+     "industry": null,
+     "mcap_cr": 1654,
+     "price": 41.9,
+     "rsi_D": 60.5,
+     "rsi_W": 61.8,
+     "rsi_M": 61.0,
+     "rsi_Q": 51.1,
+     "hi52": 44.44,
+     "dist_52w_pct": 5.7,
+     "breakout": null,
+     "cross": {
+      "candle": "2026-11",
+      "rsi": 61.0,
+      "prev_rsi": 53.3,
+      "candles_below": 27
+     },
+     "support": {
+      "daily_support": null,
+      "weekly_support": null,
+      "at_daily_support": false,
+      "at_weekly_support": false
+     },
+     "volume_ratio": 0.82,
+     "delivery_ratio": 2.18,
+     "delivery_pct_5d": 11.2,
+     "delivery_verdict": "Rising delivery",
+     "sector_index": null,
+     "sector_trend": null,
+     "sector_verdict": "Unknown",
+     "fund": {
+      "roce": null,
+      "sales_cagr": 12.7,
+      "profit_cagr": 27.7,
+      "de": 0.36,
+      "cash_quality": 2.83,
+      "promoter": null
+     },
+     "checks_passed": 3,
+     "checks_available": 4,
+     "fund_verdict": "Weak",
+     "red_flags": [],
+     "detail": [
+      {
+       "check": "ROCE %",
+       "value": null,
+       "rule": ">= 20",
+       "result": "n/a"
+      },
+      {
+       "check": "Sales growth (CAGR) %",
+       "value": 12.7,
+       "rule": ">= 20",
+       "result": "fail"
+      },
+      {
+       "check": "Profit growth (CAGR) %",
+       "value": 27.7,
+       "rule": ">= 20",
+       "result": "pass"
+      },
+      {
+       "check": "Debt / Equity",
+       "value": 0.36,
+       "rule": "<= 0.5",
+       "result": "pass"
+      },
+      {
+       "check": "Cash flow vs profit",
+       "value": 2.83,
+       "rule": ">= 0.7",
+       "result": "pass"
+      },
+      {
+       "check": "Promoter holding %",
+       "value": null,
+       "rule": ">= 40",
+       "result": "n/a"
+      }
+     ],
+     "news": [
+      {
+       "title": "HDFC Bank Limited (HDFCBANK.BO) Stock Price, News, Quote & History",
+       "source": "Yahoo! Finance Canada",
+       "date": "2026-11-30",
+       "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE92ODBqenF6TWh5YVliRVRGZzVDSVZLMXB4Q2hzMUlqbWtqdi1MenQtaFgtek5iWTBySkhzajNCa19GRkFseGttdmlEQVZ1dm5yb2pOb3J2TkpVWkE?oc=5",
+       "tags": []
+      }
+     ],
+     "news_tags": [],
+     "news_risk": false,
      "final": "Avoid for long term (momentum only)",
      "verify": "Promoter pledge, cash flow, liquidity: check on Screener.in",
      "sector_peers": 0
@@ -3890,8 +3522,8 @@
     {
      "symbol": "HINDOILEXP",
      "name": "Hindustan Oil Exploration Company Limited",
-     "sector": "Energy",
-     "industry": "Oil & Gas E&P",
+     "sector": null,
+     "industry": null,
      "mcap_cr": 2913,
      "price": 220.31,
      "rsi_D": 62.4,
@@ -3917,28 +3549,19 @@
      "delivery_ratio": 0.47,
      "delivery_pct_5d": 41.9,
      "delivery_verdict": "Falling delivery",
-     "sector_index": "^CNXENERGY",
-     "sector_trend": {
-      "index": "^CNXENERGY",
-      "last": 37256.9,
-      "above_200dma": false,
-      "above_50dma": true,
-      "ret_3m": -1.8,
-      "rs_3m": -4.4,
-      "rsi_w": 49.6,
-      "date": "2026-12-03"
-     },
-     "sector_verdict": "Weak",
+     "sector_index": null,
+     "sector_trend": null,
+     "sector_verdict": "Unknown",
      "fund": {
       "roce": 4.8,
       "sales_cagr": -22.2,
       "profit_cagr": -31.4,
       "de": 0.04,
       "cash_quality": 1.06,
-      "promoter": 42.0
+      "promoter": null
      },
-     "checks_passed": 3,
-     "checks_available": 6,
+     "checks_passed": 2,
+     "checks_available": 5,
      "fund_verdict": "Weak (red flag)",
      "red_flags": [
       "Profit shrinking"
@@ -3976,9 +3599,9 @@
       },
       {
        "check": "Promoter holding %",
-       "value": 42.0,
+       "value": null,
        "rule": ">= 40",
-       "result": "pass"
+       "result": "n/a"
       }
      ],
      "news": [
@@ -4011,7 +3634,9 @@
        "source": "Kalkine India",
        "date": "2026-11-06",
        "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPTktXcDlpUG5adHdpTWloc2xycW5mSVhRVDRnNXRJaFY4TDJYbkNYOGpHN3hUa3NpQndUd3dNajIyeHpGWW13enBZeHFBNkZ0ZzhzcllKZjFLX3ZhWHRBNTFhemJhNENEcC0yczhIMjdZZEZPaTRDQjJROFRoRDIzTXcwdG9uRWF6OTIzYjgwSWRtS3RocWRibzVQdlNlS214LS1RLU1TZ29FbHBQUDFrcFJyMnh3OTJsVHM0SG5jV0N5SVp2NDZQVldxQnBOS01obTY0?oc=5",
-       "tags": []
+       "tags": [
+        "Development"
+       ]
       },
       {
        "title": "HOEC targets 1,500 barrels a day from B-80 by January",
@@ -4022,6 +3647,7 @@
       }
      ],
      "news_tags": [
+      "Development",
       "Govt/policy",
       "Order"
      ],
@@ -4033,9 +3659,9 @@
     {
      "symbol": "GREAVESCOT",
      "name": "Greaves Cotton Limited",
-     "sector": "Industrials",
-     "industry": "Specialty Industrial Machinery",
-     "mcap_cr": 8102,
+     "sector": null,
+     "industry": null,
+     "mcap_cr": 8100,
      "price": 347.8,
      "rsi_D": 83.4,
      "rsi_W": 74.0,
@@ -4060,28 +3686,19 @@
      "delivery_ratio": 1.34,
      "delivery_pct_5d": 23.0,
      "delivery_verdict": "Rising delivery",
-     "sector_index": "^CNXINFRA",
-     "sector_trend": {
-      "index": "^CNXINFRA",
-      "last": 9466.0,
-      "above_200dma": true,
-      "above_50dma": true,
-      "ret_3m": 3.1,
-      "rs_3m": 0.6,
-      "rsi_w": 56.4,
-      "date": "2026-12-03"
-     },
-     "sector_verdict": "Supportive",
+     "sector_index": null,
+     "sector_trend": null,
+     "sector_verdict": "Unknown",
      "fund": {
       "roce": 7.2,
       "sales_cagr": 8.6,
       "profit_cagr": 11.1,
       "de": 0.28,
       "cash_quality": -4.72,
-      "promoter": 56.6
+      "promoter": null
      },
-     "checks_passed": 2,
-     "checks_available": 6,
+     "checks_passed": 1,
+     "checks_available": 5,
      "fund_verdict": "Weak (red flag)",
      "red_flags": [
       "Cash flow far below profit"
@@ -4119,9 +3736,9 @@
       },
       {
        "check": "Promoter holding %",
-       "value": 56.6,
+       "value": null,
        "rule": ">= 40",
-       "result": "pass"
+       "result": "n/a"
       }
      ],
      "news": [
@@ -4130,9 +3747,7 @@
        "source": "Yahoo! Finance Canada",
        "date": "2026-11-20",
        "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFB0cGJMNXdrbUxOdHZpVlJsYjZKRzlDQ0lXRDZEcXpBZnhDSFE2NDJvOUlVY2hFNWV1QkRaSDQ2NEVCRDV5cHNHb3hZR0x5SlZucnVCT0lNbXZ2OFFJeVE?oc=5",
-       "tags": [
-        "Risk"
-       ]
+       "tags": []
       },
       {
        "title": "Greaves Cotton Limited Q2 Revenue Rises 44% to \u20b91,176 Crore",
@@ -4140,8 +3755,7 @@
        "date": "2026-11-04",
        "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPRk8zM0Z1NWhQeDVyMFZCQ3dTTVNOUUpRbFNFNHZPSWxQdkcyLW9OMTZ5NDdYYU5FQUZHdmpCa2hPOVNiNGpoVFJXbVlLSzVGbGpqbllGcHFCTEhwUU9NbE9oZDhDaDlIbHZPbFV5bndSSGx6eXduMkRBa2E1Sl9nV1B1MC1fNkt0VlV0V2JrMkVJMWVlSm5QM0RMQ2tOLU9iaUdEcS1McHA?oc=5",
        "tags": [
-        "Development",
-        "Risk"
+        "Development"
        ]
       },
       {
@@ -4149,7 +3763,9 @@
        "source": "HDFC Sky",
        "date": "2026-11-19",
        "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPSUNfSUtRam5neUJTRlZIaVNzSW55Wk5GeXV1U241VEx0aUh4NklXUkhQYWJrdjdHSC1YWDY0NEhTakgyZ0h5UFQxdFBhdE4wN1RBNkJUSURCRm1reHJjNzVZRE1CbGNuWlFFMnlNYUk0aWJMQ01oWXFHaFVucm0tVFdfa0o2dmFVWlhtYm0wdG9KR1NiUWtMWlJQaW1VZ09vMkE2SWxfMzdtdGc?oc=5",
-       "tags": []
+       "tags": [
+        "Development"
+       ]
       },
       {
        "title": "Greaves Cotton targets Europe in marine business expansion",
@@ -4169,10 +3785,9 @@
       }
      ],
      "news_tags": [
-      "Development",
-      "Risk"
+      "Development"
      ],
-     "news_risk": true,
+     "news_risk": false,
      "final": "Avoid for long term (momentum only)",
      "verify": "Promoter pledge, cash flow, liquidity: check on Screener.in",
      "sector_peers": 0
@@ -4180,8 +3795,8 @@
     {
      "symbol": "UTTAMSUGAR",
      "name": "Uttam Sugar Mills Limited",
-     "sector": "Consumer Defensive",
-     "industry": "Confectioners",
+     "sector": null,
+     "industry": null,
      "mcap_cr": 1488,
      "price": 390.05,
      "rsi_D": 58.6,
@@ -4207,28 +3822,19 @@
      "delivery_ratio": 1.28,
      "delivery_pct_5d": 29.4,
      "delivery_verdict": "Rising delivery",
-     "sector_index": "^CNXFMCG",
-     "sector_trend": {
-      "index": "^CNXFMCG",
-      "last": 48801.1,
-      "above_200dma": true,
-      "above_50dma": true,
-      "ret_3m": 6.0,
-      "rs_3m": 3.5,
-      "rsi_w": 55.7,
-      "date": "2026-12-03"
-     },
-     "sector_verdict": "Supportive",
+     "sector_index": null,
+     "sector_trend": null,
+     "sector_verdict": "Unknown",
      "fund": {
       "roce": 17.3,
       "sales_cagr": 2.2,
       "profit_cagr": -6.7,
       "de": 0.82,
       "cash_quality": 1.26,
-      "promoter": 80.0
+      "promoter": null
      },
-     "checks_passed": 2,
-     "checks_available": 6,
+     "checks_passed": 1,
+     "checks_available": 5,
      "fund_verdict": "Weak (red flag)",
      "red_flags": [
       "Profit shrinking"
@@ -4266,9 +3872,9 @@
       },
       {
        "check": "Promoter holding %",
-       "value": 80.0,
+       "value": null,
        "rule": ">= 40",
-       "result": "pass"
+       "result": "n/a"
       }
      ],
      "news": [
@@ -4294,25 +3900,24 @@
        "date": "2026-11-18",
        "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPNS1idHliTUdsOHpBaTR3U0FLRmNEX2NKQm9vRTU3eXRkWjhCYlVsekRNY0M1aVVvWHJYTGl6N0RkbDg1VGpoX3FDaHZXbFZCQk5CdkE1NWdfakplaWJjN25CdHYwNTdXRDFKNXpRd3hvME00WVZRNWJRNUFJVWdJeFFRdW1ROWtxTUh4TEdfR1lBX3h1cFJuY1ZUVG1wQXZwSEVyUTc1aGZFcG5rdEFKOHJ4Q0o3b1M2UGk3X1l5c0ZjVUN5bXFhcGIyMDVOTkpyWkNINmt5aEE?oc=5",
        "tags": [
-        "Risk"
+        "Development"
        ]
       }
      ],
      "news_tags": [
-      "Development",
-      "Risk"
+      "Development"
      ],
-     "news_risk": true,
+     "news_risk": false,
      "final": "Avoid for long term (momentum only)",
      "verify": "Promoter pledge, cash flow, liquidity: check on Screener.in",
-     "sector_peers": 1
+     "sector_peers": 0
     },
     {
      "symbol": "DBOL",
      "name": "Dhampur Bio Organics Limited",
-     "sector": "Consumer Defensive",
-     "industry": "Farm Products",
-     "mcap_cr": 1030,
+     "sector": null,
+     "industry": null,
+     "mcap_cr": 1033,
      "price": 156.95,
      "rsi_D": 62.7,
      "rsi_W": 64.1,
@@ -4337,28 +3942,19 @@
      "delivery_ratio": 2.08,
      "delivery_pct_5d": 47.7,
      "delivery_verdict": "Rising delivery",
-     "sector_index": "^CNXFMCG",
-     "sector_trend": {
-      "index": "^CNXFMCG",
-      "last": 48801.1,
-      "above_200dma": true,
-      "above_50dma": true,
-      "ret_3m": 6.0,
-      "rs_3m": 3.5,
-      "rsi_w": 55.7,
-      "date": "2026-12-03"
-     },
-     "sector_verdict": "Supportive",
+     "sector_index": null,
+     "sector_trend": null,
+     "sector_verdict": "Unknown",
      "fund": {
       "roce": 7.7,
       "sales_cagr": -4.3,
       "profit_cagr": -39.0,
       "de": 1.03,
       "cash_quality": 2.87,
-      "promoter": 70.2
+      "promoter": null
      },
-     "checks_passed": 2,
-     "checks_available": 6,
+     "checks_passed": 1,
+     "checks_available": 5,
      "fund_verdict": "Weak (red flag)",
      "red_flags": [
       "High debt (D/E 1.03)",
@@ -4397,9 +3993,9 @@
       },
       {
        "check": "Promoter holding %",
-       "value": 70.2,
+       "value": null,
        "rule": ">= 40",
-       "result": "pass"
+       "result": "n/a"
       }
      ],
      "news": [
@@ -4409,7 +4005,7 @@
        "date": "2026-11-20",
        "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPN1dDbkNkb0o1STZUQXNlTEV2VV9zb0dRQ3ZTREV6YU9sRTNuYldWMVFqUkRic3FrSkNrbVo1T1NhNEU5a2ZNa2dKNmRIYklKQ05DazlveC1odlB2U3YtWk4tREczMHdRV1NyakIzN0ZVZ0g5RG1qMDdHbjBFUGhBSDNTeERseWlyc0tjVFZscllpLTBZdk1XejJqZmFLTkE1N01kVnYtOWJZcURJZHg4Y29KY1VXenNZcG5Wck9FQnI?oc=5",
        "tags": [
-        "Risk"
+        "Development"
        ]
       },
       {
@@ -4435,7 +4031,9 @@
        "source": "Multibagg AI",
        "date": "2026-11-20",
        "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOaDFyOEJ4dVZZWl9YcmY3Tk4wLXJyS2tSUDVOYlZWamRWX2ZCd3JrZDEzMGYxaE9uMnM0VWxiV1U0alMzaC1jdjgzVU9UZXlka2FZQWNhd2YwRmRmOHdxY09RU2J6WVo2Y3RsN25DMERuaHBZMDVPaW1SRDhhMUJNS2h1NlAzS3FkSklpdW5kQWkxT19Vd29RUjFJcHBOaVFKZW9MeGx5czBrWVV2eDhFUmpiQ2pod2ZGNnNaRTRvM2E?oc=5",
-       "tags": []
+       "tags": [
+        "Development"
+       ]
       },
       {
        "title": "Dhampur Bio Organics (NSE:DBOL): What Do H1 FY27 Audited Results Reveal?",
@@ -4443,8 +4041,7 @@
        "date": "2026-11-16",
        "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQYmJ1bEwycVEwb19POXJyUVltSGtyQm1QWlJZVFp2VzctRzktdno0SUpIT0Q0QlJJR25kZjdPNnh3TXRWSzJWdE90OUp0azZpWTg2ZWQ4dmRzWnlpbUNFdEdsOVJTSmh0MFd1SGQtWUdRUENFMGstaThjQlEzUXQyQzZsNTdSOU15NVo5YmRfRnJJdWJ2cTFMMU16UWkta0tVeG1ZREZuTHJmME1ZRmZHc1gwcWl5Zw?oc=5",
        "tags": [
-        "Development",
-        "Risk"
+        "Development"
        ]
       }
      ],
@@ -4455,7 +4052,7 @@
      "news_risk": true,
      "final": "Avoid for long term (momentum only)",
      "verify": "Promoter pledge, cash flow, liquidity: check on Screener.in",
-     "sector_peers": 1
+     "sector_peers": 0
     }
    ],
    "new_this_week": [],
@@ -4597,18 +4194,18 @@
    {
     "name": "Brent crude",
     "ticker": "BZ=F",
-    "last": 91.04,
-    "chg_1m_pct": -12.1,
-    "chg_3m_pct": -4.7,
+    "last": 90.94,
+    "chg_1m_pct": -12.2,
+    "chg_3m_pct": -4.8,
     "above_200dma": false,
     "date": "2026-12-03"
    },
    {
     "name": "Gold",
     "ticker": "GC=F",
-    "last": 3775.6,
-    "chg_1m_pct": -4.2,
-    "chg_3m_pct": -16.8,
+    "last": 3782.2,
+    "chg_1m_pct": -4.0,
+    "chg_3m_pct": -16.7,
     "above_200dma": false,
     "date": "2026-12-03"
    },
@@ -4624,7 +4221,7 @@
    {
     "name": "Dollar index",
     "ticker": "DX-Y.NYB",
-    "last": 104.87,
+    "last": 104.86,
     "chg_1m_pct": 2.9,
     "chg_3m_pct": 5.9,
     "above_200dma": true,
@@ -4760,8 +4357,7 @@
       "date": "2026-12-02",
       "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPSHpRY3prcExzQzFldFlDZkl0azJheVFJcHlDQ1JCdTJidzVPZE51NnlVaU1ab2UzVmlYb3N1MHdOVkxXcTdTeWVOd1ZEYnFicjNoRm9HTzZkVjdieEhmdnVZc3Vuak4tMHh4VkVJd3Vhd080NllrTkRQU3Y0eGtRdXFFTFUzTHhBTU5ORFVKSEFkUHJaNjFYNDFtZlZtYWR0eEhNdFpHS2RJNXVx?oc=5",
       "tags": [
-       "Govt/policy",
-       "Risk"
+       "Govt/policy"
       ]
      },
      {
@@ -4787,9 +4383,14 @@
       "source": "Reuters",
       "date": "2026-12-02",
       "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNNnhKS25mWWg1TEpHZXVWN2hkRDdaQk55R0hyM1Baa1hpVW1QZ2Rnak1TNVVOWk8zUGZYdzhGU1BoVWRKbFJ5SUg5WnpzUExSWlBDSVUxRlFoXzFMU2JzLVlTLTNSQ3VMbXhCb2hLU0VnVU1jX1JodU9QbkVFMmhnOGFQMjFidzZ1ZklDX2lhN1MyVVpSQU1lLURSMW5RRzM0QTlvNA?oc=5",
-      "tags": [
-       "Risk"
-      ]
+      "tags": []
+     },
+     {
+      "title": "Asian Markets Rebound as Nvidia Faces Scrutiny and Investors Brace for Fed Rate Hikes",
+      "source": "Modern Diplomacy",
+      "date": "2026-11-30",
+      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPQk1YRHhaSzF1X05Ia0NrQ1RhNWY3UTNRc29ENl84b3lrMlo1cmNMLW5fUzZTWkZQNGplcS1RTmpRQ2t5ZkZjdzBkLWQwbkJFMF8zZWMwU2ttV3FKSkt2U1ZYUUNUVnYySnRNc2FMMnpjOFlCMHdkQ0luSDhHWkREemNfUGZuaDJuNGlNQnhtZkpJNFBLSzVKSHNvZTdDR291SDZ0dy12Z1Foby02YXdFWUl3cDJtQmtmTzFqZ2p5R2Nydw?oc=5",
+      "tags": []
      },
      {
       "title": "Kevin Warsh\u2019s \u2018good family fight\u2019 could turn ugly",
@@ -4799,30 +4400,18 @@
       "tags": []
      },
      {
-      "title": "RSM\u2019s global central banking outlook for 2027",
-      "source": "RSM US",
-      "date": "2026-12-02",
-      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQNG8xUC1ZcjkzODdVa1VVSVZTeDNjUGRYamxWOFdURVdTS21rWHI2MGJCMkM5SEJjQ280a3laNmhhU2RKLWQ4ZkJFTTlPWUhFRUR0T3Mteld2SWpUVS1wTFFza0dFOU5PLWVuSXBVcFVsNmN3QVJOWWZrVU9hV0cwYVN3?oc=5",
-      "tags": [
-       "Govt/policy"
-      ]
-     },
-     {
-      "title": "Why Japan may wait before stepping in as yen weakens beyond key level",
-      "source": "South China Morning Post",
-      "date": "2026-12-02",
-      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQaTZfYVJPS1ZnY0FoaFBYZ2FHaEo1dUUybFowZjJQSDBVc1EyUDRGWDVybWhSSWJLdTdwcEFYTlhTVWZPeDg0ZVE4a0c0YmMtUE43WEZOcFEzenpLbUctblV5NEZ5ZFpLSi1DS1lyNVJ4dmRkb1R4X1AxNTlRMDZNbXZCOHJkNHh1LTFFMldtSkhTNXNxbVk1dHFLdmM4bzVfeTlhTV9GTGtHYXdOaWdQUU5rOTFVQVXSAbcBQVVfeXFMUGE0M0U0VDFlaXQtckFyZ1JFaGdncXRoNzRYbldnRzBxSGlJZmJkRWdZN2RFQzV2dWlZX21pSUVrUHpJUXkwVThubGdhNjNMQ1RJS3dBVzZaV0J3ZnRhaWNXVWRfZVNGdDZhNkFCU284LWpQeHk2TDJ3cG15SzZPZDhGUjB2aHphdmMwV2RyclRrSklrdV9UaUxORk9vX2J0Z3Q0ZG9QVzdNTmJwWkZONmlRaFpsZF9R?oc=5",
+      "title": "Global central banks set for hawkish year-end rate decisions amid persistent inflation",
+      "source": "Anadolu Ajans\u0131",
+      "date": "2026-12-01",
+      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNb1JxTVdHemFPdnQyNFV4cVNLN0pfeWxna3RaUWhvN2VNYlVXemc5aE9OeGFMbUs2RlVBOTA4cVlJR20wTTZ0YkFWRjJjcGtXVWE3ZEF2OFJmZ1I4bEhfeTNFd1pXa2dnV0prMEhGa01YZHoxSDVzbzB4ejdxemtqSkl3Y0RiMUFpdFprNTZORFBnSS01OE5DQ25jaHZxVE9vT2Y2R2dtYVJOT1paeXdBcmttRy1jX3BBZGVpaEdhODR5VEctZGc?oc=5",
       "tags": []
      },
      {
-      "title": "Why market pros are growing worried that the Fed is about to make a big mistake",
-      "source": "Business Insider",
-      "date": "2026-12-02",
-      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNdXh6V1YwdjlydnFyVVpwUkljRzhkTUhUMGVnMjV1Qk1SOXFSM21RbmNJUWN3ei05NUpuQThRYmM3VERVWTN1SkEzZG5iRHRwSmZ4WVh6VjB6bndmTklMdklIYjlad3kxc0N5aUpOTUhKS0YxcGthblViWlZZd0EwQVBZQlI3VUtBQm1OQUJ5QkRBSmNwZHRDc3pmd09TMktTbGJncWROUVBFZDdz?oc=5",
-      "tags": [
-       "Development",
-       "Risk"
-      ]
+      "title": "Apollo\u2019s Slok Says Fed Risks \u2018Big Mistake\u2019 With a December Hike",
+      "source": "Bloomberg.com",
+      "date": "2026-12-01",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQODJuWnozZ043VGNoSEx2ZlNLXzVYY3FZMTlFb0Y0TURkS3o3NkVJcW1PNmN6R0VZWk1aTzRPRHpKYmxvNXNWN29FSjV5dDlwdU1kdlMxYk9TcUVST016SFQ1ZjRRM0U4RXdKakVGdjVkS1YwdDlVdS15SExKX1BEUHdRb3czMElhUC1BY0lSMXk2SnJENDdBNmhJSFRwbHl4dnFCMkdseHJCcHNjbC1N?oc=5",
+      "tags": []
      }
     ]
    },
@@ -4835,15 +4424,6 @@
       "date": "2026-11-30",
       "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1Ed0lSVFh4Q21ZQ2xQVW5KWkdYcGVPaFNCSkdySWRHZk04SGNJY1V2VFhOMjh3LXVZREJmQjNZRVh4ZnZDd0w1OEpnUVkwUnNMaG8yS082THpWSjZEcm00Mk5WU3lDaUV0YUxhVlVZZVZHY0Q4aWk0M3d0Y9IBgAFBVV95cUxNYnFuOUJRYmQ0SWYyc0NydlN6S0NsUGt1ZmVoNUdOc2FtQzRzSWFfYjM1SDc2cTk2U2tFUC0yYi1HTm5IUnB3YWoyUDlzdGNfVGZnWGJIRXRUUW9RM1hJdkxza3M4bEdESnlGdzM5eS01anJRVWdqMWROZTdIUU9TZA?oc=5",
       "tags": []
-     },
-     {
-      "title": "Oil Futures Settle Lower Ahead of OPEC+ Policy Meeting",
-      "source": "WSJ",
-      "date": "2026-11-27",
-      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPTlk0cWFXc1dCWFZnYlZPbnBBNGtndk1USE5BM3dhd1RYNzNZdkJiYlNxWmtsLVoxa3FSR0FmNkdKaEVsaVZjYnYwaHl3QjVUbnpLcFpfUDRyenNXMjVFOVNEY083SG9rSTBLeHd4ZENhb1hBc0gtS3kyYzRQUU8xM1duaG51WHZjRFhRcXh5Y1FrdEk3WTIyMXFhdGw3ZzliWjc3RkJDVGZYT252YXRZRTd2Y3RXY2wwbWVVNEREWQ?oc=5",
-      "tags": [
-       "Govt/policy"
-      ]
      },
      {
       "title": "Oil Prices Rise for the First Time in Weeks, But OPEC+\u2019s Big Call Is Still Ahead, With Brent at $96",
@@ -4860,13 +4440,18 @@
       "tags": []
      },
      {
+      "title": "Oil Settles Mixed as Traders Assess OPEC+ Decision, Supply Outlook",
+      "source": "WSJ",
+      "date": "2026-11-30",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNTDkwTDlhRmxQbU5fV3VxeFlnR0NlTEQwWlVLQ204UWNYTFlMQmY3NFB6dmJCLXZ4NFZmVjFFaTB0cFZyaWJWUVRxdUwxaHJtQWM0TmQyUDRuS1duS1FvR0lpbjJscmJtNXNhbUhfTDBwcmRRRFJ6TU1UMXJseHlSWFBqZ0RrNXhGOWlaNFFPQnQtVkt4eG5MalBlV0FiX01lSlB3eE5XUllTbHNkYUdFLQ?oc=5",
+      "tags": []
+     },
+     {
       "title": "The Oil Glut Everyone Expected Is Looking Increasingly Elusive",
       "source": "Crude Oil Prices Today | OilPrice.com",
       "date": "2026-11-27",
       "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQTmlxaEZTNjZ4UzhBWTFpc0Q0YUMteG9vMkw0LXVhaURmb0ttcTZKQ2g3aHhvdzNSLXVaN1ZROENuQ0M1eHJDb05xOWV3Z2RsVVJIQWpBSmtGa3ByU3VELW9MV1ZoM2IzT3F0TXZpWV9GQ3VWYzQ2NlRoYThRZWZUejhtbEhQc0s2ZGhmVHJEZ3dqV0RfVGp3RjBuejhWVGNHV3hlZHM5OUnSAa4BQVVfeXFMUFdRV0VfRXZFTjhuaXBSM2NJVUJyQnI5MFFMelJmWVA4a29jcXJ0U0tRdFptVTM5SDBuNnoyTm83UFBPZGc4bEl3el9xZEl6amFLVDdWY1ZOZ2VPWTg4YnVZUVhuUnhlVnBVZDhSVlBRQVRwYVJzS2dlb05WY0JYaXRzZkR4Z2xUUTlaY3hrLXcwSGwySmJSWkFGdFpMRTRsdHdLdGdzTzZ0UkRSYllB?oc=5",
-      "tags": [
-       "Risk"
-      ]
+      "tags": []
      }
     ]
    },
@@ -4879,18 +4464,16 @@
       "date": "2026-11-27",
       "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOeW90RC1teGxhZUpKaTE5MFJYbGNEc09hN1FMc1lEdUlpUWJqaXRkTUdZX2l0RVN6cWpZbHNGQUhaZWwyQmJ3eDc5TmZyQjlLbWU5Z1QzTktzbS1YZ3pEWGdJbmlUakRtTG4xT0VKYmVETTNxcmtlWTROZS1pSlA0UkJiNVlTYVkybENZbmVZRGdKanJjeWJpUWxSLTdDQzNQTzRZOHY2Rks5Tkp2dmQ5TEhXNFJQY0Fxb0IxbUJvZnhUdFBE0gHLAUFVX3lxTFBxNjc1TUhHY00tSTkwWVZfSlN5RXl5TVJnVk1VUVZ4N0hKU1RPZWhreklNMzh0QnRIRG1pQnFjcTg0YUdtZGlOWXJURnJtVUpnOC03dXh0TFpFTkNuTmxqWTZxX3dIamxtWFpqWFp3eDlmaGFvWUw1U01PZnRyQUhwSUNPcHpIZGpCRWdqX0JSWkpsQWlWbHBaS0xqdlR3c19KeFNLR3BDOVRPYTFpUk8wREdzTGI4U2FMSmdVSHhORUwxbE1Pdi1zT0dJ?oc=5",
       "tags": [
-       "Govt/policy",
-       "Risk"
+       "Govt/policy"
       ]
      },
      {
-      "title": "India calls for US tariff concerns to be ironed out through 'early conclusion' of trade talks",
-      "source": "DW.com",
+      "title": "New US tariff push: Why India has an edge over its rivals, and at what cost",
+      "source": "The Indian Express",
       "date": "2026-11-26",
-      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQR0NKVThESXhqamZNdUpfeTlkS3doTWxHS2ZBd3ktVFNUSHpQekM2cl9KWmRPQlF5Y0dZZEcwYnRfRjV0SmEza0xUM1ItU2NCNWtkVGI4R1ZyMElKaGtsZURHZ1R5TE1UMmpRQTVWTVB2c2pWQVhKQUdid3hZOHpzMU12eEVER1FBTzlWVU15SXVXNTd4aWJZMXM4Z1oxcV9JUlE?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPZ2hYcDl2SjFvVEF6OE5rV3FyS1ROQTlLVkRxbmRtRHRKcWdVbE8wUFF3eGhab0QzalZkRU9iVjBiRnJVOUU2eG9NVjlPVV9velU1alVOdkR4ODBZWndwWFVhby1TNkxOT2N5bXp0Y3AycGdsZW8wUk1va3kwSGI2dk9GUGZUTVh5QTAtQlhuMmpSSEQ3SG1mMUk1dC1GQUR1NlZGS1lJT3FIX3JycS0yYWJCaXRUNjBiSEx3eHE5Q1c1M21tVmFCYzJYUjhJd9IB1AFBVV95cUxNbHhkb2kxRDc0ODZNcXMtT2NIekYzdURFX3ZaNi1LeGZ6TzZ5Z002eE9nbjdDNkVPYUdTbTVCQjE4QUI5dVh5V3RnRjNIYTBtS2pZbXNYU1VkUzc4N3lMcnBrbzIwTEdMLTNUT0ZWeVNJRzBuOUNZcUtabGVwTEdCR0RiX3pGTnFabkMtcU1VcUVOdklxeVFfa1NSNmxiUU9Id3BsYTd0V2hkenlvRDBtYmVpX0xTeDlDMmJ2TXdia09RUEJKQUtTRGEyM0wzYlVQMjl5UQ?oc=5",
       "tags": [
-       "Govt/policy",
-       "Risk"
+       "Govt/policy"
       ]
      },
      {
@@ -4903,20 +4486,19 @@
       ]
      },
      {
-      "title": "India-US trade deal: Washington team in Delhi for talks amid proposed 25% tariffs on Indian goods",
-      "source": "The Times of India",
-      "date": "2026-11-30",
-      "link": "https://news.google.com/rss/articles/CBMijgJBVV95cUxNcWhGUzU1RkUtdTFnbmFZRlkzbS0zU3Y3Q2tpMzltSTFSYmNmNXktaFl3MDYzTXE4Z1NyT0tuQmVCbHdYUGNqR1pDQTNTaEczWkJmdmttRHA3RnR0M1VnME5qa3RtMmJ6S2dZTEZiMFBESXBTeUF3akp4dHRmS3dtTllhM3BESGQyWDliaDVEUFRGd182cHc1d0diVXRRMm9valBqLVlqX3FQSnhzNXZGTUZoZlprOHBUcy1zTEtOcURjZDdMU0xJbUZIU29NY041Qk5GalJfVTVMdkZDT3FVM0tBd05kTWRheFNEUXcxdTJsbkhwQlNTM1V2Qjl1M1F4YW83cTI4QVRUYWVqR1HSAZMCQVVfeXFMTkh2cWNwcE9PdDJpVmd0MHJZbkNLcEpWWmZJY21rR2RYUkV6Q18yR2N1Y3NaWDNOYXZLT2J3MEt5ZU9feWlaQTBJajhkUzBfSlVTS3U2cHBDRGNXLUowWXhwNzRqV1BUZFl4QUpxeTVSdVA3Qkp0TG83d0xVQUxtdDFfbEE5NWFGU2ZoN21vTy1wa01JQmtlemo2RXo5NjRiWWF1emdnRGczemIzWUdCbF9MWVZSVlUwVFd5bDFhRUhOeC0wLTlmdWJHNFJfSTF3cXZyVnlvZ2M0Q0pqU1JxNW8wZDB3d2xZTUNQSlp3RWF5WGR6eVRmZGpRemxlelhyWmdYOV9zLUYyb3J4Z1V1aDVrb1k?oc=5",
-      "tags": [
-       "Govt/policy",
-       "Risk"
-      ]
-     },
-     {
       "title": "India-US trade pact and tariffs: An explainer",
       "source": "The New Indian Express",
       "date": "2026-11-27",
       "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNdGUzd2pqeWRDRUg5RVRxanBhT05QV2NFNktuODdsZE4tVS1WT01IMXkwNEpDR1pIUElKbDk4OWhkd1ZYcl9CNW1ibHV4TldobmtwMm85cnhLV3ZWMUVZVGVxYmwybkFvMjBDUFlGaGZJWHpXS2p4eFlTOHhUYVk2cG52OUZ3N0JpNGEzMVZwWTBudXpKa0Y0Z2xoY3Y2ZzY1TkHSAa8BQVVfeXFMT3MyYS1lZUJTX1FWd2NGa2lhcHc2Mk51ZVI4TnpXTWxlN2JQMHZlOExBVVRkb0ZkZkhTbENKcHp3MVY5RGYyTVJ0akZ1UmpBR3hEYUl5VGxVSGhPMVR6UDRmNGxsb3h4dHRnRV9iYTE1ZFZRNFp5Tnd5ME5URVFiN0xrSUZRdzBfeHYtTG9rSER4TWxqekhfSDNiZFpYOXl1NXBuQmxTR0Q1X3ZMZlllTQ?oc=5",
+      "tags": [
+       "Govt/policy"
+      ]
+     },
+     {
+      "title": "US Tariffs on India are Driven by Concerns About Make In India, Chinese Imports",
+      "source": "TheWire.in",
+      "date": "2026-11-27",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOOEpnRndjTzZ0WUNPN29sMkxXcWNBV1l2clEwNGRLcUZEUmJmQ09JbjdqdEY2Vm9oc2xLcUlEbU9HLVZ3cU1xYnZKYXM0X0l3WThBMHA5MHNRWU1kYy0xX1dpb3NrQlo2blhsSXVjNWJNWGFhU19UTDI3bkFZMkY4TVVaNlJ3Wk1IYVZXNEJlejFlUEVhdDRCRTkyalRrTjBaM1NiNUNUZXh4X2huOFhxNkxDY9IBuAFBVV95cUxORUw5UjltcHBIX21fN3lxbWIzajV6OVl2Q011NzRKLXFqY0E5Sy1rcEVDRkdTVGhoOEFIaUNvU3Y5ZlZ5RTlmUFl6MzNheWVCX0RmSzBGTmY4V2RnZXpMdlNBZzZUd2oydlNhRkFDWXl4SWxsczB0cHBiUUUzYUFhZGpZNkVxaDB0eUlhOXBGY2FDcjE1djJhb1FmbWxyaXAwRGNoN1h1bEZ6Vkw5MHM5VERVVDRIMmNw?oc=5",
       "tags": [
        "Govt/policy"
       ]
@@ -4938,9 +4520,7 @@
       "source": "CNBC",
       "date": "2026-11-27",
       "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1JQ0RmSWNUQ3pzR1BOZGJwRUVKOTdiUExRcC16V2dWclhwQ1JKbU8zN3JveDhkek40SktWN2FjSXFyNEtabldSeHN1NFM0bTVDTkxHNWNZVVR0VlhJMGh0b1dNcURqVzg2OHg3UVJDVnBQeUwxa3h6RQ?oc=5",
-      "tags": [
-       "Development"
-      ]
+      "tags": []
      },
      {
       "title": "\u201cDomestic Demand Freezes, Export Opportunities Narrow\u201d: China Faces a Structural Economic Crisis as Consumption Recovery Remains Elusive Despite Massive Stimulus and High-Tech Investment",
@@ -4959,13 +4539,11 @@
       "tags": []
      },
      {
-      "title": "China industrial profit growth hits 5-month high as recovery remains uneven",
-      "source": "Business Standard",
-      "date": "2026-11-27",
-      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQd2tSOHRPUFhyZGEyOWFmTVB6bG01aXlKeUtBWVlqSHlfaUtlLWM5WGtnbE41WXlQcVZ0aXpfXzBVUGJIZmRBY3VvanMzVG5sTm83bVNjcGE4alVmbm5Td2ViNHA1Q2Uxd3FvSmVIS1BWNHZuRnBTcFR1U2VRUXdlS2ZndkZTNHdJWnNxdkNmaE9Jd0QtSms2djJtYmRtN05uaUp0al9kdE8tR0lCeENtU0dYTTJhVGJWbFROeUpjYWMwbThNTmRMNm9tNG52bXl2OE43M3BJZ9IB3AFBVV95cUxNVk5SRXVTSEJHdkhsZEZkWU1iZHJpbzZma0M5a1A4LXk1czFfem1CcmV4WW1CSlowNkNnY05EUFN5MG5KcmpLNjcza0E2WVZtcUVpQm1POHk2Y3hZUDZkRmVGckRwZkxYcE9fN1dTSDd4cEYwWElVOEs2QjZobmxDODBzSW1MSm9iOXlIVy16dEx0c0dWc3JpOTNpRjJLSm9JeTVWbExKRHdxSTJ2Y1BiZVk0V3YyVlcxTUxNS3Q3cWV3NEhlajRjMnh3a2VERUZ4cW5aSkRIV0N3VUNy?oc=5",
-      "tags": [
-       "Development"
-      ]
+      "title": "China stock interventions face diminishing returns",
+      "source": "Breakingviews",
+      "date": "2026-12-01",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNQXUxaE1SUXVVQnNTbmJ1V0lERHlsMnI0VDhvWEQ3bXBXeGdYQzFuMEVhZDRSUHgzWTdtTTRJR0RubEhBQXRuSFljYlQ4TU1HSTlEX3RZMnp4d08yZDNOMmx5Uy1qczhaWkV5QWVaUjE1UDJIRlBWUFk0NTA3WUd6aERQOTlDYktTTGM0Zm9nT3dMMGpKekpSbHNEWFd5RTNDOHlHeGlrWnBRZFdXRXBmRF9lai1ybkE?oc=5",
+      "tags": []
      }
     ]
    }
