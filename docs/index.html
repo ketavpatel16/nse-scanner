@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Friday Scan Report</title>
+<style>
+:root{--bg:#f2f4f3;--surface:#fff;--ink:#14201d;--muted:#5a6a66;--line:#d9dfdc;--accent:#0a6a5c;--good:#18794e;--bad:#b3261e;--warn:#9a5b00;--chip:#e6efec;
+--sans:system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;--mono:ui-monospace,Menlo,Consolas,monospace}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0e1514;--surface:#162120;--ink:#e4ede9;--muted:#97a9a3;--line:#27363a;--accent:#3cc0a6;--good:#52c98a;--bad:#ff8a80;--warn:#f0b455;--chip:#1d2f2d;color-scheme:dark}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:14px/1.45 var(--sans)}
+.wrap{max-width:1180px;margin:0 auto;padding:16px}h1{font-size:21px;margin:0}h2{font-size:16px;margin:0 0 4px}
+header{display:flex;flex-wrap:wrap;gap:10px 16px;align-items:center;justify-content:space-between;margin-bottom:14px}
+.chip{display:inline-block;background:var(--chip);border-radius:999px;padding:3px 10px;font-size:12px;margin-right:6px}
+.on{background:var(--good);color:#fff}.off{background:var(--bad);color:#fff}.neu{background:var(--warn);color:#fff}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:8px;padding:14px;margin-bottom:14px}
+.muted{color:var(--muted)}select,a.btn{font:inherit;border:1px solid var(--line);background:var(--surface);color:var(--ink);border-radius:6px;padding:6px 10px;text-decoration:none}
+.tw{overflow:auto;border:1px solid var(--line);border-radius:6px;margin-top:8px}table{border-collapse:collapse;width:100%;font-variant-numeric:tabular-nums}
+th,td{padding:6px 9px;text-align:right;white-space:nowrap;border-bottom:1px solid var(--line)}th{background:var(--surface);color:var(--muted);font-weight:500;font-size:12px;position:sticky;top:0}
+th:first-child,td:first-child,td.l,th.l{text-align:left}td.n{font-family:var(--mono);font-size:13px}.pos{color:var(--good)}.neg{color:var(--bad)}
+.g-Strong{background:var(--good);color:#fff}.g-Good{background:var(--chip)}.g-Weak{background:var(--bad);color:#fff}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:10px}ul{margin:6px 0 0;padding-left:18px}
+</style>
+</head>
+<body><div class="wrap">
+<header><div><h1>Friday Scan Report</h1><div class="muted" id="sub">Loading…</div></div>
+<div><select id="dates" aria-label="Report date"></select> <a class="btn" id="xlsx" href="#">Download Excel</a></div></header>
+<div id="app"></div>
+<p class="muted">Candidates for your own checking, not investment advice. Free Yahoo data is patchy: verify promoter pledge, cash flow and liquidity on Screener.in.</p>
+</div>
+<script>
+const $=s=>document.querySelector(s);
+const el=(t,a={},...k)=>{const e=document.createElement(t);for(const x in a){if(x==='class')e.className=a[x];else e.setAttribute(x,a[x])}k.flat().forEach(c=>e.append(c));return e};
+const f=(v,d=1)=>v==null||v===''?'':(typeof v==='number'?v.toLocaleString('en-IN',{maximumFractionDigits:d}):String(v));
+async function load(day){
+  const r=await fetch(day?`reports/${day}/report.json`:'reports/latest.json');
+  if(!r.ok){$('#sub').textContent='No report yet. The first one appears after the first Friday run.';return}
+  const R=await r.json();render(R);$('#xlsx').href=`reports/${R.date}/report.xlsx`;
+}
+function render(R){
+  $('#sub').textContent=`Report for ${R.date} · ${R.scanned.toLocaleString('en-IN')} stocks scanned · delivery data to ${R.delivery_data_to||'n/a'}`;
+  const app=$('#app');app.textContent='';
+  const m=R.economy.mood;const cls=m.label==='Risk-on'?'on':m.label==='Risk-off'?'off':'neu';
+  const eco=el('section',{class:'card'},el('h2',{},'Market mood: ',el('span',{class:'chip '+cls},m.label),el('span',{class:'muted'},`${m.score} of ${m.total} rules met (rule-based, not a forecast)`)));
+  const rows=R.economy.market;const t=el('table');t.append(el('thead',{},el('tr',{},['Indicator','Last','1 month %','3 month %','Above 200-day'].map(h=>el('th',{},h)))));
+  const tb=el('tbody');rows.forEach(x=>{const c=v=>v==null?'':(v>=0?'pos':'neg');tb.append(el('tr',{},el('td',{},x.name),el('td',{class:'n'},f(x.last,2)),el('td',{class:'n '+c(x.chg_1m_pct)},f(x.chg_1m_pct)),el('td',{class:'n '+c(x.chg_3m_pct)},f(x.chg_3m_pct)),el('td',{},x.above_200dma==null?'':x.above_200dma?'yes':'no')))});t.append(tb);
+  eco.append(el('div',{class:'tw'},t));
+  const wb=R.economy.world_bank||[];if(wb.length){const by={};wb.forEach(x=>{(by[x.indicator]=by[x.indicator]||[]).push(`${x.country} ${f(x.value,1)} (${x.year})`)});
+    eco.append(el('ul',{},Object.entries(by).map(([k,v])=>el('li',{},el('b',{},k+': '),v.join(' · ')))))}
+  const why=el('details',{},el('summary',{class:'muted'},'Mood rules'),el('ul',{},m.rules.map(x=>el('li',{class:x.met?'pos':'neg'},(x.met?'Met: ':'Not met: ')+x.rule))));eco.append(why);app.append(eco);
+  R.strategies.forEach(s=>{
+    const c=el('section',{class:'card'},el('h2',{},`${s.id}: ${s.name}`),el('div',{class:'muted'},s.idea),
+      el('div',{style:'margin:8px 0'},el('span',{class:'chip'},`Technical pass: ${s.technical_pass}`),el('span',{class:'chip on'},`Fundamental picks: ${s.picks}`),
+      (s.new_this_week||[]).length?el('span',{class:'chip'},'New: '+s.new_this_week.join(', ')):'',(s.dropped_this_week||[]).length?el('span',{class:'chip'},'Dropped: '+s.dropped_this_week.join(', ')):''));
+    if(!s.rows.length){c.append(el('p',{class:'muted'},'No stock passed the technical rules this week.'));app.append(c);return}
+    const H=['Symbol','Company','Sector','Mcap Cr','Price','RSI D/W/M/Q','Vol x','Deliv x','ROCE','ROE','D/E','Sales CAGR','Profit CAGR','Checks','Grade'];
+    const tt=el('table');tt.append(el('thead',{},el('tr',{},H.map((h,i)=>el('th',{class:i<3?'l':''},h)))));const b=el('tbody');
+    s.rows.forEach(r=>{const x=r.fund;b.append(el('tr',{},
+      el('td',{},el('a',{href:'https://www.screener.in/company/'+encodeURIComponent(r.symbol)+'/',target:'_blank',rel:'noopener'},r.symbol)),el('td',{class:'l'},r.name||''),el('td',{class:'l'},r.sector||''),
+      el('td',{class:'n'},f(r.mcap_cr,0)),el('td',{class:'n'},f(r.price,2)),el('td',{class:'n'},[r.rsi_D,r.rsi_W,r.rsi_M,r.rsi_Q].map(v=>v==null?'–':Math.round(v)).join(' / ')),
+      el('td',{class:'n'},f(r.volume_ratio,2)),el('td',{class:'n'},f(r.delivery_ratio,2)),el('td',{class:'n'},f(x.roce)),el('td',{class:'n'},f(x.roe)),el('td',{class:'n'},f(x.de,2)),el('td',{class:'n'},f(x.sales_cagr)),el('td',{class:'n'},f(x.profit_cagr)),
+      el('td',{class:'n'},`${r.checks_passed}/${r.checks_available}`),el('td',{},el('span',{class:'chip g-'+r.grade.split(' ')[0]},r.grade))))});
+    tt.append(b);c.append(el('div',{class:'tw'},tt));app.append(c)});
+}
+(async()=>{try{const r=await fetch('reports/index.json');const idx=r.ok?await r.json():[];const sel=$('#dates');
+  idx.forEach(d=>sel.append(el('option',{value:d},d)));sel.addEventListener('change',()=>load(sel.value));await load(idx[0])}catch(e){$('#sub').textContent='Could not load reports: '+e.message}})();
+</script></body></html>

@@ -1,0 +1,29 @@
+name: Friday scan
+on:
+  schedule:
+    - cron: "45 10 * * 5"   # 10:45 UTC = 4:15 PM IST every Friday (GitHub may start it a few minutes late)
+  workflow_dispatch: {}
+permissions:
+  contents: write
+concurrency:
+  group: weekly-scan
+  cancel-in-progress: false
+jobs:
+  scan:
+    runs-on: ubuntu-latest
+    timeout-minutes: 150
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+          cache: pip
+      - run: pip install -r requirements.txt
+      - run: python scanner/run_weekly.py
+      - name: Save the report
+        run: |
+          git config user.name "scan-bot"
+          git config user.email "scan-bot@users.noreply.github.com"
+          git add docs/reports
+          git diff --cached --quiet || git commit -m "Friday scan $(date -u +%F)"
+          git push

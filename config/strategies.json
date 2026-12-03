@@ -1,0 +1,32 @@
+{
+  "_note": "DRAFT strategies built from rules Ketav already shared in chat. Replace with the final two drafts; every number here can be edited.",
+  "run": {"timezone": "Asia/Kolkata", "min_history_days": 250},
+  "strategies": [
+    {
+      "id": "S1",
+      "name": "RSI multi-timeframe pullback",
+      "idea": "Strong long-term trend (quarterly and monthly RSI high) with a daily pullback into the 30-50 zone.",
+      "mcap_cr": [1000, 20000],
+      "technical": {
+        "rsi": {"Q": [60, 100], "M": [68, 100], "W": [50, 100], "D": [30, 50]}
+      },
+      "fundamental": {"min_checks": 5, "roce_min": 20, "roe_min": 18, "de_max": 0.5, "icr_min": 6, "sales_cagr_min": 15, "profit_cagr_min": 15, "promoter_min": 40, "cash_quality_min": 0.7}
+    },
+    {
+      "id": "S2",
+      "name": "Multi-year 52-week breakout",
+      "idea": "Closing breakout above the highest high of the last 3+ years, on a 52-week closing high, with rising volume or delivery.",
+      "mcap_cr": [500, 20000],
+      "technical": {
+        "breakout": {"min_years": 3, "fresh_sessions": 5},
+        "volume_or_delivery": {"min_volume_ratio": 1.2, "min_delivery_ratio": 1.0}
+      },
+      "fundamental": {"min_checks": 5, "roce_min": 20, "roe_min": 18, "de_max": 0.5, "icr_min": 6, "sales_cagr_min": 15, "profit_cagr_min": 15, "promoter_min": 40, "cash_quality_min": 0.7}
+    }
+  ],
+  "economy": {
+    "market": {"Nifty 50": "^NSEI", "India VIX": "^INDIAVIX", "USD/INR": "INR=X", "Brent crude": "BZ=F", "Gold": "GC=F", "US 10Y yield": "^TNX", "Dollar index": "DX-Y.NYB", "S&P 500": "^GSPC"},
+    "world_bank": {"GDP growth %": "NY.GDP.MKTP.KD.ZG", "Inflation %": "FP.CPI.TOTL.ZG"},
+    "countries": ["IND", "USA", "CHN", "WLD"]
+  }
+}
