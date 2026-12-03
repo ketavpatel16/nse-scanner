@@ -1,0 +1,1412 @@
+{
+ "scanned": 1924,
+ "delivery_data_to": "2026-12-03",
+ "strategies": [
+  {
+   "id": "S1",
+   "name": "RSI multi-timeframe pullback",
+   "idea": "Strong long-term trend (quarterly and monthly RSI high) with a daily pullback into the 30-50 zone.",
+   "mcap_cr": [
+    1000,
+    20000
+   ],
+   "technical": {
+    "rsi": {
+     "Q": [
+      60,
+      100
+     ],
+     "M": [
+      68,
+      100
+     ],
+     "W": [
+      50,
+      100
+     ],
+     "D": [
+      30,
+      50
+     ]
+    }
+   },
+   "fundamental_rules": {
+    "min_checks": 5,
+    "roce_min": 20,
+    "roe_min": 18,
+    "de_max": 0.5,
+    "icr_min": 6,
+    "sales_cagr_min": 15,
+    "profit_cagr_min": 15,
+    "promoter_min": 40,
+    "cash_quality_min": 0.7
+   },
+   "technical_pass": 12,
+   "picks": 4,
+   "rows": [
+    {
+     "symbol": "MANORAMA",
+     "name": "MANORAMA INDUSTRIES LTD",
+     "sector": "Consumer Defensive",
+     "industry": "Packaged Foods",
+     "mcap_cr": 11482,
+     "price": 1819.0,
+     "rsi_D": 41.7,
+     "rsi_W": 54.5,
+     "rsi_M": 68.2,
+     "rsi_Q": 83.1,
+     "hi52": 2132.9,
+     "dist_52w_pct": 14.7,
+     "breakout": null,
+     "volume_ratio": 0.5,
+     "delivery_ratio": null,
+     "fund": {
+      "roce": 47.4,
+      "roe": 33.0,
+      "de": 0.52,
+      "icr": 9.6,
+      "sales_cagr": 57.6,
+      "profit_cagr": 96.2,
+      "promoter": 67.3,
+      "cash_quality": 0.11
+     },
+     "checks_passed": 6,
+     "checks_available": 8,
+     "grade": "Strong",
+     "detail": [
+      {
+       "check": "ROCE %",
+       "value": 47.4,
+       "rule": ">= 20",
+       "result": "pass"
+      },
+      {
+       "check": "ROE %",
+       "value": 33.0,
+       "rule": ">= 18",
+       "result": "pass"
+      },
+      {
+       "check": "Debt/Equity",
+       "value": 0.52,
+       "rule": "<= 0.5",
+       "result": "fail"
+      },
+      {
+       "check": "Interest cover x",
+       "value": 9.6,
+       "rule": ">= 6",
+       "result": "pass"
+      },
+      {
+       "check": "Sales CAGR %",
+       "value": 57.6,
+       "rule": ">= 15",
+       "result": "pass"
+      },
+      {
+       "check": "Profit CAGR %",
+       "value": 96.2,
+       "rule": ">= 15",
+       "result": "pass"
+      },
+      {
+       "check": "Promoter %",
+       "value": 67.3,
+       "rule": ">= 40",
+       "result": "pass"
+      },
+      {
+       "check": "Cash quality (OCF/profit)",
+       "value": 0.11,
+       "rule": ">= 0.7",
+       "result": "fail"
+      }
+     ],
+     "pick": true,
+     "verify": "Promoter pledge, cash flow and liquidity: check on Screener.in"
+    },
+    {
+     "symbol": "STEELCAS",
+     "name": "STEELCAST LIMITED",
+     "sector": "Basic Materials",
+     "industry": "Steel",
+     "mcap_cr": 3644,
+     "price": 360.05,
+     "rsi_D": 49.4,
+     "rsi_W": 55.7,
+     "rsi_M": 72.7,
+     "rsi_Q": 90.5,
+     "hi52": 387.55,
+     "dist_52w_pct": 7.1,
+     "breakout": null,
+     "volume_ratio": 0.22,
+     "delivery_ratio": null,
+     "fund": {
+      "roce": 28.6,
+      "roe": 22.0,
+      "de": 0.0,
+      "icr": 447.8,
+      "sales_cagr": -3.5,
+      "profit_cagr": 7.2,
+      "promoter": 58.3,
+      "cash_quality": 1.04
+     },
+     "checks_passed": 6,
+     "checks_available": 8,
+     "grade": "Strong",
+     "detail": [
+      {
+       "check": "ROCE %",
+       "value": 28.6,
+       "rule": ">= 20",
+       "result": "pass"
+      },
+      {
+       "check": "ROE %",
+       "value": 22.0,
+       "rule": ">= 18",
+       "result": "pass"
+      },
+      {
+       "check": "Debt/Equity",
+       "value": 0.0,
+       "rule": "<= 0.5",
+       "result": "pass"
+      },
+      {
+       "check": "Interest cover x",
+       "value": 447.8,
+       "rule": ">= 6",
+       "result": "pass"
+      },
+      {
+       "check": "Sales CAGR %",
+       "value": -3.5,
+       "rule": ">= 15",
+       "result": "fail"
+      },
+      {
+       "check": "Profit CAGR %",
+       "value": 7.2,
+       "rule": ">= 15",
+       "result": "fail"
+      },
+      {
+       "check": "Promoter %",
+       "value": 58.3,
+       "rule": ">= 40",
+       "result": "pass"
+      },
+      {
+       "check": "Cash quality (OCF/profit)",
+       "value": 1.04,
+       "rule": ">= 0.7",
+       "result": "pass"
+      }
+     ],
+     "pick": true,
+     "verify": "Promoter pledge, cash flow and liquidity: check on Screener.in"
+    },
+    {
+     "symbol": "ALIVUS",
+     "name": "ALIVUS LIFE SCIENCES LTD",
+     "sector": "Healthcare",
+     "industry": "Drug Manufacturers - Specialty & Generic",
+     "mcap_cr": 17400,
+     "price": 1415.0,
+     "rsi_D": 49.2,
+     "rsi_W": 61.0,
+     "rsi_M": 72.7,
+     "rsi_Q": 71.9,
+     "hi52": 1520.7,
+     "dist_52w_pct": 7.0,
+     "breakout": null,
+     "volume_ratio": 0.61,
+     "delivery_ratio": null,
+     "fund": {
+      "roce": 21.8,
+      "roe": 16.9,
+      "de": 0.02,
+      "icr": 140.9,
+      "sales_cagr": 6.9,
+      "profit_cagr": 6.5,
+      "promoter": 73.0,
+      "cash_quality": 0.9
+     },
+     "checks_passed": 5,
+     "checks_available": 8,
+     "grade": "Good",
+     "detail": [
+      {
+       "check": "ROCE %",
+       "value": 21.8,
+       "rule": ">= 20",
+       "result": "pass"
+      },
+      {
+       "check": "ROE %",
+       "value": 16.9,
+       "rule": ">= 18",
+       "result": "fail"
+      },
+      {
+       "check": "Debt/Equity",
+       "value": 0.02,
+       "rule": "<= 0.5",
+       "result": "pass"
+      },
+      {
+       "check": "Interest cover x",
+       "value": 140.9,
+       "rule": ">= 6",
+       "result": "pass"
+      },
+      {
+       "check": "Sales CAGR %",
+       "value": 6.9,
+       "rule": ">= 15",
+       "result": "fail"
+      },
+      {
+       "check": "Profit CAGR %",
+       "value": 6.5,
+       "rule": ">= 15",
+       "result": "fail"
+      },
+      {
+       "check": "Promoter %",
+       "value": 73.0,
+       "rule": ">= 40",
+       "result": "pass"
+      },
+      {
+       "check": "Cash quality (OCF/profit)",
+       "value": 0.9,
+       "rule": ">= 0.7",
+       "result": "pass"
+      }
+     ],
+     "pick": true,
+     "verify": "Promoter pledge, cash flow and liquidity: check on Screener.in"
+    },
+    {
+     "symbol": "SPECTRUM",
+     "name": "SPECTRUM ELECTRIC IND LTD",
+     "sector": "Industrials",
+     "industry": "Electrical Equipment & Parts",
+     "mcap_cr": 6837,
+     "price": 4001.1,
+     "rsi_D": 47.8,
+     "rsi_W": 61.4,
+     "rsi_M": 74.6,
+     "rsi_Q": 78.9,
+     "hi52": 4678.2,
+     "dist_52w_pct": 14.5,
+     "breakout": null,
+     "volume_ratio": 0.98,
+     "delivery_ratio": null,
+     "fund": {
+      "roce": 16.3,
+      "roe": 18.2,
+      "de": 1.02,
+      "icr": 4.9,
+      "sales_cagr": 25.5,
+      "profit_cagr": 73.9,
+      "promoter": 81.0,
+      "cash_quality": 0.81
+     },
+     "checks_passed": 5,
+     "checks_available": 8,
+     "grade": "Good",
+     "detail": [
+      {
+       "check": "ROCE %",
+       "value": 16.3,
+       "rule": ">= 20",
+       "result": "fail"
+      },
+      {
+       "check": "ROE %",
+       "value": 18.2,
+       "rule": ">= 18",
+       "result": "pass"
+      },
+      {
+       "check": "Debt/Equity",
+       "value": 1.02,
+       "rule": "<= 0.5",
+       "result": "fail"
+      },
+      {
+       "check": "Interest cover x",
+       "value": 4.9,
+       "rule": ">= 6",
+       "result": "fail"
+      },
+      {
+       "check": "Sales CAGR %",
+       "value": 25.5,
+       "rule": ">= 15",
+       "result": "pass"
+      },
+      {
+       "check": "Profit CAGR %",
+       "value": 73.9,
+       "rule": ">= 15",
+       "result": "pass"
+      },
+      {
+       "check": "Promoter %",
+       "value": 81.0,
+       "rule": ">= 40",
+       "result": "pass"
+      },
+      {
+       "check": "Cash quality (OCF/profit)",
+       "value": 0.81,
+       "rule": ">= 0.7",
+       "result": "pass"
+      }
+     ],
+     "pick": true,
+     "verify": "Promoter pledge, cash flow and liquidity: check on Screener.in"
+    },
+    {
+     "symbol": "SHILPAMED",
+     "name": "SHILPA MEDICARE LTD",
+     "sector": "Healthcare",
+     "industry": "Drug Manufacturers - Specialty & Generic",
+     "mcap_cr": 17380,
+     "price": 888.65,
+     "rsi_D": 46.3,
+     "rsi_W": 53.6,
+     "rsi_M": 71.6,
+     "rsi_Q": 80.2,
+     "hi52": 1073.7,
+     "dist_52w_pct": 17.2,
+     "breakout": null,
+     "volume_ratio": 0.82,
+     "delivery_ratio": null,
+     "fund": {
+      "roce": 12.0,
+      "roe": 9.4,
+      "de": 0.25,
+      "icr": 7.3,
+      "sales_cagr": 13.8,
+      "profit_cagr": null,
+      "promoter": 55.5,
+      "cash_quality": 1.73
+     },
+     "checks_passed": 4,
+     "checks_available": 7,
+     "grade": "Weak",
+     "detail": [
+      {
+       "check": "ROCE %",
+       "value": 12.0,
+       "rule": ">= 20",
+       "result": "fail"
+      },
+      {
+       "check": "ROE %",
+       "value": 9.4,
+       "rule": ">= 18",
+       "result": "fail"
+      },
+      {
+       "check": "Debt/Equity",
+       "value": 0.25,
+       "rule": "<= 0.5",
+       "result": "pass"
+      },
+      {
+       "check": "Interest cover x",
+       "value": 7.3,
+       "rule": ">= 6",
+       "result": "pass"
+      },
+      {
+       "check": "Sales CAGR %",
+       "value": 13.8,
+       "rule": ">= 15",
+       "result": "fail"
+      },
+      {
+       "check": "Profit CAGR %",
+       "value": null,
+       "rule": ">= 15",
+       "result": "n/a"
+      },
+      {
+       "check": "Promoter %",
+       "value": 55.5,
+       "rule": ">= 40",
+       "result": "pass"
+      },
+      {
+       "check": "Cash quality (OCF/profit)",
+       "value": 1.73,
+       "rule": ">= 0.7",
+       "result": "pass"
+      }
+     ],
+     "pick": false,
+     "verify": "Promoter pledge, cash flow and liquidity: check on Screener.in"
+    },
+    {
+     "symbol": "NAZARA",
+     "name": "NAZARA TECHNOLOGIES LTD",
+     "sector": "Communication Services",
+     "industry": "Electronic Gaming & Multimedia",
+     "mcap_cr": 15975,
+     "price": 391.0,
+     "rsi_D": 45.8,
+     "rsi_W": 54.9,
+     "rsi_M": 68.4,
+     "rsi_Q": 64.5,
+     "hi52": 430.4,
+     "dist_52w_pct": 9.2,
+     "breakout": null,
+     "volume_ratio": 0.38,
+     "delivery_ratio": null,
+     "fund": {
+      "roce": 1.8,
+      "roe": 2.8,
+      "de": 0.06,
+      "icr": 3.0,
+      "sales_cagr": 18.8,
+      "profit_cagr": 34.5,
+      "promoter": 39.7,
+      "cash_quality": 1.34
+     },
+     "checks_passed": 4,
+     "checks_available": 8,
+     "grade": "Weak",
+     "detail": [
+      {
+       "check": "ROCE %",
+       "value": 1.8,
+       "rule": ">= 20",
+       "result": "fail"
+      },
+      {
+       "check": "ROE %",
+       "value": 2.8,
+       "rule": ">= 18",
+       "result": "fail"
+      },
+      {
+       "check": "Debt/Equity",
+       "value": 0.06,
+       "rule": "<= 0.5",
+       "result": "pass"
+      },
+      {
+       "check": "Interest cover x",
+       "value": 3.0,
+       "rule": ">= 6",
+       "result": "fail"
+      },
+      {
+       "check": "Sales CAGR %",
+       "value": 18.8,
+       "rule": ">= 15",
+       "result": "pass"
+      },
+      {
+       "check": "Profit CAGR %",
+       "value": 34.5,
+       "rule": ">= 15",
+       "result": "pass"
+      },
+      {
+       "check": "Promoter %",
+       "value": 39.7,
+       "rule": ">= 40",
+       "result": "fail"
+      },
+      {
+       "check": "Cash quality (OCF/profit)",
+       "value": 1.34,
+       "rule": ">= 0.7",
+       "result": "pass"
+      }
+     ],
+     "pick": false,
+     "verify": "Promoter pledge, cash flow and liquidity: check on Screener.in"
+    },
+    {
+     "symbol": "KINGFA",
+     "name": "KINGFA SCI & TEC IND LTD.",
+     "sector": "Basic Materials",
+     "industry": "Specialty Chemicals",
+     "mcap_cr": 8239,
+     "price": 6080.0,
+     "rsi_D": 40.4,
+     "rsi_W": 56.3,
+     "rsi_M": 73.9,
+     "rsi_Q": 82.2,
+     "hi52": 6932.5,
+     "dist_52w_pct": 12.3,
+     "breakout": null,
+     "volume_ratio": 0.52,
+     "delivery_ratio": null,
+     "fund": {
+      "roce": 17.9,
+      "roe": 13.2,
+      "de": 0.01,
+      "icr": 76.3,
+      "sales_cagr": 12.4,
+      "profit_cagr": 31.5,
+      "promoter": 75.3,
+      "cash_quality": 0.31
+     },
+     "checks_passed": 4,
+     "checks_available": 8,
+     "grade": "Weak",
+     "detail": [
+      {
+       "check": "ROCE %",
+       "value": 17.9,
+       "rule": ">= 20",
+       "result": "fail"
+      },
+      {
+       "check": "ROE %",
+       "value": 13.2,
+       "rule": ">= 18",
+       "result": "fail"
+      },
+      {
+       "check": "Debt/Equity",
+       "value": 0.01,
+       "rule": "<= 0.5",
+       "result": "pass"
+      },
+      {
+       "check": "Interest cover x",
+       "value": 76.3,
+       "rule": ">= 6",
+       "result": "pass"
+      },
+      {
+       "check": "Sales CAGR %",
+       "value": 12.4,
+       "rule": ">= 15",
+       "result": "fail"
+      },
+      {
+       "check": "Profit CAGR %",
+       "value": 31.5,
+       "rule": ">= 15",
+       "result": "pass"
+      },
+      {
+       "check": "Promoter %",
+       "value": 75.3,
+       "rule": ">= 40",
+       "result": "pass"
+      },
+      {
+       "check": "Cash quality (OCF/profit)",
+       "value": 0.31,
+       "rule": ">= 0.7",
+       "result": "fail"
+      }
+     ],
+     "pick": false,
+     "verify": "Promoter pledge, cash flow and liquidity: check on Screener.in"
+    },
+    {
+     "symbol": "SOUTHBANK",
+     "name": "THE SOUTH INDIAN BANK LTD",
+     "sector": "Financial Services",
+     "industry": "Banks - Regional",
+     "mcap_cr": 14279,
+     "price": 54.46,
+     "rsi_D": 39.9,
+     "rsi_W": 67.7,
+     "rsi_M": 77.5,
+     "rsi_Q": 72.4,
+     "hi52": 61.86,
+     "dist_52w_pct": 12.0,
+     "breakout": null,
+     "volume_ratio": 1.43,
+     "delivery_ratio": null,
+     "fund": {
+      "roce": null,
+      "roe": 12.8,
+      "de": 0.3,
+      "icr": null,
+      "sales_cagr": 9.5,
+      "profit_cagr": 23.4,
+      "promoter": 4.3,
+      "cash_quality": 2.25
+     },
+     "checks_passed": 3,
+     "checks_available": 6,
+     "grade": "Weak",
+     "detail": [
+      {
+       "check": "ROCE %",
+       "value": null,
+       "rule": ">= 20",
+       "result": "n/a"
+      },
+      {
+       "check": "ROE %",
+       "value": 12.8,
+       "rule": ">= 18",
+       "result": "fail"
+      },
+      {
+       "check": "Debt/Equity",
+       "value": 0.3,
+       "rule": "<= 0.5",
+       "result": "pass"
+      },
+      {
+       "check": "Interest cover x",
+       "value": null,
+       "rule": ">= 6",
+       "result": "n/a"
+      },
+      {
+       "check": "Sales CAGR %",
+       "value": 9.5,
+       "rule": ">= 15",
+       "result": "fail"
+      },
+      {
+       "check": "Profit CAGR %",
+       "value": 23.4,
+       "rule": ">= 15",
+       "result": "pass"
+      },
+      {
+       "check": "Promoter %",
+       "value": 4.3,
+       "rule": ">= 40",
+       "result": "fail"
+      },
+      {
+       "check": "Cash quality (OCF/profit)",
+       "value": 2.25,
+       "rule": ">= 0.7",
+       "result": "pass"
+      }
+     ],
+     "pick": false,
+     "verify": "Promoter pledge, cash flow and liquidity: check on Screener.in"
+    },
+    {
+     "symbol": "SSWL",
+     "name": "STEEL STRIPS WHEELS LTD.",
+     "sector": "Consumer Cyclical",
+     "industry": "Auto Parts",
+     "mcap_cr": 7073,
+     "price": 449.75,
+     "rsi_D": 40.4,
+     "rsi_W": 69.2,
+     "rsi_M": 79.0,
+     "rsi_Q": 71.5,
+     "hi52": 572.8,
+     "dist_52w_pct": 21.5,
+     "breakout": null,
+     "volume_ratio": 0.71,
+     "delivery_ratio": null,
+     "fund": {
+      "roce": 17.0,
+      "roe": 10.5,
+      "de": 0.46,
+      "icr": 3.1,
+      "sales_cagr": 8.7,
+      "profit_cagr": -0.6,
+      "promoter": 75.3,
+      "cash_quality": 0.98
+     },
+     "checks_passed": 3,
+     "checks_available": 8,
+     "grade": "Weak",
+     "detail": [
+      {
+       "check": "ROCE %",
+       "value": 17.0,
+       "rule": ">= 20",
+       "result": "fail"
+      },
+      {
+       "check": "ROE %",
+       "value": 10.5,
+       "rule": ">= 18",
+       "result": "fail"
+      },
+      {
+       "check": "Debt/Equity",
+       "value": 0.46,
+       "rule": "<= 0.5",
+       "result": "pass"
+      },
+      {
+       "check": "Interest cover x",
+       "value": 3.1,
+       "rule": ">= 6",
+       "result": "fail"
+      },
+      {
+       "check": "Sales CAGR %",
+       "value": 8.7,
+       "rule": ">= 15",
+       "result": "fail"
+      },
+      {
+       "check": "Profit CAGR %",
+       "value": -0.6,
+       "rule": ">= 15",
+       "result": "fail"
+      },
+      {
+       "check": "Promoter %",
+       "value": 75.3,
+       "rule": ">= 40",
+       "result": "pass"
+      },
+      {
+       "check": "Cash quality (OCF/profit)",
+       "value": 0.98,
+       "rule": ">= 0.7",
+       "result": "pass"
+      }
+     ],
+     "pick": false,
+     "verify": "Promoter pledge, cash flow and liquidity: check on Screener.in"
+    },
+    {
+     "symbol": "INDSWFTLAB",
+     "name": "IND SWIFT LABORATORIES LT",
+     "sector": "Healthcare",
+     "industry": "Drug Manufacturers - Specialty & Generic",
+     "mcap_cr": 2847,
+     "price": 322.25,
+     "rsi_D": 42.5,
+     "rsi_W": 53.2,
+     "rsi_M": 69.1,
+     "rsi_Q": 82.7,
+     "hi52": 413.1,
+     "dist_52w_pct": 22.0,
+     "breakout": null,
+     "volume_ratio": 0.62,
+     "delivery_ratio": null,
+     "fund": {
+      "roce": 3.6,
+      "roe": 3.1,
+      "de": 0.01,
+      "icr": 263.2,
+      "sales_cagr": -19.7,
+      "profit_cagr": -3.2,
+      "promoter": 67.7,
+      "cash_quality": -0.34
+     },
+     "checks_passed": 3,
+     "checks_available": 8,
+     "grade": "Weak",
+     "detail": [
+      {
+       "check": "ROCE %",
+       "value": 3.6,
+       "rule": ">= 20",
+       "result": "fail"
+      },
+      {
+       "check": "ROE %",
+       "value": 3.1,
+       "rule": ">= 18",
+       "result": "fail"
+      },
+      {
+       "check": "Debt/Equity",
+       "value": 0.01,
+       "rule": "<= 0.5",
+       "result": "pass"
+      },
+      {
+       "check": "Interest cover x",
+       "value": 263.2,
+       "rule": ">= 6",
+       "result": "pass"
+      },
+      {
+       "check": "Sales CAGR %",
+       "value": -19.7,
+       "rule": ">= 15",
+       "result": "fail"
+      },
+      {
+       "check": "Profit CAGR %",
+       "value": -3.2,
+       "rule": ">= 15",
+       "result": "fail"
+      },
+      {
+       "check": "Promoter %",
+       "value": 67.7,
+       "rule": ">= 40",
+       "result": "pass"
+      },
+      {
+       "check": "Cash quality (OCF/profit)",
+       "value": -0.34,
+       "rule": ">= 0.7",
+       "result": "fail"
+      }
+     ],
+     "pick": false,
+     "verify": "Promoter pledge, cash flow and liquidity: check on Screener.in"
+    },
+    {
+     "symbol": "KTKBANK",
+     "name": "KARNATAKA BANK LIMITED",
+     "sector": "Financial Services",
+     "industry": "Banks - Regional",
+     "mcap_cr": 11904,
+     "price": 314.6,
+     "rsi_D": 39.7,
+     "rsi_W": 58.7,
+     "rsi_M": 68.0,
+     "rsi_Q": 72.6,
+     "hi52": 368.8,
+     "dist_52w_pct": 14.7,
+     "breakout": null,
+     "volume_ratio": 0.51,
+     "delivery_ratio": null,
+     "fund": {
+      "roce": null,
+      "roe": 9.9,
+      "de": 0.07,
+      "icr": null,
+      "sales_cagr": 2.7,
+      "profit_cagr": 3.6,
+      "promoter": 5.9,
+      "cash_quality": 0.38
+     },
+     "checks_passed": 1,
+     "checks_available": 6,
+     "grade": "Weak",
+     "detail": [
+      {
+       "check": "ROCE %",
+       "value": null,
+       "rule": ">= 20",
+       "result": "n/a"
+      },
+      {
+       "check": "ROE %",
+       "value": 9.9,
+       "rule": ">= 18",
+       "result": "fail"
+      },
+      {
+       "check": "Debt/Equity",
+       "value": 0.07,
+       "rule": "<= 0.5",
+       "result": "pass"
+      },
+      {
+       "check": "Interest cover x",
+       "value": null,
+       "rule": ">= 6",
+       "result": "n/a"
+      },
+      {
+       "check": "Sales CAGR %",
+       "value": 2.7,
+       "rule": ">= 15",
+       "result": "fail"
+      },
+      {
+       "check": "Profit CAGR %",
+       "value": 3.6,
+       "rule": ">= 15",
+       "result": "fail"
+      },
+      {
+       "check": "Promoter %",
+       "value": 5.9,
+       "rule": ">= 40",
+       "result": "fail"
+      },
+      {
+       "check": "Cash quality (OCF/profit)",
+       "value": 0.38,
+       "rule": ">= 0.7",
+       "result": "fail"
+      }
+     ],
+     "pick": false,
+     "verify": "Promoter pledge, cash flow and liquidity: check on Screener.in"
+    },
+    {
+     "symbol": "RUBYMILLS",
+     "name": "THE RUBY MILLS LTD",
+     "sector": "Consumer Cyclical",
+     "industry": "Textile Manufacturing",
+     "mcap_cr": 1504,
+     "price": 449.65,
+     "rsi_D": 44.7,
+     "rsi_W": 57.7,
+     "rsi_M": 71.0,
+     "rsi_Q": 71.2,
+     "hi52": 541.25,
+     "dist_52w_pct": 16.9,
+     "breakout": null,
+     "volume_ratio": 0.25,
+     "delivery_ratio": null,
+     "fund": {
+      "roce": 6.1,
+      "roe": 6.5,
+      "de": 0.56,
+      "icr": 4.6,
+      "sales_cagr": 9.0,
+      "profit_cagr": 7.3,
+      "promoter": 81.6,
+      "cash_quality": 0.59
+     },
+     "checks_passed": 1,
+     "checks_available": 8,
+     "grade": "Weak",
+     "detail": [
+      {
+       "check": "ROCE %",
+       "value": 6.1,
+       "rule": ">= 20",
+       "result": "fail"
+      },
+      {
+       "check": "ROE %",
+       "value": 6.5,
+       "rule": ">= 18",
+       "result": "fail"
+      },
+      {
+       "check": "Debt/Equity",
+       "value": 0.56,
+       "rule": "<= 0.5",
+       "result": "fail"
+      },
+      {
+       "check": "Interest cover x",
+       "value": 4.6,
+       "rule": ">= 6",
+       "result": "fail"
+      },
+      {
+       "check": "Sales CAGR %",
+       "value": 9.0,
+       "rule": ">= 15",
+       "result": "fail"
+      },
+      {
+       "check": "Profit CAGR %",
+       "value": 7.3,
+       "rule": ">= 15",
+       "result": "fail"
+      },
+      {
+       "check": "Promoter %",
+       "value": 81.6,
+       "rule": ">= 40",
+       "result": "pass"
+      },
+      {
+       "check": "Cash quality (OCF/profit)",
+       "value": 0.59,
+       "rule": ">= 0.7",
+       "result": "fail"
+      }
+     ],
+     "pick": false,
+     "verify": "Promoter pledge, cash flow and liquidity: check on Screener.in"
+    }
+   ],
+   "new_this_week": [],
+   "dropped_this_week": []
+  },
+  {
+   "id": "S2",
+   "name": "Multi-year 52-week breakout",
+   "idea": "Closing breakout above the highest high of the last 3+ years, on a 52-week closing high, with rising volume or delivery.",
+   "mcap_cr": [
+    500,
+    20000
+   ],
+   "technical": {
+    "breakout": {
+     "min_years": 3,
+     "fresh_sessions": 5
+    },
+    "volume_or_delivery": {
+     "min_volume_ratio": 1.2,
+     "min_delivery_ratio": 1.0
+    }
+   },
+   "fundamental_rules": {
+    "min_checks": 5,
+    "roce_min": 20,
+    "roe_min": 18,
+    "de_max": 0.5,
+    "icr_min": 6,
+    "sales_cagr_min": 15,
+    "profit_cagr_min": 15,
+    "promoter_min": 40,
+    "cash_quality_min": 0.7
+   },
+   "technical_pass": 2,
+   "picks": 1,
+   "rows": [
+    {
+     "symbol": "FINEORG",
+     "name": "FINE ORGANIC IND. LTD.",
+     "sector": "Basic Materials",
+     "industry": "Specialty Chemicals",
+     "mcap_cr": 18364,
+     "price": 5989.5,
+     "rsi_D": 72.9,
+     "rsi_W": 66.2,
+     "rsi_M": 60.4,
+     "rsi_Q": 58.9,
+     "hi52": 5989.5,
+     "dist_52w_pct": 0.0,
+     "breakout": {
+      "level": 5973.0,
+      "breakout_date": "2026-12-03",
+      "age_years": 4.0,
+      "all_time_high": false,
+      "volume_ratio": 2.74
+     },
+     "volume_ratio": 2.74,
+     "delivery_ratio": 2.02,
+     "fund": {
+      "roce": 20.0,
+      "roe": 15.7,
+      "de": 0.03,
+      "icr": 402.4,
+      "sales_cagr": -8.2,
+      "profit_cagr": -12.3,
+      "promoter": 76.0,
+      "cash_quality": 1.02
+     },
+     "checks_passed": 5,
+     "checks_available": 8,
+     "grade": "Good",
+     "detail": [
+      {
+       "check": "ROCE %",
+       "value": 20.0,
+       "rule": ">= 20",
+       "result": "pass"
+      },
+      {
+       "check": "ROE %",
+       "value": 15.7,
+       "rule": ">= 18",
+       "result": "fail"
+      },
+      {
+       "check": "Debt/Equity",
+       "value": 0.03,
+       "rule": "<= 0.5",
+       "result": "pass"
+      },
+      {
+       "check": "Interest cover x",
+       "value": 402.4,
+       "rule": ">= 6",
+       "result": "pass"
+      },
+      {
+       "check": "Sales CAGR %",
+       "value": -8.2,
+       "rule": ">= 15",
+       "result": "fail"
+      },
+      {
+       "check": "Profit CAGR %",
+       "value": -12.3,
+       "rule": ">= 15",
+       "result": "fail"
+      },
+      {
+       "check": "Promoter %",
+       "value": 76.0,
+       "rule": ">= 40",
+       "result": "pass"
+      },
+      {
+       "check": "Cash quality (OCF/profit)",
+       "value": 1.02,
+       "rule": ">= 0.7",
+       "result": "pass"
+      }
+     ],
+     "pick": true,
+     "verify": "Promoter pledge, cash flow and liquidity: check on Screener.in"
+    },
+    {
+     "symbol": "METROPOLIS",
+     "name": "METROPOLIS HEALTHCARE LTD",
+     "sector": "Healthcare",
+     "industry": "Diagnostics & Research",
+     "mcap_cr": 12985,
+     "price": 625.7,
+     "rsi_D": 73.7,
+     "rsi_W": 58.4,
+     "rsi_M": 61.6,
+     "rsi_Q": 58.5,
+     "hi52": 625.7,
+     "dist_52w_pct": -0.0,
+     "breakout": {
+      "level": 611.9,
+      "breakout_date": "2026-12-02",
+      "age_years": 4.7,
+      "all_time_high": false,
+      "volume_ratio": 2.55
+     },
+     "volume_ratio": 2.55,
+     "delivery_ratio": 1.93,
+     "fund": {
+      "roce": 15.7,
+      "roe": 12.6,
+      "de": 0.15,
+      "icr": 11.6,
+      "sales_cagr": 12.8,
+      "profit_cagr": 10.0,
+      "promoter": 47.8,
+      "cash_quality": 1.9
+     },
+     "checks_passed": 4,
+     "checks_available": 8,
+     "grade": "Weak",
+     "detail": [
+      {
+       "check": "ROCE %",
+       "value": 15.7,
+       "rule": ">= 20",
+       "result": "fail"
+      },
+      {
+       "check": "ROE %",
+       "value": 12.6,
+       "rule": ">= 18",
+       "result": "fail"
+      },
+      {
+       "check": "Debt/Equity",
+       "value": 0.15,
+       "rule": "<= 0.5",
+       "result": "pass"
+      },
+      {
+       "check": "Interest cover x",
+       "value": 11.6,
+       "rule": ">= 6",
+       "result": "pass"
+      },
+      {
+       "check": "Sales CAGR %",
+       "value": 12.8,
+       "rule": ">= 15",
+       "result": "fail"
+      },
+      {
+       "check": "Profit CAGR %",
+       "value": 10.0,
+       "rule": ">= 15",
+       "result": "fail"
+      },
+      {
+       "check": "Promoter %",
+       "value": 47.8,
+       "rule": ">= 40",
+       "result": "pass"
+      },
+      {
+       "check": "Cash quality (OCF/profit)",
+       "value": 1.9,
+       "rule": ">= 0.7",
+       "result": "pass"
+      }
+     ],
+     "pick": false,
+     "verify": "Promoter pledge, cash flow and liquidity: check on Screener.in"
+    }
+   ],
+   "new_this_week": [],
+   "dropped_this_week": []
+  }
+ ],
+ "date": "2026-12-03",
+ "universe_source": "NSE EQUITY_L.csv",
+ "economy": {
+  "market": [
+   {
+    "name": "Nifty 50",
+    "ticker": "^NSEI",
+    "last": 25648.5,
+    "chg_1m_pct": 9.4,
+    "chg_3m_pct": 6.5,
+    "above_200dma": true,
+    "date": "2026-12-03"
+   },
+   {
+    "name": "India VIX",
+    "ticker": "^INDIAVIX",
+    "last": 15.31,
+    "chg_1m_pct": -1.2,
+    "chg_3m_pct": 36.8,
+    "above_200dma": false,
+    "date": "2026-12-03"
+   },
+   {
+    "name": "USD/INR",
+    "ticker": "INR=X",
+    "last": 92.96,
+    "chg_1m_pct": -1.9,
+    "chg_3m_pct": -1.6,
+    "above_200dma": false,
+    "date": "2026-12-03"
+   },
+   {
+    "name": "Brent crude",
+    "ticker": "BZ=F",
+    "last": 91.16,
+    "chg_1m_pct": -12.0,
+    "chg_3m_pct": -4.6,
+    "above_200dma": false,
+    "date": "2026-12-03"
+   },
+   {
+    "name": "Gold",
+    "ticker": "GC=F",
+    "last": 3758.5,
+    "chg_1m_pct": -4.6,
+    "chg_3m_pct": -17.2,
+    "above_200dma": false,
+    "date": "2026-12-03"
+   },
+   {
+    "name": "US 10Y yield",
+    "ticker": "^TNX",
+    "last": 5.08,
+    "chg_1m_pct": 3.7,
+    "chg_3m_pct": 5.8,
+    "above_200dma": true,
+    "date": "2026-12-02"
+   },
+   {
+    "name": "Dollar index",
+    "ticker": "DX-Y.NYB",
+    "last": 104.92,
+    "chg_1m_pct": 3.0,
+    "chg_3m_pct": 6.0,
+    "above_200dma": true,
+    "date": "2026-12-03"
+   },
+   {
+    "name": "S&P 500",
+    "ticker": "^GSPC",
+    "last": 7401.26,
+    "chg_1m_pct": -1.9,
+    "chg_3m_pct": -3.5,
+    "above_200dma": true,
+    "date": "2026-12-02"
+   }
+  ],
+  "world_bank": [
+   {
+    "indicator": "GDP growth %",
+    "country": "China",
+    "year": "2025",
+    "value": 4.96
+   },
+   {
+    "indicator": "GDP growth %",
+    "country": "India",
+    "year": "2025",
+    "value": 7.57
+   },
+   {
+    "indicator": "GDP growth %",
+    "country": "United States",
+    "year": "2025",
+    "value": 2.16
+   },
+   {
+    "indicator": "GDP growth %",
+    "country": "World",
+    "year": "2025",
+    "value": 2.92
+   },
+   {
+    "indicator": "Inflation %",
+    "country": "China",
+    "year": "2025",
+    "value": 0.06
+   },
+   {
+    "indicator": "Inflation %",
+    "country": "India",
+    "year": "2025",
+    "value": 2.4
+   },
+   {
+    "indicator": "Inflation %",
+    "country": "United States",
+    "year": "2024",
+    "value": 2.95
+   },
+   {
+    "indicator": "Inflation %",
+    "country": "World",
+    "year": "2025",
+    "value": 3.04
+   }
+  ],
+  "mood": {
+   "score": 7,
+   "total": 7,
+   "label": "Risk-on",
+   "rules": [
+    {
+     "rule": "Nifty above 200-day average",
+     "met": true
+    },
+    {
+     "rule": "Nifty up over 1 month",
+     "met": true
+    },
+    {
+     "rule": "India VIX below 18",
+     "met": true
+    },
+    {
+     "rule": "S&P 500 above 200-day average",
+     "met": true
+    },
+    {
+     "rule": "US 10Y yield not up more than 8% in a month",
+     "met": true
+    },
+    {
+     "rule": "Rupee not weaker than 1.5% in a month",
+     "met": true
+    },
+    {
+     "rule": "Crude not up more than 10% in a month",
+     "met": true
+    }
+   ]
+  }
+ },
+ "disclaimer": "Candidates for your own checking, not investment advice. Verify promoter pledge, cash flow and liquidity on Screener.in."
+}
