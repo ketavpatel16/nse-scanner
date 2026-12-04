@@ -1,7 +1,9 @@
 name: Friday scan
 on:
   schedule:
-    - cron: "45 10 * * 5"   # 10:45 UTC = 4:15 PM IST every Friday (GitHub may start it a few minutes late)
+    - cron: "45 10 * * 5"   # 10:45 UTC = 4:15 PM IST every Friday (GitHub may start it late)
+    - cron: "20 11 * * 5"   # backup at 4:50 PM IST: skipped automatically if the first run already made today's report
+    - cron: "50 12 * * 5"   # second backup at 6:20 PM IST
   workflow_dispatch: {}
 permissions:
   contents: write
@@ -20,6 +22,8 @@ jobs:
           cache: pip
       - run: pip install -r requirements.txt
       - run: python scanner/run_weekly.py
+        env:
+          SKIP_IF_EXISTS: ${{ github.event_name == 'schedule' && '1' || '' }}
       - name: Save the report
         run: |
           git config user.name "scan-bot"

@@ -135,6 +135,9 @@ def main():
     cfg = json.load(open(os.path.join(ROOT, "config", "strategies.json")))
     today = today_ist()
     print("run date", today, flush=True)
+    if os.environ.get("SKIP_IF_EXISTS") and os.path.exists(os.path.join(OUT, str(today), "report.xlsx")):
+        print("Today's report already exists; backup run skipped.")
+        return
     universe, src = dd.get_universe()
     syms = sorted(universe)
     tickers = [s + ".NS" for s in syms]
