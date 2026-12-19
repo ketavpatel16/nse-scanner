@@ -18,8 +18,7 @@
     }
   },
   "atoz": {
-    "_note": "Scoring follows Ketav's A to Z Health sheet. drives_verdict=true makes its verdict the fundamental verdict. min_checked = least ratios needed for a verdict.",
-    "drives_verdict": true,
+    "_note": "A to Z Health result is shown for information only. It never changes the fundamental verdict or the final verdict.",
     "min_checked": 14
   },
   "support": {

@@ -66,8 +66,8 @@ def columns(sid):
           ("Sector", "Sector vs market 3m (points)", lambda r: g(r, "sector_trend", "rs_3m"), 11, "0.0"),
           ("Sector", "Sector above 200-day avg", lambda r: {True: "Yes", False: "No"}.get(g(r, "sector_trend", "above_200dma"), "n/a") if r["sector_trend"] else "n/a", 11, None),
           ("Sector", "Other stocks from this sector in this scan", lambda r: r["sector_peers"], 12, "0"),
-          ("Fundamentals", "A to Z SCORE (%)", lambda r: r["atoz_score"], 11, "0"),
-          ("Fundamentals", "A to Z verdict", lambda r: r["atoz_verdict"], 17, None),
+          ("Fundamentals", "A to Z score % (note only)", lambda r: r["atoz_score"], 11, "0"),
+          ("Fundamentals", "A to Z verdict (note only)", lambda r: r["atoz_verdict"], 17, None),
           ("Fundamentals", "A to Z checks (pass / watch / fail)", lambda r: f'{r["atoz"]["passed"]} / {r["atoz"]["watch"]} / {r["atoz"]["failed"]} of {r["atoz"]["checked"]}', 17, None),
           ("Fundamentals", "Weakest area", lambda r: weakest(r), 26, None),
           ("Fundamentals", "ROCE %", lambda r: r["fund"]["roce"], 9, "0.0"), ("Fundamentals", "Sales growth CAGR %", lambda r: r["fund"]["sales_cagr"], 10, "0.0"),
@@ -75,7 +75,7 @@ def columns(sid):
           ("Fundamentals", "Cash flow / profit", lambda r: r["fund"]["cash_quality"], 9, "0.00"), ("Fundamentals", "Promoter %", lambda r: r["fund"]["promoter"], 9, "0.0"),
           ("Fundamentals", "Checks passed", lambda r: f'{r["checks_passed"]} of {r["checks_available"]}', 10, None),
           ("Fundamentals", "Red flags", lambda r: "; ".join(r["red_flags"]) or "None found", 26, None),
-          ("Fundamentals", "Fundamental verdict", lambda r: r["fund_verdict"], 15, None),
+          ("Fundamentals", "Fundamental verdict (weekly scan)", lambda r: r["fund_verdict"], 15, None),
           ("News", "News flags", lambda r: ", ".join(r["news_tags"]) or "None", 18, None),
           ("News", "Latest headlines (unverified)", lambda r: news_text(r), 70, None),
           ("Verdict", "FINAL VERDICT", lambda r: r["final"], 24, None),
@@ -197,7 +197,7 @@ def write_xlsx(report, path):
     row += 2
     ws.cell(row=row, column=1, value="Best stocks this week (final verdict Strong candidate or Candidate)").font = Font(bold=True, size=12)
     row += 1
-    heads = ["Strategy", "Symbol", "Company", "Sector", "Market cap (Cr)", "Price", "FINAL VERDICT", "A TO Z SCORE (%)", "Fundamental verdict (A to Z sheet)", "Sector verdict", "Delivery verdict", "News flags"]
+    heads = ["Strategy", "Symbol", "Company", "Sector", "Market cap (Cr)", "Price", "FINAL VERDICT", "Fundamental verdict (weekly scan)", "Sector verdict", "Delivery verdict", "News flags", "A to Z (note only)"]
     for i, h in enumerate(heads, 1):
         c = ws.cell(row=row, column=i, value=h)
         c.font, c.fill = Font(bold=True, color="FFFFFF"), PatternFill("solid", fgColor="B3261E")
@@ -211,7 +211,8 @@ def write_xlsx(report, path):
             row += 1
             multi = len(seen[r["symbol"]]) > 1
             vals = [s["id"], r["symbol"] + (f'  (also {", ".join(x for x in seen[r["symbol"]] if x != s["id"])})' if multi else ""), r["name"], r["sector"], r["mcap_cr"], r["price"],
-                    r["final"], r["atoz_score"], r["fund_verdict"], r["sector_verdict"], r["delivery_verdict"], ", ".join(r["news_tags"]) or "None"]
+                    r["final"], r["fund_verdict"], r["sector_verdict"], r["delivery_verdict"], ", ".join(r["news_tags"]) or "None",
+                    "n/a" if r["atoz_score"] is None else f'{r["atoz_score"]}%  {r["atoz_verdict"]}']
             for i, v in enumerate(vals, 1):
                 c = ws.cell(row=row, column=i, value=v)
                 if isinstance(v, str) and v in VFILL:
@@ -222,7 +223,7 @@ def write_xlsx(report, path):
                     c.number_format = "#,##0.00"
     row += 2
     ws.cell(row=row, column=1, value="Candidates for your own checking, not investment advice. News is headline only and unverified. Check promoter pledge, cash flow and liquidity on Screener.in.").font = Font(italic=True, color="5A6A66")
-    for col, w in zip("ABCDEFGHIJKL", (34, 22, 30, 22, 16, 12, 28, 14, 18, 14, 18, 24)):
+    for col, w in zip("ABCDEFGHIJKL", (34, 22, 30, 22, 16, 12, 28, 18, 14, 18, 24, 20)):
         ws.column_dimensions[col].width = w
     for s in report["strategies"]:
         write_strategy_sheet(wb, s)
@@ -283,8 +284,8 @@ def write_xlsx(report, path):
                  "A TO Z SCORE (%): the share of PASS among all checkable ratios of your 'A to Z Health' sheet (profitability, growth, balance sheet, cash flow and capex, efficiency, valuation, promoter holding). 80+ HEALTHY, 60-79 AVERAGE, below 60 WEAK.",
                  "   A cash-flow red flag (profit up but operating cash flow down two years running) makes it RED FLAG. With fewer than 14 checkable ratios it shows Not enough data.",
                  "   Not available from free data (check by hand in your sheet): promoter pledge, FY27E/FY28E estimates, future checklist, promoter history. Free data gives about 4 years, not 5.",
-                 "   This A to Z verdict now drives the fundamental verdict and the final verdict. The older 6-check view stays on each strategy sheet for comparison.",
-                 "Older 6-check view (major long-term checks): ROCE >= 20, sales growth >= 20, profit growth >= 20, debt/equity <= 0.5, cash flow >= 0.7x profit, promoter >= 40.",
+                 "   NOTE ONLY: the A to Z result is kept separate. It does NOT change the fundamental verdict or the final verdict, which come only from the weekly scan checks below.",
+                 "Fundamental verdict (weekly scan, major long-term checks): ROCE >= 20, sales growth >= 20, profit growth >= 20, debt/equity <= 0.5, cash flow >= 0.7x profit, promoter >= 40.",
                  "   Strong = 5 or more checks pass. Good = 4. Any red flag (D/E above 1, cash flow below 0.5x profit, profit shrinking, promoter below 25) makes it Weak.",
                  "Final verdict: Strong candidate = Strong fundamentals + Supportive sector + no news risk. Candidate = Strong or Good fundamentals + sector not Weak + no news risk.",
                  "   Watch = missing data or a news risk to check. Avoid for long term = weak fundamentals (chart only).",
