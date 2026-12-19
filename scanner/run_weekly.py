@@ -7,6 +7,7 @@ import pandas as pd
 sys.path.insert(0, os.path.dirname(__file__))
 import indicators as ind
 import data as dd
+import atoz
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 OUT = os.path.join(ROOT, "docs", "reports")
@@ -79,6 +80,10 @@ def build(cfg, universe, daily_frames, monthly_frames, today, fetch_fund=dd.fund
             if s.get("mcap_cr") and f.get("mcap_cr") is not None and not s["mcap_cr"][0] <= f["mcap_cr"] <= s["mcap_cr"][1]:
                 continue
             passed, avail, detail, flags, fv = ind.fundamental_verdict(f, cfg["fundamental"])
+            az = atoz.score(f.get("hist") or {}, f.get("promoter"), f.get("mcap_cr"), cfg.get("atoz", {}))
+            old_fv = fv
+            if cfg.get("atoz", {}).get("drives_verdict", True) and az["verdict"] != "Not enough data":
+                fv = atoz.verdict_to_fund(az["verdict"])
             sec, idx = sector_of(f)
             trend = sectors.get(idx) if idx else None
             sv = ind.sector_verdict(trend)
@@ -91,13 +96,14 @@ def build(cfg, universe, daily_frames, monthly_frames, today, fetch_fund=dd.fund
                          "volume_ratio": c["vol_ratio"], "delivery_ratio": drat.get(sym), "delivery_pct_5d": dper.get(sym), "delivery_verdict": dv,
                          "sector_index": idx, "sector_trend": trend, "sector_verdict": sv,
                          "fund": {k: f.get(k) for k in ("roce", "sales_cagr", "profit_cagr", "de", "cash_quality", "promoter")},
+                         "atoz": az, "atoz_score": az["score_pct"], "atoz_verdict": az["verdict"], "old_fund_verdict": old_fv,
                          "checks_passed": passed, "checks_available": avail, "fund_verdict": fv, "red_flags": flags, "detail": detail,
                          "news": nitems, "news_tags": ntags, "news_risk": risk,
                          "final": ind.final_verdict(fv, sv, risk),
                          "verify": "Promoter pledge, cash flow, liquidity: check on Screener.in"})
         for r in rows:
             r["sector_peers"] = sum(1 for o in rows if o is not r and o["sector"] and o["sector"] == r["sector"])
-        rows.sort(key=lambda r: (VORDER.get(r["final"], 9), -r["checks_passed"], -(r["mcap_cr"] or 0)))
+        rows.sort(key=lambda r: (VORDER.get(r["final"], 9), -(r["atoz_score"] or 0), -r["checks_passed"], -(r["mcap_cr"] or 0)))
         results.append({"id": s["id"], "name": s["name"], "idea": s["idea"], "mcap_cr": s["mcap_cr"], "technical": s["technical"],
                         "technical_pass": len(rows), "picks": sum(1 for r in rows if r["final"] in ("Strong candidate", "Candidate")), "rows": rows})
     sector_table = [{"sector": k, **v} for k, v in sectors.items() if v] if sectors else []

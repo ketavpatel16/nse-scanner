@@ -9,7 +9,7 @@ GROUPS = {"Stock": "0A6A5C", "Setup": "2F5D8A", "Support zones": "5B4B8A", "Tech
           "Sector": "7A3E65", "Fundamentals": "1F4E5F", "News": "6B4226", "Verdict": "B3261E"}
 VFILL = {"Strong candidate": "C6EFCE", "Candidate": "E2F0D9", "Watch": "FFF2CC", "Watch: check news and data": "FFE699",
          "Avoid for long term (momentum only)": "FFC7CE", "Strong": "C6EFCE", "Good": "E2F0D9", "Weak": "FFC7CE", "Weak (red flag)": "FFC7CE",
-         "Not enough data": "EDEDED", "Supportive": "C6EFCE", "Neutral": "FFF2CC", "Unknown": "EDEDED",
+         "Not enough data": "EDEDED", "HEALTHY": "C6EFCE", "AVERAGE": "FFF2CC", "WEAK": "FFC7CE", "RED FLAG: cash flow": "FFC7CE", "STRONG": "C6EFCE", "Supportive": "C6EFCE", "Neutral": "FFF2CC", "Unknown": "EDEDED",
          "Rising delivery": "C6EFCE", "Flat delivery": "FFF2CC", "Falling delivery": "FFC7CE", "No delivery data": "EDEDED"}
 thin = Side(style="thin", color="D9DFDC")
 BORDER = Border(bottom=thin)
@@ -25,6 +25,14 @@ def g(d, *path):
 
 def news_text(r, n=3):
     return "\n".join(f"• {x['title']} ({x['source']}, {x['date']})" for x in r["news"][:n]) or "No recent headlines found"
+
+
+def weakest(r):
+    a = [x for x in r["atoz"]["areas"] if x["score"] is not None]
+    if not a:
+        return "n/a"
+    w = min(a, key=lambda x: x["score"])
+    return f'{w["area"]} ({round(w["score"] * 100)}%)'
 
 
 def columns(sid):
@@ -58,6 +66,10 @@ def columns(sid):
           ("Sector", "Sector vs market 3m (points)", lambda r: g(r, "sector_trend", "rs_3m"), 11, "0.0"),
           ("Sector", "Sector above 200-day avg", lambda r: {True: "Yes", False: "No"}.get(g(r, "sector_trend", "above_200dma"), "n/a") if r["sector_trend"] else "n/a", 11, None),
           ("Sector", "Other stocks from this sector in this scan", lambda r: r["sector_peers"], 12, "0"),
+          ("Fundamentals", "A to Z SCORE (%)", lambda r: r["atoz_score"], 11, "0"),
+          ("Fundamentals", "A to Z verdict", lambda r: r["atoz_verdict"], 17, None),
+          ("Fundamentals", "A to Z checks (pass / watch / fail)", lambda r: f'{r["atoz"]["passed"]} / {r["atoz"]["watch"]} / {r["atoz"]["failed"]} of {r["atoz"]["checked"]}', 17, None),
+          ("Fundamentals", "Weakest area", lambda r: weakest(r), 26, None),
           ("Fundamentals", "ROCE %", lambda r: r["fund"]["roce"], 9, "0.0"), ("Fundamentals", "Sales growth CAGR %", lambda r: r["fund"]["sales_cagr"], 10, "0.0"),
           ("Fundamentals", "Profit growth CAGR %", lambda r: r["fund"]["profit_cagr"], 10, "0.0"), ("Fundamentals", "Debt / Equity", lambda r: r["fund"]["de"], 9, "0.00"),
           ("Fundamentals", "Cash flow / profit", lambda r: r["fund"]["cash_quality"], 9, "0.00"), ("Fundamentals", "Promoter %", lambda r: r["fund"]["promoter"], 9, "0.0"),
@@ -75,6 +87,40 @@ def style_header(ws, row, text, fill, span=None):
     c = ws.cell(row=row, column=1, value=text)
     c.font = Font(bold=True, color="FFFFFF")
     c.fill = PatternFill("solid", fgColor=fill)
+
+
+def write_atoz_sheet(wb, report):
+    from atoz import AREAS
+    ws = wb.create_sheet("A to Z Scorecard")
+    ws["A1"] = "A to Z Health scorecard: every Strong candidate or Candidate, area by area (share of PASS among checkable ratios)"
+    ws["A1"].font = Font(bold=True, size=12)
+    heads = ["Strategy", "Symbol", "Company", "SCORE (%)", "Verdict"] + [a.split(" (")[0] for a in AREAS] + ["Checks (P / W / F)", "Fails and watches"]
+    for i, h in enumerate(heads, 1):
+        c = ws.cell(row=3, column=i, value=h)
+        c.font, c.fill = Font(bold=True, color="FFFFFF"), PatternFill("solid", fgColor="1F4E5F")
+        c.alignment = Alignment(wrap_text=True, vertical="center")
+    row = 3
+    for s in report["strategies"]:
+        for r in [r for r in s["rows"] if r["final"] in ("Strong candidate", "Candidate")]:
+            az = r["atoz"]
+            row += 1
+            bad = "; ".join(f'{x["name"]} ({x["verdict"]})' for x in az["ratios"] if x["verdict"] in ("FAIL", "WATCH"))
+            vals = [s["id"], r["symbol"], r["name"], az["score_pct"], az["verdict"]] + [a["score"] for a in az["areas"]] + \
+                   [f'{az["passed"]} / {az["watch"]} / {az["failed"]}', bad or "None"]
+            for i, v in enumerate(vals, 1):
+                c = ws.cell(row=row, column=i, value=v)
+                if i == 5 and v in VFILL:
+                    c.fill = PatternFill("solid", fgColor=VFILL[v])
+                if 6 <= i <= 5 + len(AREAS):
+                    c.number_format = "0%"
+                    if isinstance(v, (int, float)):
+                        c.fill = PatternFill("solid", fgColor="C6EFCE" if v >= 0.8 else "FFF2CC" if v >= 0.6 else "FFC7CE")
+                if i == len(vals):
+                    c.alignment = Alignment(wrap_text=True, vertical="top")
+    ws.cell(row=row + 2, column=1, value="Not scored from free data: promoter pledge, FY27E/FY28E estimates, future checklist. Open your A to Z Health sheet for those. Blank area = no checkable ratio.").font = Font(italic=True, color="5A6A66")
+    for col, w in zip("ABCDEFGHIJKLMN", (9, 14, 30, 11, 18, 13, 13, 13, 13, 13, 13, 13, 14, 70)):
+        ws.column_dimensions[col].width = w
+    ws.freeze_panes = "D4"
 
 
 def write_strategy_sheet(wb, s):
@@ -151,7 +197,7 @@ def write_xlsx(report, path):
     row += 2
     ws.cell(row=row, column=1, value="Best stocks this week (final verdict Strong candidate or Candidate)").font = Font(bold=True, size=12)
     row += 1
-    heads = ["Strategy", "Symbol", "Company", "Sector", "Market cap (Cr)", "Price", "FINAL VERDICT", "Fundamental verdict", "Sector verdict", "Delivery verdict", "News flags"]
+    heads = ["Strategy", "Symbol", "Company", "Sector", "Market cap (Cr)", "Price", "FINAL VERDICT", "A TO Z SCORE (%)", "Fundamental verdict (A to Z sheet)", "Sector verdict", "Delivery verdict", "News flags"]
     for i, h in enumerate(heads, 1):
         c = ws.cell(row=row, column=i, value=h)
         c.font, c.fill = Font(bold=True, color="FFFFFF"), PatternFill("solid", fgColor="B3261E")
@@ -165,7 +211,7 @@ def write_xlsx(report, path):
             row += 1
             multi = len(seen[r["symbol"]]) > 1
             vals = [s["id"], r["symbol"] + (f'  (also {", ".join(x for x in seen[r["symbol"]] if x != s["id"])})' if multi else ""), r["name"], r["sector"], r["mcap_cr"], r["price"],
-                    r["final"], r["fund_verdict"], r["sector_verdict"], r["delivery_verdict"], ", ".join(r["news_tags"]) or "None"]
+                    r["final"], r["atoz_score"], r["fund_verdict"], r["sector_verdict"], r["delivery_verdict"], ", ".join(r["news_tags"]) or "None"]
             for i, v in enumerate(vals, 1):
                 c = ws.cell(row=row, column=i, value=v)
                 if isinstance(v, str) and v in VFILL:
@@ -176,10 +222,11 @@ def write_xlsx(report, path):
                     c.number_format = "#,##0.00"
     row += 2
     ws.cell(row=row, column=1, value="Candidates for your own checking, not investment advice. News is headline only and unverified. Check promoter pledge, cash flow and liquidity on Screener.in.").font = Font(italic=True, color="5A6A66")
-    for col, w in zip("ABCDEFGHIJK", (34, 22, 30, 22, 16, 12, 28, 18, 14, 18, 24)):
+    for col, w in zip("ABCDEFGHIJKL", (34, 22, 30, 22, 16, 12, 28, 14, 18, 14, 18, 24)):
         ws.column_dimensions[col].width = w
     for s in report["strategies"]:
         write_strategy_sheet(wb, s)
+    write_atoz_sheet(wb, report)
     st = wb.create_sheet("Sector Trend")
     st.append(["Sector index (Yahoo)", "Level", "Above 200-day avg", "Above 50-day avg", "3-month return %", "vs Nifty 500 (points)", "Weekly RSI", "Verdict", "Yahoo sectors using this index"])
     for c in st[1]:
@@ -233,7 +280,11 @@ def write_xlsx(report, path):
                  "", "Support zones: nearest swing low or moving average within 3.5% below the price, on the daily and weekly chart.",
                  "Delivery verdict (information only): last 5 sessions' delivery quantity vs the 20 sessions before. Rising at 1.2x or more, falling below 0.8x.",
                  "Sector verdict: sector index above 200-day and 50-day averages, beating Nifty 500 over 3 months, weekly RSI above 50. Supportive at 3 of 4.",
-                 "Fundamentals (major long-term checks): ROCE >= 20, sales growth >= 20, profit growth >= 20, debt/equity <= 0.5, cash flow >= 0.7x profit, promoter >= 40.",
+                 "A TO Z SCORE (%): the share of PASS among all checkable ratios of your 'A to Z Health' sheet (profitability, growth, balance sheet, cash flow and capex, efficiency, valuation, promoter holding). 80+ HEALTHY, 60-79 AVERAGE, below 60 WEAK.",
+                 "   A cash-flow red flag (profit up but operating cash flow down two years running) makes it RED FLAG. With fewer than 14 checkable ratios it shows Not enough data.",
+                 "   Not available from free data (check by hand in your sheet): promoter pledge, FY27E/FY28E estimates, future checklist, promoter history. Free data gives about 4 years, not 5.",
+                 "   This A to Z verdict now drives the fundamental verdict and the final verdict. The older 6-check view stays on each strategy sheet for comparison.",
+                 "Older 6-check view (major long-term checks): ROCE >= 20, sales growth >= 20, profit growth >= 20, debt/equity <= 0.5, cash flow >= 0.7x profit, promoter >= 40.",
                  "   Strong = 5 or more checks pass. Good = 4. Any red flag (D/E above 1, cash flow below 0.5x profit, profit shrinking, promoter below 25) makes it Weak.",
                  "Final verdict: Strong candidate = Strong fundamentals + Supportive sector + no news risk. Candidate = Strong or Good fundamentals + sector not Weak + no news risk.",
                  "   Watch = missing data or a news risk to check. Avoid for long term = weak fundamentals (chart only).",

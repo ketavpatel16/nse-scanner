@@ -76,6 +76,33 @@ def _row(df, names):
     return pd.Series(dtype=float)
 
 
+def _hist(inc, bs, cf):
+    """Yearly series (oldest to latest, up to 5 years) for the A to Z Health ratios. Missing values stay None."""
+    def yr(df, names):
+        r = _row(df, names)
+        return {d.year: float(v) for d, v in r.items()} if len(r) else {}
+    sal = yr(inc, ["Total Revenue", "Operating Revenue"])
+    years = sorted(sal)[-5:]
+    cogs = yr(inc, ["Cost Of Revenue"])
+    ser = dict(
+        sales=sal, ebitda=yr(inc, ["EBITDA", "Normalized EBITDA"]), dep=yr(cf, ["Depreciation And Amortization", "Depreciation Amortization Depletion"]) or yr(inc, ["Reconciled Depreciation"]),
+        interest=yr(inc, ["Interest Expense", "Interest Expense Non Operating"]), ni=yr(inc, ["Net Income", "Net Income Common Stockholders"]),
+        eps=yr(inc, ["Diluted EPS", "Basic EPS"]), equity=yr(bs, ["Stockholders Equity", "Common Stock Equity", "Total Equity Gross Minority Interest"]),
+        debt=yr(bs, ["Total Debt"]), netblock=yr(bs, ["Net PPE", "Properties"]), cwip=yr(bs, ["Construction In Progress"]),
+        assets=yr(bs, ["Total Assets"]), cur_assets=yr(bs, ["Current Assets", "Total Current Assets"]),
+        cur_liab=yr(bs, ["Current Liabilities", "Total Current Liabilities"]), ocf=yr(cf, ["Operating Cash Flow", "Cash Flow From Continuing Operating Activities"]),
+        capex=yr(cf, ["Capital Expenditure", "Purchase Of PPE"]))
+    ar, inv, ap = yr(bs, ["Accounts Receivable", "Receivables"]), yr(bs, ["Inventory"]), yr(bs, ["Accounts Payable", "Payables"])
+    out = {k: [v.get(y) for y in years] for k, v in ser.items()}
+    out["capex"] = [None if x is None else abs(x) for x in out["capex"]]
+    out["interest"] = [None if x is None else abs(x) for x in out["interest"]]
+    base = lambda y: cogs.get(y) or sal.get(y)
+    out["recv_days"] = [ar[y] / sal[y] * 365 if y in ar and sal.get(y) else None for y in years]
+    out["inv_days"] = [(inv[y] / base(y) * 365 if y in inv and base(y) else (0.0 if sal.get(y) and not inv else None)) for y in years]
+    out["pay_days"] = [ap[y] / base(y) * 365 if y in ap and base(y) else None for y in years]
+    return out
+
+
 def fundamentals(sym):
     """Numbers for the 8 fundamental checks, from Yahoo annual statements. Missing numbers stay None."""
     import yfinance as yf
@@ -115,6 +142,10 @@ def fundamentals(sym):
         ocf = _row(cf, ["Operating Cash Flow", "Cash Flow From Continuing Operating Activities"]).sort_index()
         sh = _row(bs, ["Ordinary Shares Number", "Share Issued"]).sort_index()
         out["shares"] = float(sh.iloc[-1]) if len(sh) else None
+        try:
+            out["hist"] = _hist(inc, bs, cf)
+        except Exception as e:
+            out["hist_error"] = str(e)[:60]
         if len(ebit) and len(ta) and len(cl):
             ce = ta.iloc[-1] - cl.iloc[-1]
             out["roce"] = round(float(ebit.iloc[-1] / ce * 100), 1) if ce > 0 else None

@@ -37,7 +37,7 @@ async function load(day){
   if(!r.ok){$('#sub').textContent='No report yet. The first one appears after the first Friday run.';return}
   const R=await r.json();render(R);$('#xlsx').href=`reports/${R.date}/report.xlsx`;
 }
-const VC={'Strong candidate':'g-Strong','Candidate':'g-Good','Watch':'g-Watch','Watch: check news and data':'g-Watch','Avoid for long term (momentum only)':'g-Weak','Strong':'g-Strong','Good':'g-Good','Weak':'g-Weak','Weak (red flag)':'g-Weak','Supportive':'g-Strong','Neutral':'g-Watch','Rising delivery':'g-Strong','Flat delivery':'g-Watch','Falling delivery':'g-Weak'};
+const VC={'Strong candidate':'g-Strong','Candidate':'g-Good','Watch':'g-Watch','Watch: check news and data':'g-Watch','Avoid for long term (momentum only)':'g-Weak','Strong':'g-Strong','Good':'g-Good','Weak':'g-Weak','Weak (red flag)':'g-Weak','HEALTHY':'g-Strong','AVERAGE':'g-Watch','WEAK':'g-Weak','RED FLAG: cash flow':'g-Weak','Supportive':'g-Strong','Neutral':'g-Watch','Rising delivery':'g-Strong','Flat delivery':'g-Watch','Falling delivery':'g-Weak'};
 const pill=t=>t==null?'':el('span',{class:'chip '+(VC[t]||'')},t);
 function setup(sid,r){const b=r.breakout||{},c=r.cross||{};
   if(sid==='S1')return `Broke ${f(b.level,2)} on ${b.breakout_date||''}; old high ${f(b.age_years)} yrs ago`;
@@ -47,7 +47,8 @@ function detailRow(sid,r,n){const x=r.fund,sp=r.support||{};
   const box=el('div',{class:'detail'},
     el('div',{class:'grid'},
       el('div',{},el('b',{},'Support zones'),el('div',{},'Weekly: '+(sp.weekly_support||'not near support')),el('div',{},'Daily: '+(sp.daily_support||'not near support'))),
-      el('div',{},el('b',{},'Fundamentals ('+r.checks_passed+' of '+r.checks_available+' checks)'),...r.detail.map(d=>el('div',{class:d.result==='pass'?'pos':d.result==='fail'?'neg':'muted'},`${d.check}: ${d.value==null?'n/a':d.value} (rule ${d.rule}) ${d.result}`)),r.red_flags.length?el('div',{class:'neg'},'Red flags: '+r.red_flags.join('; ')):''),
+      el('div',{},el('b',{},'A to Z Health: '+(r.atoz_score==null?'n/a':r.atoz_score+'%')+' ('+r.atoz.passed+' pass, '+r.atoz.watch+' watch, '+r.atoz.failed+' fail)'),...r.atoz.areas.map(a=>el('div',{class:a.score==null?'muted':a.score>=.8?'pos':a.score<.6?'neg':''},`${a.area}: ${a.score==null?'n/a':Math.round(a.score*100)+'%'}`)),...r.atoz.ratios.filter(x=>x.verdict==='FAIL'||x.verdict==='WATCH').map(x=>el('div',{class:x.verdict==='FAIL'?'neg':'muted'},`${x.name}: ${x.latest==null?'n/a':x.latest} ${x.verdict}`)),el('div',{class:'muted'},'Not scored: '+r.atoz.missing.join('; '))),
+      el('div',{},el('b',{},'Older 6-check view ('+r.checks_passed+' of '+r.checks_available+' checks)'),...r.detail.map(d=>el('div',{class:d.result==='pass'?'pos':d.result==='fail'?'neg':'muted'},`${d.check}: ${d.value==null?'n/a':d.value} (rule ${d.rule}) ${d.result}`)),r.red_flags.length?el('div',{class:'neg'},'Red flags: '+r.red_flags.join('; ')):''),
       el('div',{},el('b',{},'Sector'),el('div',{},`${r.sector||'n/a'} via ${r.sector_index||'no index'}`),el('div',{},r.sector_trend?`3m return ${f(r.sector_trend.ret_3m)}%, vs market ${f(r.sector_trend.rs_3m)} pts, weekly RSI ${f(r.sector_trend.rsi_w,0)}`:'No sector index data'),el('div',{},`Other stocks from this sector in this scan: ${r.sector_peers}`)),
       el('div',{},el('b',{},'Volume and delivery'),el('div',{},`Volume vs 20-day avg: ${f(r.volume_ratio,2)}x`),el('div',{},`Delivery qty last 5 days vs before: ${f(r.delivery_ratio,2)}x`),el('div',{},`Delivery % (5-day avg): ${f(r.delivery_pct_5d)}`))),
     el('div',{style:'margin-top:8px'},el('b',{},'Latest news (headline only, unverified)'),el('ul',{},(r.news.length?r.news:[{title:'No recent headlines found',tags:[]}]).map(h=>el('li',{},h.link?el('a',{href:h.link,target:'_blank',rel:'noopener'},h.title):h.title,el('span',{class:'muted'},h.source?` (${h.source}, ${h.date})`:''),(h.tags||[]).map(t=>el('span',{class:'chip '+(t==='Risk'?'g-Weak':'')},t)))))),
@@ -69,14 +70,14 @@ function render(R){
       el('div',{style:'margin:8px 0'},el('span',{class:'chip'},`Technical pass: ${s.technical_pass}`),el('span',{class:'chip on'},`Candidates: ${s.picks}`),
       (s.new_this_week||[]).length?el('span',{class:'chip'},'New: '+s.new_this_week.join(', ')):'',(s.dropped_this_week||[]).length?el('span',{class:'chip'},'Dropped: '+s.dropped_this_week.join(', ')):''));
     if(!s.rows.length){c.append(el('p',{class:'muted'},'No stock passed the technical rules this week.'));app.append(c);return}
-    const H=['Symbol','Company','Sector','Mcap Cr','Price','RSI D/W/M/Q','Setup','Support (W / D)','Delivery','Sector','Fundamentals','News','Final verdict'];
+    const H=['Symbol','Company','Sector','Mcap Cr','Price','RSI D/W/M/Q','Setup','Support (W / D)','Delivery','Sector','A to Z score','Fundamentals','News','Final verdict'];
     const tt=el('table');tt.append(el('thead',{},el('tr',{},H.map((h,i)=>el('th',{class:i<3||i==6?'l':''},h)))));const b=el('tbody');
     s.rows.forEach(r=>{const sp=r.support||{};const dr=detailRow(s.id,r,H.length);
       const tr=el('tr',{class:'clk',tabindex:'0'},
       el('td',{},el('a',{href:'https://www.screener.in/company/'+encodeURIComponent(r.symbol)+'/',target:'_blank',rel:'noopener'},r.symbol)),el('td',{class:'l'},r.name||''),el('td',{class:'l'},r.sector||''),
       el('td',{class:'n'},f(r.mcap_cr,0)),el('td',{class:'n'},f(r.price,2)),el('td',{class:'n'},[r.rsi_D,r.rsi_W,r.rsi_M,r.rsi_Q].map(v=>v==null?'–':Math.round(v)).join(' / ')),
       el('td',{class:'l'},setup(s.id,r)),el('td',{},(sp.at_weekly_support?'Yes':'No')+' / '+(sp.at_daily_support?'Yes':'No')),
-      el('td',{},pill(r.delivery_verdict)),el('td',{},pill(r.sector_verdict)),el('td',{},pill(r.fund_verdict),el('span',{class:'muted'},` ${r.checks_passed}/${r.checks_available}`)),
+      el('td',{},pill(r.delivery_verdict)),el('td',{},pill(r.sector_verdict)),el('td',{},r.atoz_score==null?'n/a':el('b',{},r.atoz_score+'%'),' ',pill(r.atoz_verdict)),el('td',{},pill(r.fund_verdict),el('span',{class:'muted'},` 6-check ${r.checks_passed}/${r.checks_available}`)),
       el('td',{},(r.news_tags||[]).map(t=>el('span',{class:'chip '+(t==='Risk'?'g-Weak':'')},t))),el('td',{},pill(r.final)));
       const tog=()=>{dr.hidden=!dr.hidden};tr.addEventListener('click',e=>{if(e.target.tagName!=='A')tog()});tr.addEventListener('keydown',e=>{if(e.key==='Enter')tog()});
       b.append(tr,dr)});
